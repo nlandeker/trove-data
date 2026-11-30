@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_generated": "2026-11-29T04:06:49Z",
+  "_generated": "2026-11-30T04:06:45Z",
   "items": [
     {
       "id": "anilist-105778",
@@ -417,15 +417,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-86218",
-      "name": "Bloom Into You",
-      "volumeCount": 8,
-      "ongoing": false
-    },
-    {
       "id": "anilist-30149",
       "name": "BLAME!",
       "volumeCount": 10,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-86218",
+      "name": "Bloom Into You",
+      "volumeCount": 8,
       "ongoing": false
     },
     {
@@ -603,15 +603,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-51525",
-      "name": "Yona of the Dawn",
-      "volumeCount": 48,
-      "ongoing": false
-    },
-    {
       "id": "anilist-30042",
       "name": "Dragon Ball",
       "volumeCount": 42,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-51525",
+      "name": "Yona of the Dawn",
+      "volumeCount": 48,
       "ongoing": false
     },
     {
@@ -879,16 +879,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-101177",
-      "name": "Fly Me to the Moon",
-      "volumeCount": 37,
-      "ongoing": true
-    },
-    {
       "id": "anilist-63031",
       "name": "Alice in Borderland",
       "volumeCount": 18,
       "ongoing": false
+    },
+    {
+      "id": "anilist-101177",
+      "name": "Fly Me to the Moon",
+      "volumeCount": 37,
+      "ongoing": true
     },
     {
       "id": "anilist-94970",
@@ -933,15 +933,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-38586",
-      "name": "THE BREAKER",
-      "volumeCount": 10,
-      "ongoing": false
-    },
-    {
       "id": "anilist-33008",
       "name": "JoJo's Bizarre Adventure Part 5: Golden Wind",
       "volumeCount": 17,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-38586",
+      "name": "THE BREAKER",
+      "volumeCount": 10,
       "ongoing": false
     },
     {
@@ -1719,16 +1719,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-43245",
-      "name": "Chihayafuru",
-      "volumeCount": 50,
-      "ongoing": false
-    },
-    {
       "id": "anilist-152404",
       "name": "Alya Sometimes Hides Her Feelings in Russian",
       "volumeCount": 12,
       "ongoing": true
+    },
+    {
+      "id": "anilist-43245",
+      "name": "Chihayafuru",
+      "volumeCount": 50,
+      "ongoing": false
     },
     {
       "id": "anilist-30894",
@@ -1983,15 +1983,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-108105",
-      "name": "When Will Ayumu Make His Move?",
-      "volumeCount": 17,
-      "ongoing": false
-    },
-    {
       "id": "anilist-106726",
       "name": "Shimeji Simulation",
       "volumeCount": 5,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-108105",
+      "name": "When Will Ayumu Make His Move?",
+      "volumeCount": 17,
       "ongoing": false
     },
     {
@@ -2103,6 +2103,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-171729",
+      "name": "Love Bullet",
+      "volumeCount": 2,
+      "ongoing": true
+    },
+    {
       "id": "anilist-103111",
       "name": "My Senpai is Annoying",
       "volumeCount": 13,
@@ -2113,12 +2119,6 @@
       "name": "I Can't Say No to the Lonely Girl",
       "volumeCount": 6,
       "ongoing": false
-    },
-    {
-      "id": "anilist-171729",
-      "name": "Love Bullet",
-      "volumeCount": 2,
-      "ongoing": true
     },
     {
       "id": "anilist-98112",
@@ -2277,15 +2277,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-31149",
-      "name": "Fist of the North Star",
-      "volumeCount": 27,
-      "ongoing": false
-    },
-    {
       "id": "anilist-30671",
       "name": "To Love Ru",
       "volumeCount": 18,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-31149",
+      "name": "Fist of the North Star",
+      "volumeCount": 27,
       "ongoing": false
     },
     {
@@ -2343,6 +2343,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-118695",
+      "name": "I’m in Love with the Villainess",
+      "volumeCount": 5,
+      "ongoing": true
+    },
+    {
       "id": "anilist-100207",
       "name": "The Great Jahy Will Not Be Defeated!",
       "volumeCount": 12,
@@ -2352,12 +2358,6 @@
       "id": "anilist-39115",
       "name": "Spice & Wolf",
       "volumeCount": 24,
-      "ongoing": true
-    },
-    {
-      "id": "anilist-118695",
-      "name": "I’m in Love with the Villainess",
-      "volumeCount": 5,
       "ongoing": true
     },
     {
