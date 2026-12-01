@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_generated": "2026-11-30T04:06:45Z",
+  "_generated": "2026-12-01T04:08:23Z",
   "items": [
     {
       "id": "anilist-105778",
@@ -723,12 +723,6 @@
       "ongoing": true
     },
     {
-      "id": "anilist-85564",
-      "name": "Mushoku Tensei: Jobless Reincarnation",
-      "volumeCount": 25,
-      "ongoing": true
-    },
-    {
       "id": "anilist-30664",
       "name": "Akira",
       "volumeCount": 6,
@@ -849,15 +843,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-38848",
-      "name": "Sun-Ken Rock",
-      "volumeCount": 25,
-      "ongoing": false
-    },
-    {
       "id": "anilist-44440",
       "name": "I Am a Hero",
       "volumeCount": 22,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-38848",
+      "name": "Sun-Ken Rock",
+      "volumeCount": 25,
       "ongoing": false
     },
     {
@@ -1659,15 +1653,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-40010",
-      "name": "Beelzebub",
-      "volumeCount": 28,
-      "ongoing": false
-    },
-    {
       "id": "anilist-102989",
       "name": "Summertime Rendering",
       "volumeCount": 13,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-40010",
+      "name": "Beelzebub",
+      "volumeCount": 28,
       "ongoing": false
     },
     {
@@ -1791,6 +1785,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-201773",
+      "name": "Haimiya Is Scary Cute",
+      "volumeCount": 4,
+      "ongoing": true
+    },
+    {
       "id": "anilist-52651",
       "name": "THE BREAKER - NEW WAVES",
       "volumeCount": 20,
@@ -1803,21 +1803,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-201773",
-      "name": "Haimiya Is Scary Cute",
-      "volumeCount": 4,
-      "ongoing": true
+      "id": "anilist-120502",
+      "name": "In the Clear Moonlit Dusk",
+      "volumeCount": 12,
+      "ongoing": false
     },
     {
       "id": "anilist-30043",
       "name": "Eyeshield 21",
       "volumeCount": 37,
-      "ongoing": false
-    },
-    {
-      "id": "anilist-120502",
-      "name": "In the Clear Moonlit Dusk",
-      "volumeCount": 12,
       "ongoing": false
     },
     {
@@ -2097,16 +2091,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-112544",
-      "name": "Kowloon Generic Romance",
-      "volumeCount": 12,
-      "ongoing": false
-    },
-    {
       "id": "anilist-171729",
       "name": "Love Bullet",
       "volumeCount": 2,
       "ongoing": true
+    },
+    {
+      "id": "anilist-112544",
+      "name": "Kowloon Generic Romance",
+      "volumeCount": 12,
+      "ongoing": false
     },
     {
       "id": "anilist-103111",
@@ -2181,16 +2175,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-107918",
-      "name": "Doctor Elise: The Royal Lady with the Lamp",
-      "volumeCount": 10,
-      "ongoing": false
-    },
-    {
       "id": "anilist-169272",
       "name": "Tune In to the Midnight Heart",
       "volumeCount": 15,
       "ongoing": true
+    },
+    {
+      "id": "anilist-107918",
+      "name": "Doctor Elise: The Royal Lady with the Lamp",
+      "volumeCount": 10,
+      "ongoing": false
     },
     {
       "id": "anilist-30050",
@@ -2253,16 +2247,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-99549",
-      "name": "Karakai Jouzu no (Moto) Takagi-san",
-      "volumeCount": 23,
-      "ongoing": false
-    },
-    {
       "id": "anilist-86303",
       "name": "Miss Kobayashi's Dragon Maid",
       "volumeCount": 20,
       "ongoing": true
+    },
+    {
+      "id": "anilist-99549",
+      "name": "Karakai Jouzu no (Moto) Takagi-san",
+      "volumeCount": 23,
+      "ongoing": false
     },
     {
       "id": "anilist-54903",
@@ -2376,12 +2370,6 @@
       "id": "anilist-130300",
       "name": "Father, I Don't Want this Marriage",
       "volumeCount": 8,
-      "ongoing": false
-    },
-    {
-      "id": "anilist-106434",
-      "name": "Hitomi-chan is Shy With Strangers",
-      "volumeCount": 12,
       "ongoing": false
     }
   ]
