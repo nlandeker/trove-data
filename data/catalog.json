@@ -2,7 +2,7 @@
   "version": 2,
   "currency": "EUR",
   "_attribution": "LEGO data: Rebrickable (rebrickable.com) + Brickset (brickset.com). Not affiliated with or endorsed by The LEGO Group.",
-  "_generated": "2026-12-01T03:26:39Z",
+  "_generated": "2026-12-03T02:02:34Z",
   "items": [
     {
       "id": "001",
@@ -5694,7 +5694,7 @@
         "GBP": 349.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-30",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -5769,8 +5769,8 @@
         "USD": 229.99,
         "GBP": 199.99
       },
-      "lifecycleStatus": "AVAILABLE",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2026-12-01",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -5827,7 +5827,7 @@
         "GBP": 54.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-26",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -6647,8 +6647,8 @@
         "USD": 34.99,
         "GBP": 24.99
       },
-      "lifecycleStatus": "RETIRING_SOON",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2026-12-01",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -6929,7 +6929,7 @@
         "GBP": 54.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-10-22",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -14668,7 +14668,7 @@
         "GBP": 17.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-30",
+      "retirementDate": "2026-12-01",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -15124,7 +15124,7 @@
         "GBP": 17.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-29",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -16390,8 +16390,8 @@
         "USD": 139.99,
         "GBP": 119.99
       },
-      "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-28",
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -35516,7 +35516,7 @@
         "GBP": 12.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-20",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -35664,7 +35664,7 @@
         "GBP": 17.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-27",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -35683,7 +35683,7 @@
         "GBP": 24.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-19",
+      "retirementDate": "2026-12-01",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -36726,7 +36726,7 @@
       "themeOrSeries": "LEGO Ideas and CUUSOO",
       "retailPrice": null,
       "prices": {},
-      "lifecycleStatus": "RETIRING_SOON",
+      "lifecycleStatus": "AVAILABLE",
       "retirementDate": null,
       "marketPrice": null,
       "year": 2024,
@@ -37079,8 +37079,8 @@
         "USD": 99.99,
         "GBP": 89.99
       },
-      "lifecycleStatus": "AVAILABLE",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2026-12-01",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -54394,7 +54394,7 @@
       "id": "30453",
       "category": "LEGO",
       "name": "Captain Marvel and Nick Fury",
-      "imageURL": "https://cdn.rebrickable.com/media/sets/30453-1/55599.jpg",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/30453-1/185364.jpg",
       "themeOrSeries": "Super Heroes Marvel",
       "retailPrice": null,
       "prices": {},
@@ -61709,7 +61709,7 @@
         "GBP": 104.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-09-10",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -85454,8 +85454,8 @@
         "USD": 39.99,
         "GBP": 34.99
       },
-      "lifecycleStatus": "RETIRING_SOON",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -85493,7 +85493,7 @@
         "GBP": 19.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-28",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -85807,8 +85807,8 @@
         "USD": 59.99,
         "GBP": 54.99
       },
-      "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-29",
+      "lifecycleStatus": "RETIRING_SOON",
+      "retirementDate": null,
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -86110,8 +86110,8 @@
         "USD": 14.99,
         "GBP": 12.99
       },
-      "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-26",
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -86296,8 +86296,8 @@
         "USD": 59.99,
         "GBP": 54.99
       },
-      "lifecycleStatus": "AVAILABLE",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -86737,6 +86737,21 @@
       "ongoing": null
     },
     {
+      "id": "40903",
+      "category": "LEGO",
+      "name": "Mini Poinsettias",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/40903-1/183761.jpg",
+      "themeOrSeries": "Botanicals",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2026,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
       "id": "40905",
       "category": "LEGO",
       "name": "Birthday Cupcake",
@@ -86891,7 +86906,7 @@
       "category": "LEGO",
       "name": "Retro Jukebox",
       "imageURL": "https://cdn.rebrickable.com/media/sets/40914-1/183275.jpg",
-      "themeOrSeries": "Other",
+      "themeOrSeries": "Promotional",
       "retailPrice": null,
       "prices": {},
       "lifecycleStatus": "AVAILABLE",
@@ -86951,7 +86966,7 @@
       "category": "LEGO",
       "name": "Winter Snow Globe",
       "imageURL": "https://cdn.rebrickable.com/media/sets/40918-1/183286.jpg",
-      "themeOrSeries": "Other",
+      "themeOrSeries": "Seasonal",
       "retailPrice": null,
       "prices": {},
       "lifecycleStatus": "AVAILABLE",
@@ -101834,7 +101849,7 @@
       "themeOrSeries": "Technic",
       "retailPrice": null,
       "prices": {},
-      "lifecycleStatus": "RETIRING_SOON",
+      "lifecycleStatus": "AVAILABLE",
       "retirementDate": null,
       "marketPrice": null,
       "year": 2024,
@@ -102034,7 +102049,7 @@
         "GBP": 8.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-30",
+      "retirementDate": "2026-10-17",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -102072,7 +102087,7 @@
         "GBP": 22.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-29",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -102163,7 +102178,7 @@
         "GBP": 44.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-29",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -102201,7 +102216,7 @@
         "GBP": 54.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-26",
+      "retirementDate": "2026-10-01",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -102277,7 +102292,7 @@
         "GBP": 89.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-23",
+      "retirementDate": "2026-12-01",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -103944,8 +103959,8 @@
         "USD": 69.99,
         "GBP": 59.99
       },
-      "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-29",
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -104188,7 +104203,7 @@
         "GBP": 24.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-28",
+      "retirementDate": "2026-12-01",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -104335,8 +104350,8 @@
         "USD": 99.99,
         "GBP": 79.99
       },
-      "lifecycleStatus": "RETIRING_SOON",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -104446,7 +104461,7 @@
         "GBP": 19.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-30",
+      "retirementDate": "2026-11-21",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -104654,8 +104669,8 @@
         "USD": 129.99,
         "GBP": 119.99
       },
-      "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-27",
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -104760,8 +104775,8 @@
         "USD": 29.99,
         "GBP": 24.99
       },
-      "lifecycleStatus": "RETIRING_SOON",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -105858,7 +105873,7 @@
         "GBP": 34.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-24",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -107703,7 +107718,7 @@
         "GBP": 89.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-27",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -107741,7 +107756,7 @@
         "GBP": 17.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-30",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -107969,7 +107984,7 @@
         "GBP": 34.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-08",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -108249,8 +108264,8 @@
         "USD": 49.99,
         "GBP": 44.99
       },
-      "lifecycleStatus": "AVAILABLE",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -108497,7 +108512,7 @@
         "GBP": 139.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-28",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -108553,8 +108568,8 @@
         "USD": 9.99,
         "GBP": 8.99
       },
-      "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-10-05",
+      "lifecycleStatus": "RETIRING_SOON",
+      "retirementDate": null,
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -147627,7 +147642,7 @@
         "GBP": 44.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-04",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -147775,7 +147790,7 @@
         "GBP": 17.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-30",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -148089,8 +148104,8 @@
         "USD": 9.99,
         "GBP": 7.99
       },
-      "lifecycleStatus": "RETIRING_SOON",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2026-12-01",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -148127,8 +148142,8 @@
         "USD": 9.99,
         "GBP": 7.99
       },
-      "lifecycleStatus": "RETIRING_SOON",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2026-12-01",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -148352,7 +148367,7 @@
         "GBP": 34.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-16",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -180050,7 +180065,7 @@
       "themeOrSeries": "Super Mario",
       "retailPrice": null,
       "prices": {},
-      "lifecycleStatus": "AVAILABLE",
+      "lifecycleStatus": "RETIRING_SOON",
       "retirementDate": null,
       "marketPrice": null,
       "year": 2024,
@@ -180816,7 +180831,7 @@
         "GBP": 89.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-04",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -183132,7 +183147,7 @@
         "GBP": 34.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-27",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -183470,7 +183485,7 @@
         "GBP": 8.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-29",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -183584,7 +183599,7 @@
         "GBP": 44.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-19",
+      "retirementDate": "2026-11-30",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -184514,7 +184529,7 @@
         "GBP": 44.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-27",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -193956,7 +193971,7 @@
         "GBP": 12.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-10-14",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -194267,7 +194282,7 @@
         "GBP": 44.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-27",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -194681,7 +194696,7 @@
         "GBP": 139.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-09-14",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -202996,7 +203011,7 @@
         "GBP": 12.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-09-29",
+      "retirementDate": "2026-12-01",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -205454,8 +205469,8 @@
         "USD": 79.99,
         "GBP": 69.99
       },
-      "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-30",
+      "lifecycleStatus": "RETIRING_SOON",
+      "retirementDate": null,
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -208027,7 +208042,7 @@
         "GBP": 8.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-26",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -208140,8 +208155,8 @@
         "USD": 59.99,
         "GBP": 54.99
       },
-      "lifecycleStatus": "AVAILABLE",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2026-12-02",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -208751,8 +208766,8 @@
         "USD": 26.99,
         "GBP": 22.99
       },
-      "lifecycleStatus": "AVAILABLE",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2026-12-01",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -208770,8 +208785,8 @@
         "USD": 49.99,
         "GBP": 44.99
       },
-      "lifecycleStatus": "AVAILABLE",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2026-12-01",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -208861,8 +208876,8 @@
         "USD": 26.99,
         "GBP": 22.99
       },
-      "lifecycleStatus": "RETIRING_SOON",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2026-12-01",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -259611,6 +259626,21 @@
       "ongoing": null
     },
     {
+      "id": "L0002229",
+      "category": "LEGO",
+      "name": "Policeman and Robber",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/l0002229-1/184130.jpg",
+      "themeOrSeries": "City",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2026,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
       "id": "L0002231",
       "category": "LEGO",
       "name": "Phase 1 Clone Pilot",
@@ -264392,6 +264422,21 @@
       "retirementDate": null,
       "marketPrice": null,
       "year": 2017,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "REINDEER",
+      "category": "LEGO",
+      "name": "Festive Reindeer",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/reindeer-1/183859.jpg",
+      "themeOrSeries": "LEGO Brand Store",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2026,
       "volumeCount": null,
       "ongoing": null
     },
