@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_generated": "2026-12-01T04:08:23Z",
+  "_generated": "2026-12-03T03:21:42Z",
   "items": [
     {
       "id": "anilist-105778",
@@ -159,15 +159,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-97852",
-      "name": "Komi Can't Communicate",
-      "volumeCount": 37,
-      "ongoing": false
-    },
-    {
       "id": "anilist-120760",
       "name": "Kaiju No.8",
       "volumeCount": 16,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-97852",
+      "name": "Komi Can't Communicate",
+      "volumeCount": 37,
       "ongoing": false
     },
     {
@@ -387,15 +387,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-107098",
-      "name": "Record of Ragnarok",
-      "volumeCount": 29,
-      "ongoing": true
-    },
-    {
       "id": "anilist-144946",
       "name": "Gachiakuta",
       "volumeCount": 19,
+      "ongoing": true
+    },
+    {
+      "id": "anilist-107098",
+      "name": "Record of Ragnarok",
+      "volumeCount": 29,
       "ongoing": true
     },
     {
@@ -723,6 +723,12 @@
       "ongoing": true
     },
     {
+      "id": "anilist-85564",
+      "name": "Mushoku Tensei: Jobless Reincarnation",
+      "volumeCount": 25,
+      "ongoing": true
+    },
+    {
       "id": "anilist-30664",
       "name": "Akira",
       "volumeCount": 6,
@@ -945,16 +951,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-65573",
-      "name": "orange",
-      "volumeCount": 7,
-      "ongoing": false
-    },
-    {
       "id": "anilist-109501",
       "name": "My Love Story with Yamada-kun at Lv999",
       "volumeCount": 10,
       "ongoing": true
+    },
+    {
+      "id": "anilist-65573",
+      "name": "orange",
+      "volumeCount": 7,
+      "ongoing": false
     },
     {
       "id": "anilist-30698",
@@ -1209,15 +1215,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-110473",
-      "name": "Insomniacs After School",
-      "volumeCount": 14,
-      "ongoing": false
-    },
-    {
       "id": "anilist-106867",
       "name": "My Dearest Self With Malice Aforethought",
       "volumeCount": 11,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-110473",
+      "name": "Insomniacs After School",
+      "volumeCount": 14,
       "ongoing": false
     },
     {
@@ -1269,16 +1275,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-115122",
-      "name": "Death Note: a-Kira",
-      "volumeCount": 12,
-      "ongoing": false
-    },
-    {
       "id": "anilist-180752",
       "name": "Ichi the Witch",
       "volumeCount": 10,
       "ongoing": true
+    },
+    {
+      "id": "anilist-115122",
+      "name": "Death Note: a-Kira",
+      "volumeCount": 12,
+      "ongoing": false
     },
     {
       "id": "anilist-41734",
@@ -1347,15 +1353,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30418",
-      "name": "Mushishi",
-      "volumeCount": 10,
-      "ongoing": false
-    },
-    {
       "id": "anilist-104973",
       "name": "The Reason Why Raeliana Ended Up at the Duke's Mansion",
       "volumeCount": 9,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-30418",
+      "name": "Mushishi",
+      "volumeCount": 10,
       "ongoing": false
     },
     {
@@ -1581,16 +1587,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-56736",
-      "name": "House of the Sun",
-      "volumeCount": 13,
-      "ongoing": false
-    },
-    {
       "id": "anilist-75143",
       "name": "Kono Oto Tomare!",
       "volumeCount": 35,
       "ongoing": true
+    },
+    {
+      "id": "anilist-56736",
+      "name": "House of the Sun",
+      "volumeCount": 13,
+      "ongoing": false
     },
     {
       "id": "anilist-101724",
@@ -1605,15 +1611,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-105791",
-      "name": "Higehiro: After Being Rejected, I Shaved and Took In a High School Runaway",
-      "volumeCount": 13,
-      "ongoing": false
-    },
-    {
       "id": "anilist-111149",
       "name": "Mission: Yozakura Family",
       "volumeCount": 29,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-105791",
+      "name": "Higehiro: After Being Rejected, I Shaved and Took In a High School Runaway",
+      "volumeCount": 13,
       "ongoing": false
     },
     {
@@ -1701,16 +1707,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-103082",
-      "name": "Pumpkin Night",
-      "volumeCount": 18,
-      "ongoing": true
-    },
-    {
       "id": "anilist-33438",
       "name": "PSYЯEN",
       "volumeCount": 16,
       "ongoing": false
+    },
+    {
+      "id": "anilist-103082",
+      "name": "Pumpkin Night",
+      "volumeCount": 18,
+      "ongoing": true
     },
     {
       "id": "anilist-152404",
@@ -1773,6 +1779,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-201773",
+      "name": "Haimiya Is Scary Cute",
+      "volumeCount": 4,
+      "ongoing": true
+    },
+    {
       "id": "anilist-30029",
       "name": "Paradise Kiss",
       "volumeCount": 5,
@@ -1783,12 +1795,6 @@
       "name": "Boy Meets Maria",
       "volumeCount": 1,
       "ongoing": false
-    },
-    {
-      "id": "anilist-201773",
-      "name": "Haimiya Is Scary Cute",
-      "volumeCount": 4,
-      "ongoing": true
     },
     {
       "id": "anilist-52651",
@@ -1857,6 +1863,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-159142",
+      "name": "Firefly Wedding",
+      "volumeCount": 13,
+      "ongoing": false
+    },
+    {
       "id": "anilist-86607",
       "name": "Gleipnir",
       "volumeCount": 14,
@@ -1866,12 +1878,6 @@
       "id": "anilist-101311",
       "name": "Bakemonogatari",
       "volumeCount": 22,
-      "ongoing": false
-    },
-    {
-      "id": "anilist-159142",
-      "name": "Firefly Wedding",
-      "volumeCount": 13,
       "ongoing": false
     },
     {
@@ -1941,15 +1947,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-60079",
-      "name": "The Sound of Magic: Annarasumanara",
-      "volumeCount": 3,
-      "ongoing": false
-    },
-    {
       "id": "anilist-125624",
       "name": "Even If You Slit My Mouth",
       "volumeCount": 11,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-60079",
+      "name": "The Sound of Magic: Annarasumanara",
+      "volumeCount": 3,
       "ongoing": false
     },
     {
@@ -1959,15 +1965,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-78881",
-      "name": "Darwin's Game",
-      "volumeCount": 30,
-      "ongoing": false
-    },
-    {
       "id": "anilist-100937",
       "name": "DARLING in the FRANXX",
       "volumeCount": 8,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-78881",
+      "name": "Darwin's Game",
+      "volumeCount": 30,
       "ongoing": false
     },
     {
@@ -2037,16 +2043,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-98370",
-      "name": "Sasaki and Miyano",
-      "volumeCount": 11,
-      "ongoing": true
-    },
-    {
       "id": "anilist-121565",
       "name": "Seasons of Blossom",
       "volumeCount": 12,
       "ongoing": false
+    },
+    {
+      "id": "anilist-98370",
+      "name": "Sasaki and Miyano",
+      "volumeCount": 11,
+      "ongoing": true
     },
     {
       "id": "anilist-143031",
@@ -2067,16 +2073,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-85616",
-      "name": "Seaside Stranger: Umibe no Étranger",
-      "volumeCount": 1,
-      "ongoing": false
-    },
-    {
       "id": "anilist-101625",
       "name": "Berserk of Gluttony",
       "volumeCount": 8,
       "ongoing": true
+    },
+    {
+      "id": "anilist-85616",
+      "name": "Seaside Stranger: Umibe no Étranger",
+      "volumeCount": 1,
+      "ongoing": false
     },
     {
       "id": "anilist-86549",
@@ -2085,16 +2091,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-68071",
-      "name": "Spirit Circle",
-      "volumeCount": 6,
-      "ongoing": false
-    },
-    {
       "id": "anilist-171729",
       "name": "Love Bullet",
       "volumeCount": 2,
       "ongoing": true
+    },
+    {
+      "id": "anilist-68071",
+      "name": "Spirit Circle",
+      "volumeCount": 6,
+      "ongoing": false
     },
     {
       "id": "anilist-112544",
@@ -2187,15 +2193,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30050",
-      "name": "Shaman King",
-      "volumeCount": 32,
-      "ongoing": false
-    },
-    {
       "id": "anilist-30106",
       "name": "Cardcaptor Sakura",
       "volumeCount": 12,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-30050",
+      "name": "Shaman King",
+      "volumeCount": 32,
       "ongoing": false
     },
     {
@@ -2253,16 +2259,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-99549",
-      "name": "Karakai Jouzu no (Moto) Takagi-san",
-      "volumeCount": 23,
-      "ongoing": false
-    },
-    {
       "id": "anilist-54903",
       "name": "GANGSTA.",
       "volumeCount": 9,
       "ongoing": true
+    },
+    {
+      "id": "anilist-99549",
+      "name": "Karakai Jouzu no (Moto) Takagi-san",
+      "volumeCount": 23,
+      "ongoing": false
     },
     {
       "id": "anilist-30085",
@@ -2271,15 +2277,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30671",
-      "name": "To Love Ru",
-      "volumeCount": 18,
-      "ongoing": false
-    },
-    {
       "id": "anilist-31149",
       "name": "Fist of the North Star",
       "volumeCount": 27,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-30671",
+      "name": "To Love Ru",
+      "volumeCount": 18,
       "ongoing": false
     },
     {
