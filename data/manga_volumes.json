@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_generated": "2026-12-04T04:57:27Z",
+  "_generated": "2026-12-05T12:51:41Z",
   "items": [
     {
       "id": "anilist-105778",
@@ -29,7 +29,7 @@
     {
       "id": "anilist-30013",
       "name": "One Piece",
-      "volumeCount": 115,
+      "volumeCount": 116,
       "ongoing": true
     },
     {
@@ -519,6 +519,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-86551",
+      "name": "Made in Abyss",
+      "volumeCount": 15,
+      "ongoing": true
+    },
+    {
       "id": "anilist-33031",
       "name": "Pandora Hearts",
       "volumeCount": 24,
@@ -983,7 +989,7 @@
     {
       "id": "anilist-99324",
       "name": "Welcome to Demon School! Iruma-kun",
-      "volumeCount": 51,
+      "volumeCount": 9,
       "ongoing": true
     },
     {
@@ -999,15 +1005,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-33378",
-      "name": "Kimi ni Todoke: From Me to You",
-      "volumeCount": 30,
-      "ongoing": false
-    },
-    {
       "id": "anilist-30743",
       "name": "21st Century Boys",
       "volumeCount": 2,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-33378",
+      "name": "Kimi ni Todoke: From Me to You",
+      "volumeCount": 30,
       "ongoing": false
     },
     {
@@ -1097,7 +1103,7 @@
     {
       "id": "anilist-86508",
       "name": "Dragon Ball Super",
-      "volumeCount": 24,
+      "volumeCount": 42,
       "ongoing": true
     },
     {
@@ -1107,16 +1113,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30102",
-      "name": "Fruits Basket",
-      "volumeCount": 23,
-      "ongoing": false
-    },
-    {
       "id": "anilist-150440",
       "name": "RuriDragon",
       "volumeCount": 6,
       "ongoing": true
+    },
+    {
+      "id": "anilist-30102",
+      "name": "Fruits Basket",
+      "volumeCount": 23,
+      "ongoing": false
     },
     {
       "id": "anilist-98361",
@@ -1521,9 +1527,9 @@
       "ongoing": true
     },
     {
-      "id": "anilist-30022",
-      "name": "Rurouni Kenshin",
-      "volumeCount": 28,
+      "id": "anilist-117620",
+      "name": "The Summer You Were There",
+      "volumeCount": 6,
       "ongoing": false
     },
     {
@@ -1533,9 +1539,9 @@
       "ongoing": false
     },
     {
-      "id": "anilist-117620",
-      "name": "The Summer You Were There",
-      "volumeCount": 6,
+      "id": "anilist-30022",
+      "name": "Rurouni Kenshin",
+      "volumeCount": 28,
       "ongoing": false
     },
     {
@@ -1590,7 +1596,7 @@
       "id": "anilist-75143",
       "name": "Kono Oto Tomare!",
       "volumeCount": 35,
-      "ongoing": true
+      "ongoing": false
     },
     {
       "id": "anilist-56736",
@@ -1599,16 +1605,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-101724",
-      "name": "Uzaki-chan Wants to Hang Out!",
-      "volumeCount": 15,
-      "ongoing": true
-    },
-    {
       "id": "anilist-43949",
       "name": "Medaka Box",
       "volumeCount": 22,
       "ongoing": false
+    },
+    {
+      "id": "anilist-101724",
+      "name": "Uzaki-chan Wants to Hang Out!",
+      "volumeCount": 15,
+      "ongoing": true
     },
     {
       "id": "anilist-111149",
@@ -1737,16 +1743,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30584",
-      "name": "Future Diary",
-      "volumeCount": 12,
-      "ongoing": false
-    },
-    {
       "id": "anilist-176740",
       "name": "Centuria",
       "volumeCount": 10,
       "ongoing": true
+    },
+    {
+      "id": "anilist-30584",
+      "name": "Future Diary",
+      "volumeCount": 12,
+      "ongoing": false
     },
     {
       "id": "anilist-57231",
@@ -1767,6 +1773,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-201773",
+      "name": "Haimiya Is Scary Cute",
+      "volumeCount": 4,
+      "ongoing": true
+    },
+    {
       "id": "anilist-87225",
       "name": "Tsukimichi: Moonlit Fantasy",
       "volumeCount": 20,
@@ -1777,12 +1789,6 @@
       "name": "I Want to Eat Your Pancreas",
       "volumeCount": 2,
       "ongoing": false
-    },
-    {
-      "id": "anilist-201773",
-      "name": "Haimiya Is Scary Cute",
-      "volumeCount": 4,
-      "ongoing": true
     },
     {
       "id": "anilist-30029",
@@ -1821,16 +1827,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-98544",
-      "name": "Moriarty the Patriot",
-      "volumeCount": 23,
-      "ongoing": true
-    },
-    {
       "id": "anilist-116266",
       "name": "Girlfriend, Girlfriend",
       "volumeCount": 16,
       "ongoing": false
+    },
+    {
+      "id": "anilist-98544",
+      "name": "Moriarty the Patriot",
+      "volumeCount": 23,
+      "ongoing": true
     },
     {
       "id": "anilist-135083",
@@ -1851,6 +1857,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-159142",
+      "name": "Firefly Wedding",
+      "volumeCount": 13,
+      "ongoing": false
+    },
+    {
       "id": "anilist-31101",
       "name": "Akumetsu",
       "volumeCount": 18,
@@ -1860,12 +1872,6 @@
       "id": "anilist-113488",
       "name": "Weak Hero",
       "volumeCount": 19,
-      "ongoing": false
-    },
-    {
-      "id": "anilist-159142",
-      "name": "Firefly Wedding",
-      "volumeCount": 13,
       "ongoing": false
     },
     {
@@ -1893,15 +1899,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-48597",
-      "name": "Sankarea: Undying Love",
-      "volumeCount": 11,
-      "ongoing": false
-    },
-    {
       "id": "anilist-101434",
       "name": "How to Treat a Lady Knight Right",
       "volumeCount": 7,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-48597",
+      "name": "Sankarea: Undying Love",
+      "volumeCount": 11,
       "ongoing": false
     },
     {
@@ -1953,15 +1959,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-60079",
-      "name": "The Sound of Magic: Annarasumanara",
-      "volumeCount": 3,
-      "ongoing": false
-    },
-    {
       "id": "anilist-125624",
       "name": "Even If You Slit My Mouth",
       "volumeCount": 11,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-60079",
+      "name": "The Sound of Magic: Annarasumanara",
+      "volumeCount": 3,
       "ongoing": false
     },
     {
@@ -2049,15 +2055,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-98370",
-      "name": "Sasaki and Miyano",
-      "volumeCount": 11,
-      "ongoing": true
-    },
-    {
       "id": "anilist-143031",
       "name": "I Want to End This Love Game",
       "volumeCount": 9,
+      "ongoing": true
+    },
+    {
+      "id": "anilist-98370",
+      "name": "Sasaki and Miyano",
+      "volumeCount": 11,
       "ongoing": true
     },
     {
@@ -2085,14 +2091,14 @@
       "ongoing": true
     },
     {
-      "id": "anilist-85616",
-      "name": "Seaside Stranger: Umibe no Étranger",
+      "id": "anilist-86549",
+      "name": "Go For It, Nakamura!",
       "volumeCount": 1,
       "ongoing": false
     },
     {
-      "id": "anilist-86549",
-      "name": "Go For It, Nakamura!",
+      "id": "anilist-85616",
+      "name": "Seaside Stranger: Umibe no Étranger",
       "volumeCount": 1,
       "ongoing": false
     },
@@ -2109,15 +2115,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-103111",
-      "name": "My Senpai is Annoying",
-      "volumeCount": 13,
-      "ongoing": false
-    },
-    {
       "id": "anilist-112621",
       "name": "I Can't Say No to the Lonely Girl",
       "volumeCount": 6,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-103111",
+      "name": "My Senpai is Annoying",
+      "volumeCount": 13,
       "ongoing": false
     },
     {
@@ -2289,16 +2295,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-87234",
-      "name": "The Elder Sister-Like One",
-      "volumeCount": 6,
-      "ongoing": true
-    },
-    {
       "id": "anilist-31131",
       "name": "Freesia",
       "volumeCount": 12,
       "ongoing": false
+    },
+    {
+      "id": "anilist-87234",
+      "name": "The Elder Sister-Like One",
+      "volumeCount": 6,
+      "ongoing": true
     },
     {
       "id": "anilist-107540",
@@ -2349,18 +2355,6 @@
       "ongoing": true
     },
     {
-      "id": "anilist-100207",
-      "name": "The Great Jahy Will Not Be Defeated!",
-      "volumeCount": 12,
-      "ongoing": true
-    },
-    {
-      "id": "anilist-39115",
-      "name": "Spice & Wolf",
-      "volumeCount": 24,
-      "ongoing": true
-    },
-    {
       "id": "anilist-110785",
       "name": "2.5 Dimensional Seduction",
       "volumeCount": 25,
@@ -2371,6 +2365,18 @@
       "name": "Father, I Don't Want this Marriage",
       "volumeCount": 8,
       "ongoing": false
+    },
+    {
+      "id": "anilist-100207",
+      "name": "The Great Jahy Will Not Be Defeated!",
+      "volumeCount": 12,
+      "ongoing": true
+    },
+    {
+      "id": "anilist-39115",
+      "name": "Spice & Wolf",
+      "volumeCount": 24,
+      "ongoing": true
     },
     {
       "id": "anilist-35255",
