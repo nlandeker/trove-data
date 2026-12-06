@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_generated": "2026-12-05T12:51:41Z",
+  "_generated": "2026-12-06T12:49:25Z",
   "items": [
     {
       "id": "anilist-105778",
@@ -61,12 +61,6 @@
       "name": "My Hero Academia",
       "volumeCount": 42,
       "ongoing": false
-    },
-    {
-      "id": "anilist-74347",
-      "name": "One-Punch Man",
-      "volumeCount": 38,
-      "ongoing": true
     },
     {
       "id": "anilist-30656",
@@ -597,16 +591,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-69883",
-      "name": "Assassination Classroom",
-      "volumeCount": 21,
-      "ongoing": false
-    },
-    {
       "id": "anilist-149544",
       "name": "The Guy She Was Interested In Wasn't a Guy at All",
       "volumeCount": 4,
       "ongoing": true
+    },
+    {
+      "id": "anilist-69883",
+      "name": "Assassination Classroom",
+      "volumeCount": 21,
+      "ongoing": false
     },
     {
       "id": "anilist-30042",
@@ -717,16 +711,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-75757",
-      "name": "Food Wars!: Shokugeki no Soma",
-      "volumeCount": 36,
-      "ongoing": false
-    },
-    {
       "id": "anilist-99022",
       "name": "The Apothecary Diaries",
       "volumeCount": 16,
       "ongoing": true
+    },
+    {
+      "id": "anilist-75757",
+      "name": "Food Wars!: Shokugeki no Soma",
+      "volumeCount": 36,
+      "ongoing": false
     },
     {
       "id": "anilist-85564",
@@ -1185,16 +1179,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30145",
-      "name": "BECK",
-      "volumeCount": 34,
-      "ongoing": false
-    },
-    {
       "id": "anilist-109285",
       "name": "Skip and Loafer",
       "volumeCount": 14,
       "ongoing": true
+    },
+    {
+      "id": "anilist-30145",
+      "name": "BECK",
+      "volumeCount": 34,
+      "ongoing": false
     },
     {
       "id": "anilist-76716",
@@ -1521,16 +1515,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-59211",
-      "name": "Monthly Girls' Nozaki-kun",
-      "volumeCount": 18,
-      "ongoing": true
-    },
-    {
       "id": "anilist-117620",
       "name": "The Summer You Were There",
       "volumeCount": 6,
       "ongoing": false
+    },
+    {
+      "id": "anilist-59211",
+      "name": "Monthly Girls' Nozaki-kun",
+      "volumeCount": 18,
+      "ongoing": true
     },
     {
       "id": "anilist-115000",
@@ -1767,16 +1761,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-141261",
-      "name": "Ayashimon",
-      "volumeCount": 3,
-      "ongoing": false
-    },
-    {
       "id": "anilist-201773",
       "name": "Haimiya Is Scary Cute",
       "volumeCount": 4,
       "ongoing": true
+    },
+    {
+      "id": "anilist-141261",
+      "name": "Ayashimon",
+      "volumeCount": 3,
+      "ongoing": false
     },
     {
       "id": "anilist-87225",
@@ -1863,15 +1857,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-31101",
-      "name": "Akumetsu",
-      "volumeCount": 18,
-      "ongoing": false
-    },
-    {
       "id": "anilist-113488",
       "name": "Weak Hero",
       "volumeCount": 19,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-31101",
+      "name": "Akumetsu",
+      "volumeCount": 18,
       "ongoing": false
     },
     {
@@ -2043,14 +2037,14 @@
       "ongoing": true
     },
     {
-      "id": "anilist-30933",
-      "name": "Elfen Lied",
+      "id": "anilist-121565",
+      "name": "Seasons of Blossom",
       "volumeCount": 12,
       "ongoing": false
     },
     {
-      "id": "anilist-121565",
-      "name": "Seasons of Blossom",
+      "id": "anilist-30933",
+      "name": "Elfen Lied",
       "volumeCount": 12,
       "ongoing": false
     },
@@ -2079,15 +2073,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-101625",
-      "name": "Berserk of Gluttony",
-      "volumeCount": 8,
-      "ongoing": true
-    },
-    {
       "id": "anilist-171729",
       "name": "Love Bullet",
       "volumeCount": 2,
+      "ongoing": true
+    },
+    {
+      "id": "anilist-101625",
+      "name": "Berserk of Gluttony",
+      "volumeCount": 8,
       "ongoing": true
     },
     {
@@ -2211,15 +2205,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-44893",
-      "name": "Bakemonogatari: Monster Tale",
-      "volumeCount": 2,
-      "ongoing": false
-    },
-    {
       "id": "anilist-96518",
       "name": "Bokutachi ga Yarimashita",
       "volumeCount": 9,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-44893",
+      "name": "Bakemonogatari: Monster Tale",
+      "volumeCount": 2,
       "ongoing": false
     },
     {
@@ -2229,15 +2223,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30463",
-      "name": "Welcome to the N.H.K.",
-      "volumeCount": 8,
-      "ongoing": false
-    },
-    {
       "id": "anilist-107518",
       "name": "Heavenly Demon Reborn!",
       "volumeCount": 10,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-30463",
+      "name": "Welcome to the N.H.K.",
+      "volumeCount": 8,
       "ongoing": false
     },
     {
@@ -2355,27 +2349,27 @@
       "ongoing": true
     },
     {
-      "id": "anilist-110785",
-      "name": "2.5 Dimensional Seduction",
-      "volumeCount": 25,
-      "ongoing": false
-    },
-    {
       "id": "anilist-130300",
       "name": "Father, I Don't Want this Marriage",
       "volumeCount": 8,
       "ongoing": false
     },
     {
-      "id": "anilist-100207",
-      "name": "The Great Jahy Will Not Be Defeated!",
-      "volumeCount": 12,
-      "ongoing": true
+      "id": "anilist-110785",
+      "name": "2.5 Dimensional Seduction",
+      "volumeCount": 25,
+      "ongoing": false
     },
     {
       "id": "anilist-39115",
       "name": "Spice & Wolf",
       "volumeCount": 24,
+      "ongoing": true
+    },
+    {
+      "id": "anilist-100207",
+      "name": "The Great Jahy Will Not Be Defeated!",
+      "volumeCount": 12,
       "ongoing": true
     },
     {
