@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_generated": "2026-12-06T12:49:25Z",
+  "_generated": "2026-12-07T14:32:10Z",
   "items": [
     {
       "id": "anilist-105778",
@@ -61,6 +61,12 @@
       "name": "My Hero Academia",
       "volumeCount": 42,
       "ongoing": false
+    },
+    {
+      "id": "anilist-74347",
+      "name": "One-Punch Man",
+      "volumeCount": 38,
+      "ongoing": true
     },
     {
       "id": "anilist-30656",
@@ -339,16 +345,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-33009",
-      "name": "JoJo's Bizarre Adventure Part 6: Stone Ocean",
-      "volumeCount": 17,
-      "ongoing": false
-    },
-    {
       "id": "anilist-169355",
       "name": "Kagurabachi",
       "volumeCount": 12,
       "ongoing": true
+    },
+    {
+      "id": "anilist-33009",
+      "name": "JoJo's Bizarre Adventure Part 6: Stone Ocean",
+      "volumeCount": 17,
+      "ongoing": false
     },
     {
       "id": "anilist-105469",
@@ -639,6 +645,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-126693",
+      "name": "Choujin X",
+      "volumeCount": 17,
+      "ongoing": true
+    },
+    {
       "id": "anilist-97830",
       "name": "To Your Eternity",
       "volumeCount": 25,
@@ -647,12 +659,6 @@
     {
       "id": "anilist-30657",
       "name": "Real",
-      "volumeCount": 17,
-      "ongoing": true
-    },
-    {
-      "id": "anilist-126693",
-      "name": "Choujin X",
       "volumeCount": 17,
       "ongoing": true
     },
@@ -957,15 +963,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-65573",
-      "name": "orange",
-      "volumeCount": 7,
-      "ongoing": false
-    },
-    {
       "id": "anilist-30698",
       "name": "Neon Genesis Evangelion",
       "volumeCount": 14,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-65573",
+      "name": "orange",
+      "volumeCount": 7,
       "ongoing": false
     },
     {
@@ -1179,16 +1185,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-109285",
-      "name": "Skip and Loafer",
-      "volumeCount": 14,
-      "ongoing": true
-    },
-    {
       "id": "anilist-30145",
       "name": "BECK",
       "volumeCount": 34,
       "ongoing": false
+    },
+    {
+      "id": "anilist-109285",
+      "name": "Skip and Loafer",
+      "volumeCount": 14,
+      "ongoing": true
     },
     {
       "id": "anilist-76716",
@@ -1269,16 +1275,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-30768",
-      "name": "Battle Angel Alita",
-      "volumeCount": 9,
-      "ongoing": false
-    },
-    {
       "id": "anilist-180752",
       "name": "Ichi the Witch",
       "volumeCount": 11,
       "ongoing": true
+    },
+    {
+      "id": "anilist-30768",
+      "name": "Battle Angel Alita",
+      "volumeCount": 9,
+      "ongoing": false
     },
     {
       "id": "anilist-115122",
@@ -1503,16 +1509,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-31474",
-      "name": "Devilman",
-      "volumeCount": 5,
-      "ongoing": false
-    },
-    {
       "id": "anilist-134369",
       "name": "Medaka Kuroiwa is Impervious to My Charms",
       "volumeCount": 26,
       "ongoing": true
+    },
+    {
+      "id": "anilist-31474",
+      "name": "Devilman",
+      "volumeCount": 5,
+      "ongoing": false
     },
     {
       "id": "anilist-117620",
@@ -1581,15 +1587,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-60315",
-      "name": "Last Game",
-      "volumeCount": 11,
-      "ongoing": false
-    },
-    {
       "id": "anilist-75143",
       "name": "Kono Oto Tomare!",
       "volumeCount": 35,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-60315",
+      "name": "Last Game",
+      "volumeCount": 11,
       "ongoing": false
     },
     {
@@ -1695,16 +1701,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-104503",
-      "name": "Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs",
-      "volumeCount": 13,
-      "ongoing": false
-    },
-    {
       "id": "anilist-122063",
       "name": "Shangri-La Frontier",
       "volumeCount": 28,
       "ongoing": true
+    },
+    {
+      "id": "anilist-104503",
+      "name": "Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs",
+      "volumeCount": 13,
+      "ongoing": false
     },
     {
       "id": "anilist-33438",
@@ -1749,16 +1755,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-57231",
-      "name": "Daytime Shooting Star",
-      "volumeCount": 12,
-      "ongoing": false
-    },
-    {
       "id": "anilist-153432",
       "name": "The Reaper",
       "volumeCount": 4,
       "ongoing": true
+    },
+    {
+      "id": "anilist-57231",
+      "name": "Daytime Shooting Star",
+      "volumeCount": 12,
+      "ongoing": false
     },
     {
       "id": "anilist-201773",
@@ -1899,15 +1905,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-48597",
-      "name": "Sankarea: Undying Love",
-      "volumeCount": 11,
-      "ongoing": false
-    },
-    {
       "id": "anilist-147997",
       "name": "You and I Are Polar Opposites",
       "volumeCount": 8,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-48597",
+      "name": "Sankarea: Undying Love",
+      "volumeCount": 11,
       "ongoing": false
     },
     {
@@ -1929,21 +1935,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-85235",
-      "name": "School-Live!",
-      "volumeCount": 12,
-      "ongoing": false
-    },
-    {
       "id": "anilist-66213",
       "name": "Monster Musume",
       "volumeCount": 21,
       "ongoing": true
     },
     {
-      "id": "anilist-30651",
-      "name": "Nausicaä of the Valley of the Wind",
-      "volumeCount": 7,
+      "id": "anilist-85235",
+      "name": "School-Live!",
+      "volumeCount": 12,
       "ongoing": false
     },
     {
@@ -1951,6 +1951,12 @@
       "name": "The Art of Reincarnation",
       "volumeCount": 12,
       "ongoing": true
+    },
+    {
+      "id": "anilist-30651",
+      "name": "Nausicaä of the Valley of the Wind",
+      "volumeCount": 7,
+      "ongoing": false
     },
     {
       "id": "anilist-125624",
@@ -1989,15 +1995,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-108105",
-      "name": "When Will Ayumu Make His Move?",
-      "volumeCount": 17,
-      "ongoing": false
-    },
-    {
       "id": "anilist-58361",
       "name": "HIDEOUT",
       "volumeCount": 1,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-108105",
+      "name": "When Will Ayumu Make His Move?",
+      "volumeCount": 17,
       "ongoing": false
     },
     {
@@ -2031,16 +2037,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-111258",
-      "name": "Bocchi the Rock!",
-      "volumeCount": 8,
-      "ongoing": true
-    },
-    {
       "id": "anilist-121565",
       "name": "Seasons of Blossom",
       "volumeCount": 12,
       "ongoing": false
+    },
+    {
+      "id": "anilist-111258",
+      "name": "Bocchi the Rock!",
+      "volumeCount": 8,
+      "ongoing": true
     },
     {
       "id": "anilist-30933",
@@ -2067,15 +2073,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-34571",
-      "name": "Snow White with the Red Hair",
-      "volumeCount": 27,
-      "ongoing": true
-    },
-    {
       "id": "anilist-171729",
       "name": "Love Bullet",
       "volumeCount": 2,
+      "ongoing": true
+    },
+    {
+      "id": "anilist-34571",
+      "name": "Snow White with the Red Hair",
+      "volumeCount": 27,
       "ongoing": true
     },
     {
@@ -2091,14 +2097,20 @@
       "ongoing": false
     },
     {
+      "id": "anilist-68071",
+      "name": "Spirit Circle",
+      "volumeCount": 6,
+      "ongoing": false
+    },
+    {
       "id": "anilist-85616",
       "name": "Seaside Stranger: Umibe no Étranger",
       "volumeCount": 1,
       "ongoing": false
     },
     {
-      "id": "anilist-68071",
-      "name": "Spirit Circle",
+      "id": "anilist-112621",
+      "name": "I Can't Say No to the Lonely Girl",
       "volumeCount": 6,
       "ongoing": false
     },
@@ -2106,12 +2118,6 @@
       "id": "anilist-112544",
       "name": "Kowloon Generic Romance",
       "volumeCount": 12,
-      "ongoing": false
-    },
-    {
-      "id": "anilist-112621",
-      "name": "I Can't Say No to the Lonely Girl",
-      "volumeCount": 6,
       "ongoing": false
     },
     {
