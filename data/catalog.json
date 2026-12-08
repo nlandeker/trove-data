@@ -2,7 +2,7 @@
   "version": 2,
   "currency": "EUR",
   "_attribution": "LEGO data: Rebrickable (rebrickable.com) + Brickset (brickset.com). Not affiliated with or endorsed by The LEGO Group.",
-  "_generated": "2026-12-07T13:06:44Z",
+  "_generated": "2026-12-08T14:14:45Z",
   "items": [
     {
       "id": "001",
@@ -32622,8 +32622,8 @@
         "USD": 159.99,
         "GBP": 139.99
       },
-      "lifecycleStatus": "AVAILABLE",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2026-12-07",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -37707,7 +37707,7 @@
         "USD": 14.99,
         "GBP": 12.99
       },
-      "lifecycleStatus": "RETIRING_SOON",
+      "lifecycleStatus": "AVAILABLE",
       "retirementDate": null,
       "marketPrice": null,
       "year": 2026,
@@ -62097,7 +62097,7 @@
         "GBP": 29.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-13",
+      "retirementDate": "2026-12-07",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -85264,8 +85264,8 @@
         "USD": 49.99,
         "GBP": 44.99
       },
-      "lifecycleStatus": "RETIRING_SOON",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2026-12-07",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -85913,8 +85913,8 @@
         "USD": 34.99,
         "GBP": 29.99
       },
-      "lifecycleStatus": "RETIRING_SOON",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2026-12-07",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -86421,8 +86421,8 @@
         "USD": 24.99,
         "GBP": 19.99
       },
-      "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-04",
+      "lifecycleStatus": "RETIRING_SOON",
+      "retirementDate": null,
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -102155,7 +102155,7 @@
         "GBP": 34.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-06",
+      "retirementDate": "2026-10-05",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -102307,7 +102307,7 @@
         "GBP": 89.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-01",
+      "retirementDate": "2026-11-23",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -104647,7 +104647,7 @@
         "GBP": 79.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-30",
+      "retirementDate": "2026-12-07",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -104976,8 +104976,8 @@
         "USD": 149.99,
         "GBP": 139.99
       },
-      "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-06",
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -107733,7 +107733,7 @@
         "GBP": 89.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-02",
+      "retirementDate": "2026-12-04",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -107771,7 +107771,7 @@
         "GBP": 17.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-02",
+      "retirementDate": "2026-12-04",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -108109,7 +108109,7 @@
         "GBP": 44.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-28",
+      "retirementDate": "2026-12-05",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -108279,8 +108279,8 @@
         "USD": 49.99,
         "GBP": 44.99
       },
-      "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-02",
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -108564,8 +108564,8 @@
         "USD": 399.99,
         "GBP": 319.99
       },
-      "lifecycleStatus": "AVAILABLE",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2026-12-07",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -108583,8 +108583,8 @@
         "USD": 9.99,
         "GBP": 8.99
       },
-      "lifecycleStatus": "RETIRING_SOON",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2026-12-07",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -146752,7 +146752,7 @@
       "themeOrSeries": "City",
       "retailPrice": null,
       "prices": {},
-      "lifecycleStatus": "RETIRING_SOON",
+      "lifecycleStatus": "AVAILABLE",
       "retirementDate": null,
       "marketPrice": null,
       "year": 2024,
@@ -148272,7 +148272,7 @@
         "GBP": 19.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-29",
+      "retirementDate": "2026-12-07",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -160539,6 +160539,21 @@
       "retirementDate": null,
       "marketPrice": null,
       "year": 2000,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "6586965",
+      "category": "LEGO",
+      "name": "Play Day 2025 - Duck Marionette",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/6586965-1/185468.jpg",
+      "themeOrSeries": "LEGO Exclusive",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2025,
       "volumeCount": null,
       "ongoing": null
     },
@@ -180630,7 +180645,7 @@
         "GBP": 44.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-30",
+      "retirementDate": "2026-11-29",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -180808,7 +180823,7 @@
         "GBP": 59.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-30",
+      "retirementDate": "2026-10-03",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -183162,7 +183177,7 @@
         "GBP": 34.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-02",
+      "retirementDate": "2026-12-06",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -194297,7 +194312,7 @@
         "GBP": 44.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-02",
+      "retirementDate": "2026-11-27",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -203045,7 +203060,7 @@
         "GBP": 24.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-23",
+      "retirementDate": "2026-12-07",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -207345,7 +207360,7 @@
         "GBP": 39.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-30",
+      "retirementDate": "2026-11-22",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -207760,7 +207775,7 @@
         "GBP": 34.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-29",
+      "retirementDate": "2026-12-07",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -208545,7 +208560,7 @@
         "GBP": 34.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-09-24",
+      "retirementDate": "2026-12-07",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -252054,6 +252069,21 @@
       "id": "9788325348410",
       "category": "LEGO",
       "name": "Friends: Time to Play",
+      "imageURL": "",
+      "themeOrSeries": "Books",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2025,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "9788325348427",
+      "category": "LEGO",
+      "name": "Jurassic World: Time to Play",
       "imageURL": "",
       "themeOrSeries": "Books",
       "retailPrice": null,
