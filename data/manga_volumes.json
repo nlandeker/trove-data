@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_generated": "2026-12-08T15:04:17Z",
+  "_generated": "2026-12-09T17:34:14Z",
   "items": [
     {
       "id": "anilist-105778",
@@ -281,7 +281,7 @@
     {
       "id": "anilist-140475",
       "name": "The Fragrant Flower Blooms With Dignity",
-      "volumeCount": 24,
+      "volumeCount": 25,
       "ongoing": true
     },
     {
@@ -423,15 +423,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-86218",
-      "name": "Bloom Into You",
-      "volumeCount": 8,
-      "ongoing": false
-    },
-    {
       "id": "anilist-111233",
       "name": "Call of the Night",
       "volumeCount": 20,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-86218",
+      "name": "Bloom Into You",
+      "volumeCount": 8,
       "ongoing": false
     },
     {
@@ -537,15 +537,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30336",
-      "name": "GTO: Great Teacher Onizuka",
-      "volumeCount": 25,
-      "ongoing": false
-    },
-    {
       "id": "anilist-100954",
       "name": "Sweet Home",
       "volumeCount": 12,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-30336",
+      "name": "GTO: Great Teacher Onizuka",
+      "volumeCount": 25,
       "ongoing": false
     },
     {
@@ -573,16 +573,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-74485",
-      "name": "The Seven Deadly Sins",
-      "volumeCount": 41,
-      "ongoing": false
-    },
-    {
       "id": "anilist-149544",
       "name": "The Guy She Was Interested In Wasn't a Guy at All",
       "volumeCount": 4,
       "ongoing": true
+    },
+    {
+      "id": "anilist-74485",
+      "name": "The Seven Deadly Sins",
+      "volumeCount": 41,
+      "ongoing": false
     },
     {
       "id": "anilist-33731",
@@ -597,15 +597,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30042",
-      "name": "Dragon Ball",
-      "volumeCount": 42,
-      "ongoing": false
-    },
-    {
       "id": "anilist-51525",
       "name": "Yona of the Dawn",
       "volumeCount": 48,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-30042",
+      "name": "Dragon Ball",
+      "volumeCount": 42,
       "ongoing": false
     },
     {
@@ -639,9 +639,9 @@
       "ongoing": true
     },
     {
-      "id": "anilist-97830",
-      "name": "To Your Eternity",
-      "volumeCount": 25,
+      "id": "anilist-105393",
+      "name": "A Returner's Magic Should Be Special",
+      "volumeCount": 6,
       "ongoing": false
     },
     {
@@ -651,9 +651,9 @@
       "ongoing": true
     },
     {
-      "id": "anilist-105393",
-      "name": "A Returner's Magic Should Be Special",
-      "volumeCount": 6,
+      "id": "anilist-97830",
+      "name": "To Your Eternity",
+      "volumeCount": 25,
       "ongoing": false
     },
     {
@@ -759,15 +759,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-105097",
-      "name": "Mieruko-chan",
-      "volumeCount": 15,
+      "id": "anilist-144957",
+      "name": "The World After the Fall",
+      "volumeCount": 3,
       "ongoing": true
     },
     {
-      "id": "anilist-144957",
-      "name": "The World After the Fall",
-      "volumeCount": 9,
+      "id": "anilist-105097",
+      "name": "Mieruko-chan",
+      "volumeCount": 15,
       "ongoing": true
     },
     {
@@ -863,7 +863,7 @@
     {
       "id": "anilist-86099",
       "name": "Wind Breaker",
-      "volumeCount": 27,
+      "volumeCount": 28,
       "ongoing": false
     },
     {
@@ -927,15 +927,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-33008",
-      "name": "JoJo's Bizarre Adventure Part 5: Golden Wind",
-      "volumeCount": 17,
-      "ongoing": false
-    },
-    {
       "id": "anilist-38586",
       "name": "THE BREAKER",
       "volumeCount": 10,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-33008",
+      "name": "JoJo's Bizarre Adventure Part 5: Golden Wind",
+      "volumeCount": 17,
       "ongoing": false
     },
     {
@@ -1047,15 +1047,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-33006",
-      "name": "JoJo's Bizarre Adventure Part 4: Diamond is Unbreakable",
-      "volumeCount": 18,
-      "ongoing": false
-    },
-    {
       "id": "anilist-101557",
       "name": "The Dangers in My Heart",
       "volumeCount": 14,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-33006",
+      "name": "JoJo's Bizarre Adventure Part 4: Diamond is Unbreakable",
+      "volumeCount": 18,
       "ongoing": false
     },
     {
@@ -1113,14 +1113,14 @@
       "ongoing": false
     },
     {
-      "id": "anilist-98361",
-      "name": "Three Days of Happiness",
+      "id": "anilist-47465",
+      "name": "Memories of Emanon",
       "volumeCount": 1,
       "ongoing": false
     },
     {
-      "id": "anilist-47465",
-      "name": "Memories of Emanon",
+      "id": "anilist-98361",
+      "name": "Three Days of Happiness",
       "volumeCount": 1,
       "ongoing": false
     },
@@ -1173,16 +1173,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30145",
-      "name": "BECK",
-      "volumeCount": 34,
-      "ongoing": false
-    },
-    {
       "id": "anilist-109285",
       "name": "Skip and Loafer",
       "volumeCount": 14,
       "ongoing": true
+    },
+    {
+      "id": "anilist-30145",
+      "name": "BECK",
+      "volumeCount": 34,
+      "ongoing": false
     },
     {
       "id": "anilist-76716",
@@ -1251,16 +1251,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-43702",
-      "name": "My Little Monster",
-      "volumeCount": 13,
-      "ongoing": false
-    },
-    {
       "id": "anilist-180752",
       "name": "Ichi the Witch",
       "volumeCount": 11,
       "ongoing": true
+    },
+    {
+      "id": "anilist-43702",
+      "name": "My Little Monster",
+      "volumeCount": 13,
+      "ongoing": false
     },
     {
       "id": "anilist-87321",
@@ -1485,15 +1485,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30481",
-      "name": "Planetes",
-      "volumeCount": 4,
-      "ongoing": false
-    },
-    {
       "id": "anilist-107279",
       "name": "Aoashi",
       "volumeCount": 40,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-30481",
+      "name": "Planetes",
+      "volumeCount": 4,
       "ongoing": false
     },
     {
@@ -1503,15 +1503,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-31474",
-      "name": "Devilman",
-      "volumeCount": 5,
-      "ongoing": false
-    },
-    {
       "id": "anilist-117620",
       "name": "The Summer You Were There",
       "volumeCount": 6,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-31474",
+      "name": "Devilman",
+      "volumeCount": 5,
       "ongoing": false
     },
     {
@@ -1659,16 +1659,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-40010",
-      "name": "Beelzebub",
-      "volumeCount": 28,
-      "ongoing": false
-    },
-    {
       "id": "anilist-114383",
       "name": "A Couple of Cuckoos",
       "volumeCount": 34,
       "ongoing": true
+    },
+    {
+      "id": "anilist-40010",
+      "name": "Beelzebub",
+      "volumeCount": 28,
+      "ongoing": false
     },
     {
       "id": "anilist-66413",
@@ -1725,10 +1725,10 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30894",
-      "name": "Rosario+Vampire",
-      "volumeCount": 10,
-      "ongoing": false
+      "id": "anilist-201773",
+      "name": "Haimiya Is Scary Cute",
+      "volumeCount": 4,
+      "ongoing": true
     },
     {
       "id": "anilist-176740",
@@ -1737,16 +1737,16 @@
       "ongoing": true
     },
     {
+      "id": "anilist-30894",
+      "name": "Rosario+Vampire",
+      "volumeCount": 10,
+      "ongoing": false
+    },
+    {
       "id": "anilist-30584",
       "name": "Future Diary",
       "volumeCount": 12,
       "ongoing": false
-    },
-    {
-      "id": "anilist-201773",
-      "name": "Haimiya Is Scary Cute",
-      "volumeCount": 4,
-      "ongoing": true
     },
     {
       "id": "anilist-153432",
@@ -1797,15 +1797,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-67707",
-      "name": "Your Lie in April",
-      "volumeCount": 11,
-      "ongoing": false
-    },
-    {
       "id": "anilist-120502",
       "name": "In the Clear Moonlit Dusk",
       "volumeCount": 12,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-67707",
+      "name": "Your Lie in April",
+      "volumeCount": 11,
       "ongoing": false
     },
     {
@@ -1817,8 +1817,14 @@
     {
       "id": "anilist-135083",
       "name": "WIND BREAKER",
-      "volumeCount": 27,
+      "volumeCount": 28,
       "ongoing": true
+    },
+    {
+      "id": "anilist-110605",
+      "name": "Leviathan",
+      "volumeCount": 9,
+      "ongoing": false
     },
     {
       "id": "anilist-116266",
@@ -1833,21 +1839,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-110605",
-      "name": "Leviathan",
-      "volumeCount": 9,
+      "id": "anilist-159142",
+      "name": "Firefly Wedding",
+      "volumeCount": 13,
       "ongoing": false
     },
     {
       "id": "anilist-104241",
       "name": "How Do We Relationship?",
       "volumeCount": 14,
-      "ongoing": false
-    },
-    {
-      "id": "anilist-159142",
-      "name": "Firefly Wedding",
-      "volumeCount": 13,
       "ongoing": false
     },
     {
@@ -1881,12 +1881,6 @@
       "ongoing": false
     },
     {
-      "id": "anilist-50593",
-      "name": "Btooom!",
-      "volumeCount": 27,
-      "ongoing": false
-    },
-    {
       "id": "anilist-147997",
       "name": "You and I Are Polar Opposites",
       "volumeCount": 8,
@@ -1899,15 +1893,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-48597",
-      "name": "Sankarea: Undying Love",
-      "volumeCount": 11,
+      "id": "anilist-50593",
+      "name": "Btooom!",
+      "volumeCount": 27,
       "ongoing": false
     },
     {
-      "id": "anilist-65719",
-      "name": "Like a Butterfly",
-      "volumeCount": 12,
+      "id": "anilist-48597",
+      "name": "Sankarea: Undying Love",
+      "volumeCount": 11,
       "ongoing": false
     },
     {
@@ -1917,9 +1911,21 @@
       "ongoing": true
     },
     {
+      "id": "anilist-65719",
+      "name": "Like a Butterfly",
+      "volumeCount": 12,
+      "ongoing": false
+    },
+    {
       "id": "anilist-113055",
       "name": "The Remarried Empress",
       "volumeCount": 11,
+      "ongoing": true
+    },
+    {
+      "id": "anilist-153880",
+      "name": "The Art of Reincarnation",
+      "volumeCount": 12,
       "ongoing": true
     },
     {
@@ -1933,12 +1939,6 @@
       "name": "School-Live!",
       "volumeCount": 12,
       "ongoing": false
-    },
-    {
-      "id": "anilist-153880",
-      "name": "The Art of Reincarnation",
-      "volumeCount": 12,
-      "ongoing": true
     },
     {
       "id": "anilist-125624",
@@ -2001,15 +2001,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30735",
-      "name": "Black Lagoon",
-      "volumeCount": 14,
-      "ongoing": true
-    },
-    {
       "id": "anilist-85495",
       "name": "Re:Monster",
       "volumeCount": 9,
+      "ongoing": true
+    },
+    {
+      "id": "anilist-30735",
+      "name": "Black Lagoon",
+      "volumeCount": 14,
       "ongoing": true
     },
     {
@@ -2025,10 +2025,10 @@
       "ongoing": false
     },
     {
-      "id": "anilist-40552",
-      "name": "Lucifer and the Biscuit Hammer",
-      "volumeCount": 10,
-      "ongoing": false
+      "id": "anilist-143031",
+      "name": "I Want to End This Love Game",
+      "volumeCount": 9,
+      "ongoing": true
     },
     {
       "id": "anilist-111258",
@@ -2037,15 +2037,9 @@
       "ongoing": true
     },
     {
-      "id": "anilist-143031",
-      "name": "I Want to End This Love Game",
-      "volumeCount": 9,
-      "ongoing": true
-    },
-    {
-      "id": "anilist-30933",
-      "name": "Elfen Lied",
-      "volumeCount": 12,
+      "id": "anilist-40552",
+      "name": "Lucifer and the Biscuit Hammer",
+      "volumeCount": 10,
       "ongoing": false
     },
     {
@@ -2055,15 +2049,21 @@
       "ongoing": true
     },
     {
-      "id": "anilist-78151",
-      "name": "World Trigger",
-      "volumeCount": 30,
-      "ongoing": true
+      "id": "anilist-30933",
+      "name": "Elfen Lied",
+      "volumeCount": 12,
+      "ongoing": false
     },
     {
       "id": "anilist-171729",
       "name": "Love Bullet",
       "volumeCount": 2,
+      "ongoing": true
+    },
+    {
+      "id": "anilist-78151",
+      "name": "World Trigger",
+      "volumeCount": 30,
       "ongoing": true
     },
     {
@@ -2133,6 +2133,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-125116",
+      "name": "Wistoria: Wand and Sword",
+      "volumeCount": 17,
+      "ongoing": true
+    },
+    {
       "id": "anilist-109728",
       "name": "The Ice Guy and the Cool Girl",
       "volumeCount": 12,
@@ -2145,15 +2151,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-125116",
-      "name": "Wistoria: Wand and Sword",
-      "volumeCount": 16,
+      "id": "anilist-169272",
+      "name": "Tune In to the Midnight Heart",
+      "volumeCount": 15,
       "ongoing": true
     },
     {
       "id": "anilist-103255",
       "name": "Fairy Tail: 100 Years Quest",
-      "volumeCount": 24,
+      "volumeCount": 25,
       "ongoing": true
     },
     {
@@ -2167,12 +2173,6 @@
       "name": "Sensei wa Koi wo Oshierarenai",
       "volumeCount": 7,
       "ongoing": false
-    },
-    {
-      "id": "anilist-169272",
-      "name": "Tune In to the Midnight Heart",
-      "volumeCount": 15,
-      "ongoing": true
     },
     {
       "id": "anilist-141479",
@@ -2193,6 +2193,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-120440",
+      "name": "Positively Yours",
+      "volumeCount": 8,
+      "ongoing": false
+    },
+    {
       "id": "anilist-30050",
       "name": "Shaman King",
       "volumeCount": 32,
@@ -2208,12 +2214,6 @@
       "id": "anilist-44893",
       "name": "Bakemonogatari: Monster Tale",
       "volumeCount": 2,
-      "ongoing": false
-    },
-    {
-      "id": "anilist-120440",
-      "name": "Positively Yours",
-      "volumeCount": 8,
       "ongoing": false
     },
     {
@@ -2253,22 +2253,28 @@
       "ongoing": true
     },
     {
-      "id": "anilist-54903",
-      "name": "GANGSTA.",
-      "volumeCount": 9,
-      "ongoing": true
-    },
-    {
       "id": "anilist-99549",
       "name": "Karakai Jouzu no (Moto) Takagi-san",
       "volumeCount": 23,
       "ongoing": false
     },
     {
+      "id": "anilist-54903",
+      "name": "GANGSTA.",
+      "volumeCount": 9,
+      "ongoing": true
+    },
+    {
       "id": "anilist-30085",
       "name": "Azumanga Daioh",
       "volumeCount": 4,
       "ongoing": false
+    },
+    {
+      "id": "anilist-107540",
+      "name": "Loner Life in Another World",
+      "volumeCount": 19,
+      "ongoing": true
     },
     {
       "id": "anilist-31149",
@@ -2295,21 +2301,9 @@
       "ongoing": true
     },
     {
-      "id": "anilist-107540",
-      "name": "Loner Life in Another World",
-      "volumeCount": 19,
-      "ongoing": true
-    },
-    {
       "id": "anilist-30092",
       "name": "Sailor Moon",
       "volumeCount": 18,
-      "ongoing": false
-    },
-    {
-      "id": "anilist-68105",
-      "name": "Kase-san and...",
-      "volumeCount": 5,
       "ongoing": false
     },
     {
@@ -2319,16 +2313,16 @@
       "ongoing": false
     },
     {
+      "id": "anilist-68105",
+      "name": "Kase-san and...",
+      "volumeCount": 5,
+      "ongoing": false
+    },
+    {
       "id": "anilist-86720",
       "name": "Helck",
       "volumeCount": 12,
       "ongoing": false
-    },
-    {
-      "id": "anilist-98466",
-      "name": "Kemono Jihen",
-      "volumeCount": 26,
-      "ongoing": true
     },
     {
       "id": "anilist-130300",
@@ -2337,10 +2331,10 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30904",
-      "name": "Lone Wolf and Cub",
-      "volumeCount": 28,
-      "ongoing": false
+      "id": "anilist-98466",
+      "name": "Kemono Jihen",
+      "volumeCount": 26,
+      "ongoing": true
     },
     {
       "id": "anilist-118695",
@@ -2352,6 +2346,12 @@
       "id": "anilist-110785",
       "name": "2.5 Dimensional Seduction",
       "volumeCount": 25,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-30904",
+      "name": "Lone Wolf and Cub",
+      "volumeCount": 28,
       "ongoing": false
     },
     {
