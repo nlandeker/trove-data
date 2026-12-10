@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_generated": "2026-12-09T17:34:14Z",
+  "_generated": "2026-12-10T19:06:58Z",
   "items": [
     {
       "id": "anilist-105778",
@@ -61,6 +61,12 @@
       "name": "My Hero Academia",
       "volumeCount": 42,
       "ongoing": false
+    },
+    {
+      "id": "anilist-74347",
+      "name": "One-Punch Man",
+      "volumeCount": 38,
+      "ongoing": true
     },
     {
       "id": "anilist-30656",
@@ -513,6 +519,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-86551",
+      "name": "Made in Abyss",
+      "volumeCount": 15,
+      "ongoing": true
+    },
+    {
       "id": "anilist-33031",
       "name": "Pandora Hearts",
       "volumeCount": 24,
@@ -543,15 +555,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30336",
-      "name": "GTO: Great Teacher Onizuka",
-      "volumeCount": 25,
-      "ongoing": false
-    },
-    {
       "id": "anilist-132182",
       "name": "Blue Box",
       "volumeCount": 28,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-30336",
+      "name": "GTO: Great Teacher Onizuka",
+      "volumeCount": 25,
       "ongoing": false
     },
     {
@@ -747,21 +759,21 @@
       "ongoing": true
     },
     {
-      "id": "anilist-86300",
-      "name": "Tomo-chan is a Girl!",
-      "volumeCount": 8,
-      "ongoing": false
-    },
-    {
       "id": "anilist-119174",
       "name": "The Boxer",
       "volumeCount": 13,
       "ongoing": false
     },
     {
+      "id": "anilist-86300",
+      "name": "Tomo-chan is a Girl!",
+      "volumeCount": 8,
+      "ongoing": false
+    },
+    {
       "id": "anilist-144957",
       "name": "The World After the Fall",
-      "volumeCount": 3,
+      "volumeCount": 9,
       "ongoing": true
     },
     {
@@ -789,16 +801,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-73661",
-      "name": "Seraph of the End: Vampire Reign",
-      "volumeCount": 37,
-      "ongoing": false
-    },
-    {
       "id": "anilist-118408",
       "name": "Villains Are Destined to Die",
       "volumeCount": 9,
       "ongoing": true
+    },
+    {
+      "id": "anilist-73661",
+      "name": "Seraph of the End: Vampire Reign",
+      "volumeCount": 37,
+      "ongoing": false
     },
     {
       "id": "anilist-39711",
@@ -903,14 +915,14 @@
       "ongoing": false
     },
     {
-      "id": "anilist-87347",
-      "name": "Given",
+      "id": "anilist-107521",
+      "name": "Who Made Me a Princess",
       "volumeCount": 9,
       "ongoing": false
     },
     {
-      "id": "anilist-107521",
-      "name": "Who Made Me a Princess",
+      "id": "anilist-87347",
+      "name": "Given",
       "volumeCount": 9,
       "ongoing": false
     },
@@ -1335,16 +1347,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-107987",
-      "name": "Whisper Me a Love Song",
-      "volumeCount": 13,
-      "ongoing": true
-    },
-    {
       "id": "anilist-104973",
       "name": "The Reason Why Raeliana Ended Up at the Duke's Mansion",
       "volumeCount": 9,
       "ongoing": false
+    },
+    {
+      "id": "anilist-107987",
+      "name": "Whisper Me a Love Song",
+      "volumeCount": 13,
+      "ongoing": true
     },
     {
       "id": "anilist-114791",
@@ -1509,15 +1521,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-31474",
-      "name": "Devilman",
-      "volumeCount": 5,
-      "ongoing": false
-    },
-    {
       "id": "anilist-115000",
       "name": "Unholy Blood",
       "volumeCount": 8,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-31474",
+      "name": "Devilman",
+      "volumeCount": 5,
       "ongoing": false
     },
     {
@@ -1569,15 +1581,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-86526",
-      "name": "Platinum End",
-      "volumeCount": 14,
-      "ongoing": false
-    },
-    {
       "id": "anilist-75143",
       "name": "Kono Oto Tomare!",
       "volumeCount": 35,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-86526",
+      "name": "Platinum End",
+      "volumeCount": 14,
       "ongoing": false
     },
     {
@@ -1605,15 +1617,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-111149",
-      "name": "Mission: Yozakura Family",
-      "volumeCount": 29,
-      "ongoing": false
-    },
-    {
       "id": "anilist-198372",
       "name": "Jujutsu Kaisen Modulo",
       "volumeCount": 3,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-111149",
+      "name": "Mission: Yozakura Family",
+      "volumeCount": 29,
       "ongoing": false
     },
     {
@@ -1707,15 +1719,21 @@
       "ongoing": false
     },
     {
+      "id": "anilist-152404",
+      "name": "Alya Sometimes Hides Her Feelings in Russian",
+      "volumeCount": 12,
+      "ongoing": true
+    },
+    {
       "id": "anilist-103082",
       "name": "Pumpkin Night",
       "volumeCount": 18,
       "ongoing": true
     },
     {
-      "id": "anilist-152404",
-      "name": "Alya Sometimes Hides Her Feelings in Russian",
-      "volumeCount": 12,
+      "id": "anilist-201773",
+      "name": "Haimiya Is Scary Cute",
+      "volumeCount": 4,
       "ongoing": true
     },
     {
@@ -1723,12 +1741,6 @@
       "name": "Chihayafuru",
       "volumeCount": 50,
       "ongoing": false
-    },
-    {
-      "id": "anilist-201773",
-      "name": "Haimiya Is Scary Cute",
-      "volumeCount": 4,
-      "ongoing": true
     },
     {
       "id": "anilist-176740",
@@ -1743,16 +1755,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30584",
-      "name": "Future Diary",
-      "volumeCount": 12,
-      "ongoing": false
-    },
-    {
       "id": "anilist-153432",
       "name": "The Reaper",
       "volumeCount": 4,
       "ongoing": true
+    },
+    {
+      "id": "anilist-30584",
+      "name": "Future Diary",
+      "volumeCount": 12,
+      "ongoing": false
     },
     {
       "id": "anilist-57231",
@@ -1791,15 +1803,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-52651",
-      "name": "THE BREAKER - NEW WAVES",
-      "volumeCount": 20,
-      "ongoing": false
-    },
-    {
       "id": "anilist-120502",
       "name": "In the Clear Moonlit Dusk",
       "volumeCount": 12,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-52651",
+      "name": "THE BREAKER - NEW WAVES",
+      "volumeCount": 20,
       "ongoing": false
     },
     {
@@ -1827,9 +1839,9 @@
       "ongoing": false
     },
     {
-      "id": "anilist-116266",
-      "name": "Girlfriend, Girlfriend",
-      "volumeCount": 16,
+      "id": "anilist-159142",
+      "name": "Firefly Wedding",
+      "volumeCount": 13,
       "ongoing": false
     },
     {
@@ -1839,9 +1851,9 @@
       "ongoing": true
     },
     {
-      "id": "anilist-159142",
-      "name": "Firefly Wedding",
-      "volumeCount": 13,
+      "id": "anilist-116266",
+      "name": "Girlfriend, Girlfriend",
+      "volumeCount": 16,
       "ongoing": false
     },
     {
@@ -1935,15 +1947,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-85235",
-      "name": "School-Live!",
-      "volumeCount": 12,
-      "ongoing": false
-    },
-    {
       "id": "anilist-125624",
       "name": "Even If You Slit My Mouth",
       "volumeCount": 11,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-85235",
+      "name": "School-Live!",
+      "volumeCount": 12,
       "ongoing": false
     },
     {
@@ -2019,16 +2031,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-70171",
-      "name": "My Youth Romantic Comedy Is Wrong, As I Expected",
-      "volumeCount": 18,
-      "ongoing": false
-    },
-    {
       "id": "anilist-143031",
       "name": "I Want to End This Love Game",
       "volumeCount": 9,
       "ongoing": true
+    },
+    {
+      "id": "anilist-70171",
+      "name": "My Youth Romantic Comedy Is Wrong, As I Expected",
+      "volumeCount": 18,
+      "ongoing": false
     },
     {
       "id": "anilist-111258",
@@ -2073,16 +2085,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-34571",
-      "name": "Snow White with the Red Hair",
-      "volumeCount": 27,
-      "ongoing": true
-    },
-    {
       "id": "anilist-68071",
       "name": "Spirit Circle",
       "volumeCount": 6,
       "ongoing": false
+    },
+    {
+      "id": "anilist-34571",
+      "name": "Snow White with the Red Hair",
+      "volumeCount": 27,
+      "ongoing": true
     },
     {
       "id": "anilist-86549",
@@ -2187,15 +2199,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-96518",
-      "name": "Bokutachi ga Yarimashita",
-      "volumeCount": 9,
-      "ongoing": false
-    },
-    {
       "id": "anilist-120440",
       "name": "Positively Yours",
       "volumeCount": 8,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-96518",
+      "name": "Bokutachi ga Yarimashita",
+      "volumeCount": 9,
       "ongoing": false
     },
     {
@@ -2241,22 +2253,28 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30142",
-      "name": "Battle Royale",
-      "volumeCount": 15,
-      "ongoing": false
-    },
-    {
       "id": "anilist-86303",
       "name": "Miss Kobayashi's Dragon Maid",
       "volumeCount": 20,
       "ongoing": true
     },
     {
+      "id": "anilist-30142",
+      "name": "Battle Royale",
+      "volumeCount": 15,
+      "ongoing": false
+    },
+    {
       "id": "anilist-99549",
       "name": "Karakai Jouzu no (Moto) Takagi-san",
       "volumeCount": 23,
       "ongoing": false
+    },
+    {
+      "id": "anilist-107540",
+      "name": "Loner Life in Another World",
+      "volumeCount": 19,
+      "ongoing": true
     },
     {
       "id": "anilist-54903",
@@ -2271,21 +2289,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-107540",
-      "name": "Loner Life in Another World",
-      "volumeCount": 19,
-      "ongoing": true
+      "id": "anilist-30671",
+      "name": "To Love Ru",
+      "volumeCount": 18,
+      "ongoing": false
     },
     {
       "id": "anilist-31149",
       "name": "Fist of the North Star",
       "volumeCount": 27,
-      "ongoing": false
-    },
-    {
-      "id": "anilist-30671",
-      "name": "To Love Ru",
-      "volumeCount": 18,
       "ongoing": false
     },
     {
@@ -2319,27 +2331,27 @@
       "ongoing": false
     },
     {
-      "id": "anilist-86720",
-      "name": "Helck",
-      "volumeCount": 12,
-      "ongoing": false
-    },
-    {
       "id": "anilist-130300",
       "name": "Father, I Don't Want this Marriage",
       "volumeCount": 8,
       "ongoing": false
     },
     {
-      "id": "anilist-98466",
-      "name": "Kemono Jihen",
-      "volumeCount": 26,
-      "ongoing": true
+      "id": "anilist-86720",
+      "name": "Helck",
+      "volumeCount": 12,
+      "ongoing": false
     },
     {
       "id": "anilist-118695",
       "name": "I’m in Love with the Villainess",
       "volumeCount": 5,
+      "ongoing": true
+    },
+    {
+      "id": "anilist-98466",
+      "name": "Kemono Jihen",
+      "volumeCount": 26,
       "ongoing": true
     },
     {
@@ -2361,15 +2373,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-39115",
-      "name": "Spice & Wolf",
-      "volumeCount": 24,
-      "ongoing": true
-    },
-    {
       "id": "anilist-100207",
       "name": "The Great Jahy Will Not Be Defeated!",
       "volumeCount": 12,
+      "ongoing": true
+    },
+    {
+      "id": "anilist-39115",
+      "name": "Spice & Wolf",
+      "volumeCount": 24,
       "ongoing": true
     }
   ]
