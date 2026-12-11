@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_generated": "2026-12-10T19:06:58Z",
+  "_generated": "2026-12-11T20:21:32Z",
   "items": [
     {
       "id": "anilist-105778",
@@ -61,12 +61,6 @@
       "name": "My Hero Academia",
       "volumeCount": 42,
       "ongoing": false
-    },
-    {
-      "id": "anilist-74347",
-      "name": "One-Punch Man",
-      "volumeCount": 38,
-      "ongoing": true
     },
     {
       "id": "anilist-30656",
@@ -471,12 +465,6 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30104",
-      "name": "Yotsuba&!",
-      "volumeCount": 16,
-      "ongoing": true
-    },
-    {
       "id": "anilist-55515",
       "name": "JoJo’s Bizarre Adventure: Part 8—JoJolion",
       "volumeCount": 27,
@@ -831,9 +819,9 @@
       "ongoing": false
     },
     {
-      "id": "anilist-85802",
-      "name": "Domestic Girlfriend",
-      "volumeCount": 28,
+      "id": "anilist-85911",
+      "name": "Tomodachi Game",
+      "volumeCount": 26,
       "ongoing": false
     },
     {
@@ -843,9 +831,9 @@
       "ongoing": true
     },
     {
-      "id": "anilist-85911",
-      "name": "Tomodachi Game",
-      "volumeCount": 26,
+      "id": "anilist-85802",
+      "name": "Domestic Girlfriend",
+      "volumeCount": 28,
       "ongoing": false
     },
     {
@@ -1125,14 +1113,14 @@
       "ongoing": false
     },
     {
-      "id": "anilist-47465",
-      "name": "Memories of Emanon",
+      "id": "anilist-98361",
+      "name": "Three Days of Happiness",
       "volumeCount": 1,
       "ongoing": false
     },
     {
-      "id": "anilist-98361",
-      "name": "Three Days of Happiness",
+      "id": "anilist-47465",
+      "name": "Memories of Emanon",
       "volumeCount": 1,
       "ongoing": false
     },
@@ -1439,7 +1427,7 @@
     {
       "id": "anilist-105263",
       "name": "Dai Dark",
-      "volumeCount": 9,
+      "volumeCount": 10,
       "ongoing": true
     },
     {
@@ -1767,16 +1755,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-57231",
-      "name": "Daytime Shooting Star",
-      "volumeCount": 12,
-      "ongoing": false
-    },
-    {
       "id": "anilist-87225",
       "name": "Tsukimichi: Moonlit Fantasy",
       "volumeCount": 20,
       "ongoing": true
+    },
+    {
+      "id": "anilist-57231",
+      "name": "Daytime Shooting Star",
+      "volumeCount": 12,
+      "ongoing": false
     },
     {
       "id": "anilist-141261",
@@ -1887,15 +1875,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-97842",
-      "name": "My Hero Academia: Vigilantes",
-      "volumeCount": 15,
-      "ongoing": false
-    },
-    {
       "id": "anilist-147997",
       "name": "You and I Are Polar Opposites",
       "volumeCount": 8,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-97842",
+      "name": "My Hero Academia: Vigilantes",
+      "volumeCount": 15,
       "ongoing": false
     },
     {
@@ -1923,16 +1911,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-65719",
-      "name": "Like a Butterfly",
-      "volumeCount": 12,
-      "ongoing": false
-    },
-    {
       "id": "anilist-113055",
       "name": "The Remarried Empress",
       "volumeCount": 11,
       "ongoing": true
+    },
+    {
+      "id": "anilist-65719",
+      "name": "Like a Butterfly",
+      "volumeCount": 12,
+      "ongoing": false
     },
     {
       "id": "anilist-153880",
@@ -2211,15 +2199,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30050",
-      "name": "Shaman King",
-      "volumeCount": 32,
-      "ongoing": false
-    },
-    {
       "id": "anilist-30106",
       "name": "Cardcaptor Sakura",
       "volumeCount": 12,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-30050",
+      "name": "Shaman King",
+      "volumeCount": 32,
       "ongoing": false
     },
     {
@@ -2247,16 +2235,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-35293",
-      "name": "Doubt",
-      "volumeCount": 4,
-      "ongoing": false
-    },
-    {
       "id": "anilist-86303",
       "name": "Miss Kobayashi's Dragon Maid",
       "volumeCount": 20,
       "ongoing": true
+    },
+    {
+      "id": "anilist-35293",
+      "name": "Doubt",
+      "volumeCount": 4,
+      "ongoing": false
     },
     {
       "id": "anilist-30142",
@@ -2265,16 +2253,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-99549",
-      "name": "Karakai Jouzu no (Moto) Takagi-san",
-      "volumeCount": 23,
-      "ongoing": false
-    },
-    {
       "id": "anilist-107540",
       "name": "Loner Life in Another World",
       "volumeCount": 19,
       "ongoing": true
+    },
+    {
+      "id": "anilist-99549",
+      "name": "Karakai Jouzu no (Moto) Takagi-san",
+      "volumeCount": 23,
+      "ongoing": false
     },
     {
       "id": "anilist-54903",
@@ -2301,16 +2289,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-31131",
-      "name": "Freesia",
-      "volumeCount": 12,
-      "ongoing": false
-    },
-    {
       "id": "anilist-87234",
       "name": "The Elder Sister-Like One",
       "volumeCount": 6,
       "ongoing": true
+    },
+    {
+      "id": "anilist-31131",
+      "name": "Freesia",
+      "volumeCount": 12,
+      "ongoing": false
     },
     {
       "id": "anilist-30092",
@@ -2349,16 +2337,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-98466",
-      "name": "Kemono Jihen",
-      "volumeCount": 26,
-      "ongoing": true
-    },
-    {
       "id": "anilist-110785",
       "name": "2.5 Dimensional Seduction",
       "volumeCount": 25,
       "ongoing": false
+    },
+    {
+      "id": "anilist-98466",
+      "name": "Kemono Jihen",
+      "volumeCount": 26,
+      "ongoing": true
     },
     {
       "id": "anilist-30904",
