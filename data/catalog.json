@@ -2,7 +2,7 @@
   "version": 2,
   "currency": "EUR",
   "_attribution": "LEGO data: Rebrickable (rebrickable.com) + Brickset (brickset.com). Not affiliated with or endorsed by The LEGO Group.",
-  "_generated": "2026-12-12T17:59:53Z",
+  "_generated": "2026-12-13T17:24:00Z",
   "items": [
     {
       "id": "001",
@@ -6985,8 +6985,8 @@
         "USD": 29.99,
         "GBP": 24.99
       },
-      "lifecycleStatus": "RETIRING_SOON",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2026-12-12",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -32622,8 +32622,8 @@
         "USD": 159.99,
         "GBP": 139.99
       },
-      "lifecycleStatus": "AVAILABLE",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2026-12-12",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -32717,8 +32717,8 @@
         "USD": 349.99,
         "GBP": 269.99
       },
-      "lifecycleStatus": "AVAILABLE",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2026-12-12",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -61709,7 +61709,7 @@
         "GBP": 104.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-02",
+      "retirementDate": "2026-12-12",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -180780,7 +180780,7 @@
         "GBP": 44.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-29",
+      "retirementDate": "2026-12-12",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -194136,7 +194136,7 @@
         "GBP": 12.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-02",
+      "retirementDate": "2026-12-12",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -194861,7 +194861,7 @@
         "GBP": 139.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-09-14",
+      "retirementDate": "2026-12-12",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -208448,8 +208448,8 @@
         "USD": 64.99,
         "GBP": 54.99
       },
-      "lifecycleStatus": "RETIRING_SOON",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2026-12-12",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -214967,8 +214967,8 @@
         "USD": 89.99,
         "GBP": 69.99
       },
-      "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-30",
+      "lifecycleStatus": "RETIRING_SOON",
+      "retirementDate": null,
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -250521,6 +250521,36 @@
       "ongoing": null
     },
     {
+      "id": "9781837252718",
+      "category": "LEGO",
+      "name": "Harry Potter: Journey to Hogwarts",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/9781837252718-1/183499.jpg",
+      "themeOrSeries": "Books",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "9781837252770",
+      "category": "LEGO",
+      "name": "Minecraft: Mob House Mission: Search & Find Sticker Activity",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/9781837252770-1/185588.jpg",
+      "themeOrSeries": "Books",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
       "id": "9781838526771",
       "category": "LEGO",
       "name": "Star Wars: Official Annual 2020",
@@ -259570,6 +259600,21 @@
       "category": "LEGO",
       "name": "Loyalist",
       "imageURL": "https://cdn.rebrickable.com/media/sets/l0002209-1/183024.jpg",
+      "themeOrSeries": "Ninjago",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2026,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "L0002210",
+      "category": "LEGO",
+      "name": "Kai",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/l0002210-1/185607.jpg",
       "themeOrSeries": "Ninjago",
       "retailPrice": null,
       "prices": {},
