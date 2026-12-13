@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_generated": "2026-12-12T19:09:38Z",
+  "_generated": "2026-12-13T18:43:51Z",
   "items": [
     {
       "id": "anilist-105778",
@@ -61,6 +61,12 @@
       "name": "My Hero Academia",
       "volumeCount": 42,
       "ongoing": false
+    },
+    {
+      "id": "anilist-74347",
+      "name": "One-Punch Man",
+      "volumeCount": 38,
+      "ongoing": true
     },
     {
       "id": "anilist-30656",
@@ -297,15 +303,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-107237",
-      "name": "Blue Period",
-      "volumeCount": 19,
-      "ongoing": true
-    },
-    {
       "id": "anilist-46765",
       "name": "Kingdom",
       "volumeCount": 81,
+      "ongoing": true
+    },
+    {
+      "id": "anilist-107237",
+      "name": "Blue Period",
+      "volumeCount": 19,
       "ongoing": true
     },
     {
@@ -463,12 +469,6 @@
       "name": "Ajin: Demi-Human",
       "volumeCount": 17,
       "ongoing": false
-    },
-    {
-      "id": "anilist-30104",
-      "name": "Yotsuba&!",
-      "volumeCount": 16,
-      "ongoing": true
     },
     {
       "id": "anilist-55515",
@@ -1119,6 +1119,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-179445",
+      "name": "Solo Leveling: Ragnarok",
+      "volumeCount": 15,
+      "ongoing": true
+    },
+    {
       "id": "anilist-47465",
       "name": "Memories of Emanon",
       "volumeCount": 1,
@@ -1129,12 +1135,6 @@
       "name": "Three Days of Happiness",
       "volumeCount": 1,
       "ongoing": false
-    },
-    {
-      "id": "anilist-179445",
-      "name": "Solo Leveling: Ragnarok",
-      "volumeCount": 15,
-      "ongoing": true
     },
     {
       "id": "anilist-31224",
@@ -1419,15 +1419,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-85134",
-      "name": "The Empty Box and Zeroth Maria",
-      "volumeCount": 7,
-      "ongoing": false
-    },
-    {
       "id": "anilist-105332",
       "name": "Sweat and Soap",
       "volumeCount": 11,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-85134",
+      "name": "The Empty Box and Zeroth Maria",
+      "volumeCount": 7,
       "ongoing": false
     },
     {
@@ -1641,15 +1641,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-38157",
-      "name": "Kamisama Kiss",
-      "volumeCount": 25,
-      "ongoing": false
-    },
-    {
       "id": "anilist-85247",
       "name": "Twin Star Exorcists",
       "volumeCount": 35,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-38157",
+      "name": "Kamisama Kiss",
+      "volumeCount": 25,
       "ongoing": false
     },
     {
@@ -1665,16 +1665,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-114383",
-      "name": "A Couple of Cuckoos",
-      "volumeCount": 34,
-      "ongoing": true
-    },
-    {
       "id": "anilist-40010",
       "name": "Beelzebub",
       "volumeCount": 28,
       "ongoing": false
+    },
+    {
+      "id": "anilist-114383",
+      "name": "A Couple of Cuckoos",
+      "volumeCount": 34,
+      "ongoing": true
     },
     {
       "id": "anilist-66413",
@@ -1713,16 +1713,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-33438",
-      "name": "PSYЯEN",
-      "volumeCount": 16,
-      "ongoing": false
-    },
-    {
       "id": "anilist-152404",
       "name": "Alya Sometimes Hides Her Feelings in Russian",
       "volumeCount": 12,
       "ongoing": true
+    },
+    {
+      "id": "anilist-33438",
+      "name": "PSYЯEN",
+      "volumeCount": 16,
+      "ongoing": false
     },
     {
       "id": "anilist-103082",
@@ -1821,6 +1821,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-159142",
+      "name": "Firefly Wedding",
+      "volumeCount": 13,
+      "ongoing": false
+    },
+    {
       "id": "anilist-110605",
       "name": "Leviathan",
       "volumeCount": 9,
@@ -1833,27 +1839,21 @@
       "ongoing": true
     },
     {
-      "id": "anilist-159142",
-      "name": "Firefly Wedding",
-      "volumeCount": 13,
-      "ongoing": false
-    },
-    {
       "id": "anilist-98544",
       "name": "Moriarty the Patriot",
       "volumeCount": 23,
       "ongoing": true
     },
     {
-      "id": "anilist-116266",
-      "name": "Girlfriend, Girlfriend",
-      "volumeCount": 16,
-      "ongoing": false
-    },
-    {
       "id": "anilist-104241",
       "name": "How Do We Relationship?",
       "volumeCount": 14,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-116266",
+      "name": "Girlfriend, Girlfriend",
+      "volumeCount": 16,
       "ongoing": false
     },
     {
@@ -1989,12 +1989,6 @@
       "ongoing": false
     },
     {
-      "id": "anilist-108105",
-      "name": "When Will Ayumu Make His Move?",
-      "volumeCount": 17,
-      "ongoing": false
-    },
-    {
       "id": "anilist-58361",
       "name": "HIDEOUT",
       "volumeCount": 1,
@@ -2007,15 +2001,15 @@
       "ongoing": false
     },
     {
+      "id": "anilist-108105",
+      "name": "When Will Ayumu Make His Move?",
+      "volumeCount": 17,
+      "ongoing": false
+    },
+    {
       "id": "anilist-85495",
       "name": "Re:Monster",
       "volumeCount": 9,
-      "ongoing": true
-    },
-    {
-      "id": "anilist-30735",
-      "name": "Black Lagoon",
-      "volumeCount": 14,
       "ongoing": true
     },
     {
@@ -2025,9 +2019,21 @@
       "ongoing": false
     },
     {
+      "id": "anilist-30735",
+      "name": "Black Lagoon",
+      "volumeCount": 14,
+      "ongoing": true
+    },
+    {
       "id": "anilist-143031",
       "name": "I Want to End This Love Game",
       "volumeCount": 9,
+      "ongoing": true
+    },
+    {
+      "id": "anilist-111258",
+      "name": "Bocchi the Rock!",
+      "volumeCount": 8,
       "ongoing": true
     },
     {
@@ -2035,12 +2041,6 @@
       "name": "My Youth Romantic Comedy Is Wrong, As I Expected",
       "volumeCount": 18,
       "ongoing": false
-    },
-    {
-      "id": "anilist-111258",
-      "name": "Bocchi the Rock!",
-      "volumeCount": 8,
-      "ongoing": true
     },
     {
       "id": "anilist-40552",
@@ -2133,16 +2133,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30074",
-      "name": "Air Gear",
-      "volumeCount": 37,
-      "ongoing": false
-    },
-    {
       "id": "anilist-125116",
       "name": "Wistoria: Wand and Sword",
       "volumeCount": 17,
       "ongoing": true
+    },
+    {
+      "id": "anilist-30074",
+      "name": "Air Gear",
+      "volumeCount": 37,
+      "ongoing": false
     },
     {
       "id": "anilist-109728",
@@ -2253,15 +2253,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-30142",
-      "name": "Battle Royale",
-      "volumeCount": 15,
-      "ongoing": false
-    },
-    {
       "id": "anilist-35293",
       "name": "Doubt",
       "volumeCount": 4,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-30142",
+      "name": "Battle Royale",
+      "volumeCount": 15,
       "ongoing": false
     },
     {
@@ -2283,6 +2283,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-87234",
+      "name": "The Elder Sister-Like One",
+      "volumeCount": 6,
+      "ongoing": true
+    },
+    {
       "id": "anilist-30671",
       "name": "To Love Ru",
       "volumeCount": 18,
@@ -2301,27 +2307,21 @@
       "ongoing": false
     },
     {
-      "id": "anilist-87234",
-      "name": "The Elder Sister-Like One",
-      "volumeCount": 6,
-      "ongoing": true
-    },
-    {
       "id": "anilist-30092",
       "name": "Sailor Moon",
       "volumeCount": 18,
       "ongoing": false
     },
     {
-      "id": "anilist-85139",
-      "name": "My Monster Secret: Actually, I Am…",
-      "volumeCount": 22,
-      "ongoing": false
-    },
-    {
       "id": "anilist-68105",
       "name": "Kase-san and...",
       "volumeCount": 5,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-85139",
+      "name": "My Monster Secret: Actually, I Am…",
+      "volumeCount": 22,
       "ongoing": false
     },
     {
@@ -2367,15 +2367,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-100207",
-      "name": "The Great Jahy Will Not Be Defeated!",
-      "volumeCount": 12,
-      "ongoing": true
-    },
-    {
       "id": "anilist-39115",
       "name": "Spice & Wolf",
       "volumeCount": 24,
+      "ongoing": true
+    },
+    {
+      "id": "anilist-100207",
+      "name": "The Great Jahy Will Not Be Defeated!",
+      "volumeCount": 12,
       "ongoing": true
     }
   ]
