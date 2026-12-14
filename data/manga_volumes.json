@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_generated": "2026-12-13T18:43:51Z",
+  "_generated": "2026-12-14T20:17:03Z",
   "items": [
     {
       "id": "anilist-105778",
@@ -471,6 +471,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-30104",
+      "name": "Yotsuba&!",
+      "volumeCount": 16,
+      "ongoing": true
+    },
+    {
       "id": "anilist-55515",
       "name": "JoJo’s Bizarre Adventure: Part 8—JoJolion",
       "volumeCount": 27,
@@ -765,12 +771,6 @@
       "ongoing": false
     },
     {
-      "id": "anilist-144957",
-      "name": "The World After the Fall",
-      "volumeCount": 9,
-      "ongoing": true
-    },
-    {
       "id": "anilist-147149",
       "name": "Smoking Behind the Supermarket with You",
       "volumeCount": 9,
@@ -999,15 +999,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-33378",
-      "name": "Kimi ni Todoke: From Me to You",
-      "volumeCount": 30,
-      "ongoing": false
-    },
-    {
       "id": "anilist-30743",
       "name": "21st Century Boys",
       "volumeCount": 2,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-33378",
+      "name": "Kimi ni Todoke: From Me to You",
+      "volumeCount": 30,
       "ongoing": false
     },
     {
@@ -1251,21 +1251,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-94490",
-      "name": "The Fable",
-      "volumeCount": 22,
-      "ongoing": false
-    },
-    {
       "id": "anilist-180752",
       "name": "Ichi the Witch",
       "volumeCount": 11,
       "ongoing": true
     },
     {
-      "id": "anilist-43702",
-      "name": "My Little Monster",
-      "volumeCount": 13,
+      "id": "anilist-94490",
+      "name": "The Fable",
+      "volumeCount": 22,
       "ongoing": false
     },
     {
@@ -1273,6 +1267,12 @@
       "name": "Goblin Slayer",
       "volumeCount": 16,
       "ongoing": true
+    },
+    {
+      "id": "anilist-43702",
+      "name": "My Little Monster",
+      "volumeCount": 13,
+      "ongoing": false
     },
     {
       "id": "anilist-30768",
@@ -1337,7 +1337,7 @@
     {
       "id": "anilist-101315",
       "name": "Anjo the Mischievous Gal",
-      "volumeCount": 17,
+      "volumeCount": 18,
       "ongoing": true
     },
     {
@@ -1605,15 +1605,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-43949",
-      "name": "Medaka Box",
-      "volumeCount": 22,
-      "ongoing": false
-    },
-    {
       "id": "anilist-198372",
       "name": "Jujutsu Kaisen Modulo",
       "volumeCount": 3,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-43949",
+      "name": "Medaka Box",
+      "volumeCount": 22,
       "ongoing": false
     },
     {
@@ -1815,12 +1815,6 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30043",
-      "name": "Eyeshield 21",
-      "volumeCount": 37,
-      "ongoing": false
-    },
-    {
       "id": "anilist-159142",
       "name": "Firefly Wedding",
       "volumeCount": 13,
@@ -1833,15 +1827,15 @@
       "ongoing": false
     },
     {
+      "id": "anilist-30043",
+      "name": "Eyeshield 21",
+      "volumeCount": 37,
+      "ongoing": false
+    },
+    {
       "id": "anilist-135083",
       "name": "WIND BREAKER",
       "volumeCount": 28,
-      "ongoing": true
-    },
-    {
-      "id": "anilist-98544",
-      "name": "Moriarty the Patriot",
-      "volumeCount": 23,
       "ongoing": true
     },
     {
@@ -1849,6 +1843,12 @@
       "name": "How Do We Relationship?",
       "volumeCount": 14,
       "ongoing": false
+    },
+    {
+      "id": "anilist-98544",
+      "name": "Moriarty the Patriot",
+      "volumeCount": 23,
+      "ongoing": true
     },
     {
       "id": "anilist-116266",
@@ -1977,15 +1977,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-86481",
-      "name": "Tsuredure Children",
-      "volumeCount": 12,
-      "ongoing": false
-    },
-    {
       "id": "anilist-106726",
       "name": "Shimeji Simulation",
       "volumeCount": 5,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-86481",
+      "name": "Tsuredure Children",
+      "volumeCount": 12,
       "ongoing": false
     },
     {
@@ -1995,15 +1995,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-113076",
-      "name": "Sometimes Even Reality Is a Lie!",
-      "volumeCount": 9,
-      "ongoing": false
-    },
-    {
       "id": "anilist-108105",
       "name": "When Will Ayumu Make His Move?",
       "volumeCount": 17,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-113076",
+      "name": "Sometimes Even Reality Is a Lie!",
+      "volumeCount": 9,
       "ongoing": false
     },
     {
@@ -2055,16 +2055,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-30933",
-      "name": "Elfen Lied",
-      "volumeCount": 12,
-      "ongoing": false
-    },
-    {
       "id": "anilist-171729",
       "name": "Love Bullet",
       "volumeCount": 2,
       "ongoing": true
+    },
+    {
+      "id": "anilist-30933",
+      "name": "Elfen Lied",
+      "volumeCount": 12,
+      "ongoing": false
     },
     {
       "id": "anilist-78151",
@@ -2175,16 +2175,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-106454",
-      "name": "Sensei wa Koi wo Oshierarenai",
-      "volumeCount": 7,
-      "ongoing": false
-    },
-    {
       "id": "anilist-141479",
       "name": "The Legendary Spearman Returns",
       "volumeCount": 20,
       "ongoing": true
+    },
+    {
+      "id": "anilist-106454",
+      "name": "Sensei wa Koi wo Oshierarenai",
+      "volumeCount": 7,
+      "ongoing": false
     },
     {
       "id": "anilist-107918",
@@ -2271,15 +2271,21 @@
       "ongoing": false
     },
     {
+      "id": "anilist-30085",
+      "name": "Azumanga Daioh",
+      "volumeCount": 4,
+      "ongoing": false
+    },
+    {
       "id": "anilist-54903",
       "name": "GANGSTA.",
       "volumeCount": 9,
       "ongoing": true
     },
     {
-      "id": "anilist-30085",
-      "name": "Azumanga Daioh",
-      "volumeCount": 4,
+      "id": "anilist-31131",
+      "name": "Freesia",
+      "volumeCount": 12,
       "ongoing": false
     },
     {
@@ -2289,21 +2295,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-30671",
-      "name": "To Love Ru",
-      "volumeCount": 18,
-      "ongoing": false
-    },
-    {
-      "id": "anilist-31131",
-      "name": "Freesia",
-      "volumeCount": 12,
-      "ongoing": false
-    },
-    {
       "id": "anilist-31149",
       "name": "Fist of the North Star",
       "volumeCount": 27,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-30671",
+      "name": "To Love Ru",
+      "volumeCount": 18,
       "ongoing": false
     },
     {
@@ -2313,15 +2313,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-68105",
-      "name": "Kase-san and...",
-      "volumeCount": 5,
-      "ongoing": false
-    },
-    {
       "id": "anilist-85139",
       "name": "My Monster Secret: Actually, I Am…",
       "volumeCount": 22,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-68105",
+      "name": "Kase-san and...",
+      "volumeCount": 5,
       "ongoing": false
     },
     {
