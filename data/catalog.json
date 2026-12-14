@@ -2,7 +2,7 @@
   "version": 2,
   "currency": "EUR",
   "_attribution": "LEGO data: Rebrickable (rebrickable.com) + Brickset (brickset.com). Not affiliated with or endorsed by The LEGO Group.",
-  "_generated": "2026-12-13T17:24:00Z",
+  "_generated": "2026-12-14T19:00:21Z",
   "items": [
     {
       "id": "001",
@@ -61318,7 +61318,7 @@
         "GBP": 24.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-10-25",
+      "retirementDate": "2026-12-13",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -105543,6 +105543,21 @@
       "ongoing": null
     },
     {
+      "id": "4294196",
+      "category": "LEGO",
+      "name": "Photo Frame Fire Fighter",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/4294196-1/185637.jpg",
+      "themeOrSeries": "Gear",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2006,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
       "id": "4296",
       "category": "LEGO",
       "name": "Green Strata",
@@ -108014,7 +108029,7 @@
         "GBP": 34.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-08",
+      "retirementDate": "2026-12-13",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -156196,7 +156211,7 @@
       "id": "6435670",
       "category": "LEGO",
       "name": "LEGO Official Flagship Store 2nd Anniversary Commemorative Minifigure Set",
-      "imageURL": "",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/6435670-1/185635.jpg",
       "themeOrSeries": "LEGO Brand Store",
       "retailPrice": null,
       "prices": {},
@@ -194082,7 +194097,7 @@
       "themeOrSeries": "Star Wars",
       "retailPrice": null,
       "prices": {},
-      "lifecycleStatus": "RETIRING_SOON",
+      "lifecycleStatus": "AVAILABLE",
       "retirementDate": null,
       "marketPrice": null,
       "year": 2024,
@@ -196487,8 +196502,8 @@
         "USD": 129.99,
         "GBP": 109.99
       },
-      "lifecycleStatus": "AVAILABLE",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2026-12-13",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -208468,7 +208483,7 @@
         "GBP": 89.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-09",
+      "retirementDate": "2026-11-21",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -250510,6 +250525,21 @@
       "category": "LEGO",
       "name": "Harry Potter: Magical Lessons",
       "imageURL": "https://cdn.rebrickable.com/media/sets/9781837252176-1/171145.jpg",
+      "themeOrSeries": "Books",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2026,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "9781837252510",
+      "category": "LEGO",
+      "name": "Marvel Super Heroes: Iron-Man: Hero in Action",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/9781837252510-1/185631.jpg",
       "themeOrSeries": "Books",
       "retailPrice": null,
       "prices": {},
