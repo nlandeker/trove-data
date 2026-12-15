@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_generated": "2026-12-14T20:17:03Z",
+  "_generated": "2026-12-15T23:59:37Z",
   "items": [
     {
       "id": "anilist-105778",
@@ -375,15 +375,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-100230",
-      "name": "The Quintessential Quintuplets",
-      "volumeCount": 14,
-      "ongoing": false
-    },
-    {
       "id": "anilist-30908",
       "name": "Soul Eater",
       "volumeCount": 25,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-100230",
+      "name": "The Quintessential Quintuplets",
+      "volumeCount": 14,
       "ongoing": false
     },
     {
@@ -517,12 +517,6 @@
       "name": "Boy's Abyss",
       "volumeCount": 18,
       "ongoing": false
-    },
-    {
-      "id": "anilist-86551",
-      "name": "Made in Abyss",
-      "volumeCount": 15,
-      "ongoing": true
     },
     {
       "id": "anilist-33031",
@@ -769,6 +763,12 @@
       "name": "Tomo-chan is a Girl!",
       "volumeCount": 8,
       "ongoing": false
+    },
+    {
+      "id": "anilist-144957",
+      "name": "The World After the Fall",
+      "volumeCount": 9,
+      "ongoing": true
     },
     {
       "id": "anilist-147149",
@@ -1329,16 +1329,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-30030",
-      "name": "Ouran High School Host Club",
-      "volumeCount": 18,
-      "ongoing": false
-    },
-    {
       "id": "anilist-101315",
       "name": "Anjo the Mischievous Gal",
       "volumeCount": 18,
       "ongoing": true
+    },
+    {
+      "id": "anilist-30030",
+      "name": "Ouran High School Host Club",
+      "volumeCount": 18,
+      "ongoing": false
     },
     {
       "id": "anilist-104973",
@@ -1449,16 +1449,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-100991",
-      "name": "ACT-AGE",
-      "volumeCount": 12,
-      "ongoing": false
-    },
-    {
       "id": "anilist-101942",
       "name": "Heavenly Delusion",
       "volumeCount": 14,
       "ongoing": true
+    },
+    {
+      "id": "anilist-100991",
+      "name": "ACT-AGE",
+      "volumeCount": 12,
+      "ongoing": false
     },
     {
       "id": "anilist-86279",
@@ -1503,16 +1503,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-134369",
-      "name": "Medaka Kuroiwa is Impervious to My Charms",
-      "volumeCount": 26,
-      "ongoing": true
-    },
-    {
       "id": "anilist-117620",
       "name": "The Summer You Were There",
       "volumeCount": 6,
       "ongoing": false
+    },
+    {
+      "id": "anilist-134369",
+      "name": "Medaka Kuroiwa is Impervious to My Charms",
+      "volumeCount": 26,
+      "ongoing": true
     },
     {
       "id": "anilist-115000",
@@ -1673,7 +1673,13 @@
     {
       "id": "anilist-114383",
       "name": "A Couple of Cuckoos",
-      "volumeCount": 34,
+      "volumeCount": 35,
+      "ongoing": true
+    },
+    {
+      "id": "anilist-122063",
+      "name": "Shangri-La Frontier",
+      "volumeCount": 28,
       "ongoing": true
     },
     {
@@ -1681,12 +1687,6 @@
       "name": "Hinamatsuri",
       "volumeCount": 19,
       "ongoing": false
-    },
-    {
-      "id": "anilist-122063",
-      "name": "Shangri-La Frontier",
-      "volumeCount": 28,
-      "ongoing": true
     },
     {
       "id": "anilist-104063",
@@ -1701,16 +1701,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-126135",
-      "name": "Bibliomania",
-      "volumeCount": 1,
-      "ongoing": false
-    },
-    {
       "id": "anilist-201773",
       "name": "Haimiya Is Scary Cute",
       "volumeCount": 4,
       "ongoing": true
+    },
+    {
+      "id": "anilist-126135",
+      "name": "Bibliomania",
+      "volumeCount": 1,
+      "ongoing": false
     },
     {
       "id": "anilist-152404",
@@ -1827,16 +1827,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30043",
-      "name": "Eyeshield 21",
-      "volumeCount": 37,
-      "ongoing": false
-    },
-    {
       "id": "anilist-135083",
       "name": "WIND BREAKER",
       "volumeCount": 28,
       "ongoing": true
+    },
+    {
+      "id": "anilist-30043",
+      "name": "Eyeshield 21",
+      "volumeCount": 37,
+      "ongoing": false
     },
     {
       "id": "anilist-104241",
@@ -1995,15 +1995,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-108105",
-      "name": "When Will Ayumu Make His Move?",
-      "volumeCount": 17,
-      "ongoing": false
-    },
-    {
       "id": "anilist-113076",
       "name": "Sometimes Even Reality Is a Lie!",
       "volumeCount": 9,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-108105",
+      "name": "When Will Ayumu Make His Move?",
+      "volumeCount": 17,
       "ongoing": false
     },
     {
@@ -2043,6 +2043,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-171729",
+      "name": "Love Bullet",
+      "volumeCount": 2,
+      "ongoing": true
+    },
+    {
       "id": "anilist-40552",
       "name": "Lucifer and the Biscuit Hammer",
       "volumeCount": 10,
@@ -2052,12 +2058,6 @@
       "id": "anilist-98370",
       "name": "Sasaki and Miyano",
       "volumeCount": 11,
-      "ongoing": true
-    },
-    {
-      "id": "anilist-171729",
-      "name": "Love Bullet",
-      "volumeCount": 2,
       "ongoing": true
     },
     {
@@ -2091,15 +2091,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-86549",
-      "name": "Go For It, Nakamura!",
-      "volumeCount": 1,
-      "ongoing": false
-    },
-    {
       "id": "anilist-112621",
       "name": "I Can't Say No to the Lonely Girl",
       "volumeCount": 6,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-86549",
+      "name": "Go For It, Nakamura!",
+      "volumeCount": 1,
       "ongoing": false
     },
     {
@@ -2175,16 +2175,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-141479",
-      "name": "The Legendary Spearman Returns",
-      "volumeCount": 20,
-      "ongoing": true
-    },
-    {
       "id": "anilist-106454",
       "name": "Sensei wa Koi wo Oshierarenai",
       "volumeCount": 7,
       "ongoing": false
+    },
+    {
+      "id": "anilist-141479",
+      "name": "The Legendary Spearman Returns",
+      "volumeCount": 20,
+      "ongoing": true
     },
     {
       "id": "anilist-107918",
@@ -2211,15 +2211,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30106",
-      "name": "Cardcaptor Sakura",
-      "volumeCount": 12,
-      "ongoing": false
-    },
-    {
       "id": "anilist-107518",
       "name": "Heavenly Demon Reborn!",
       "volumeCount": 10,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-30106",
+      "name": "Cardcaptor Sakura",
+      "volumeCount": 12,
       "ongoing": false
     },
     {
@@ -2265,15 +2265,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-99549",
-      "name": "Karakai Jouzu no (Moto) Takagi-san",
-      "volumeCount": 23,
-      "ongoing": false
-    },
-    {
       "id": "anilist-30085",
       "name": "Azumanga Daioh",
       "volumeCount": 4,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-99549",
+      "name": "Karakai Jouzu no (Moto) Takagi-san",
+      "volumeCount": 23,
       "ongoing": false
     },
     {
@@ -2283,27 +2283,27 @@
       "ongoing": true
     },
     {
-      "id": "anilist-31131",
-      "name": "Freesia",
-      "volumeCount": 12,
-      "ongoing": false
-    },
-    {
       "id": "anilist-87234",
       "name": "The Elder Sister-Like One",
       "volumeCount": 6,
       "ongoing": true
     },
     {
-      "id": "anilist-31149",
-      "name": "Fist of the North Star",
-      "volumeCount": 27,
+      "id": "anilist-31131",
+      "name": "Freesia",
+      "volumeCount": 12,
       "ongoing": false
     },
     {
       "id": "anilist-30671",
       "name": "To Love Ru",
       "volumeCount": 18,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-31149",
+      "name": "Fist of the North Star",
+      "volumeCount": 27,
       "ongoing": false
     },
     {
@@ -2370,12 +2370,6 @@
       "id": "anilist-39115",
       "name": "Spice & Wolf",
       "volumeCount": 24,
-      "ongoing": true
-    },
-    {
-      "id": "anilist-100207",
-      "name": "The Great Jahy Will Not Be Defeated!",
-      "volumeCount": 12,
       "ongoing": true
     }
   ]
