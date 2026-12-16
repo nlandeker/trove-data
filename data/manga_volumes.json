@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_generated": "2026-12-15T23:59:37Z",
+  "_generated": "2026-12-16T15:01:23Z",
   "items": [
     {
       "id": "anilist-105778",
@@ -387,15 +387,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-87395",
-      "name": "Grand Blue Dreaming",
-      "volumeCount": 27,
-      "ongoing": true
-    },
-    {
       "id": "anilist-144946",
       "name": "Gachiakuta",
       "volumeCount": 19,
+      "ongoing": true
+    },
+    {
+      "id": "anilist-87395",
+      "name": "Grand Blue Dreaming",
+      "volumeCount": 27,
       "ongoing": true
     },
     {
@@ -643,12 +643,6 @@
       "name": "Choujin X",
       "volumeCount": 17,
       "ongoing": true
-    },
-    {
-      "id": "anilist-105393",
-      "name": "A Returner's Magic Should Be Special",
-      "volumeCount": 6,
-      "ongoing": false
     },
     {
       "id": "anilist-30657",
@@ -1047,12 +1041,6 @@
       "ongoing": false
     },
     {
-      "id": "anilist-111189",
-      "name": "A Sign of Affection",
-      "volumeCount": 15,
-      "ongoing": true
-    },
-    {
       "id": "anilist-101557",
       "name": "The Dangers in My Heart",
       "volumeCount": 14,
@@ -1161,15 +1149,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-65003",
-      "name": "Yamada-kun and the Seven Witches",
-      "volumeCount": 28,
-      "ongoing": false
-    },
-    {
       "id": "anilist-112579",
       "name": "My Broken Mariko",
       "volumeCount": 1,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-65003",
+      "name": "Yamada-kun and the Seven Witches",
+      "volumeCount": 28,
       "ongoing": false
     },
     {
@@ -1209,15 +1197,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30658",
-      "name": "Blade of the Immortal",
-      "volumeCount": 30,
-      "ongoing": false
-    },
-    {
       "id": "anilist-106867",
       "name": "My Dearest Self With Malice Aforethought",
       "volumeCount": 11,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-30658",
+      "name": "Blade of the Immortal",
+      "volumeCount": 30,
       "ongoing": false
     },
     {
@@ -1227,15 +1215,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-33285",
-      "name": "Holyland",
-      "volumeCount": 18,
-      "ongoing": false
-    },
-    {
       "id": "anilist-66267",
       "name": "Inside Mari",
       "volumeCount": 9,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-33285",
+      "name": "Holyland",
+      "volumeCount": 18,
       "ongoing": false
     },
     {
@@ -1395,12 +1383,6 @@
       "ongoing": false
     },
     {
-      "id": "anilist-107559",
-      "name": "Please Put Them On, Takamine-san",
-      "volumeCount": 11,
-      "ongoing": true
-    },
-    {
       "id": "anilist-136331",
       "name": "The Return of the 8th Class Mage",
       "volumeCount": 5,
@@ -1509,12 +1491,6 @@
       "ongoing": false
     },
     {
-      "id": "anilist-134369",
-      "name": "Medaka Kuroiwa is Impervious to My Charms",
-      "volumeCount": 26,
-      "ongoing": true
-    },
-    {
       "id": "anilist-115000",
       "name": "Unholy Blood",
       "volumeCount": 8,
@@ -1569,15 +1545,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-74929",
-      "name": "Scum's Wish",
-      "volumeCount": 8,
-      "ongoing": false
-    },
-    {
       "id": "anilist-75143",
       "name": "Kono Oto Tomare!",
       "volumeCount": 35,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-74929",
+      "name": "Scum's Wish",
+      "volumeCount": 8,
       "ongoing": false
     },
     {
@@ -1597,12 +1573,6 @@
       "name": "House of the Sun",
       "volumeCount": 13,
       "ongoing": false
-    },
-    {
-      "id": "anilist-101724",
-      "name": "Uzaki-chan Wants to Hang Out!",
-      "volumeCount": 15,
-      "ongoing": true
     },
     {
       "id": "anilist-198372",
@@ -1935,16 +1905,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-66213",
-      "name": "Monster Musume",
-      "volumeCount": 21,
-      "ongoing": true
-    },
-    {
       "id": "anilist-125624",
       "name": "Even If You Slit My Mouth",
       "volumeCount": 11,
       "ongoing": false
+    },
+    {
+      "id": "anilist-66213",
+      "name": "Monster Musume",
+      "volumeCount": 21,
+      "ongoing": true
     },
     {
       "id": "anilist-85235",
@@ -2007,16 +1977,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-85495",
-      "name": "Re:Monster",
-      "volumeCount": 9,
-      "ongoing": true
-    },
-    {
       "id": "anilist-121565",
       "name": "Seasons of Blossom",
       "volumeCount": 12,
       "ongoing": false
+    },
+    {
+      "id": "anilist-85495",
+      "name": "Re:Monster",
+      "volumeCount": 9,
+      "ongoing": true
     },
     {
       "id": "anilist-30735",
@@ -2085,16 +2055,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-34571",
-      "name": "Snow White with the Red Hair",
-      "volumeCount": 27,
-      "ongoing": true
-    },
-    {
       "id": "anilist-112621",
       "name": "I Can't Say No to the Lonely Girl",
       "volumeCount": 6,
       "ongoing": false
+    },
+    {
+      "id": "anilist-34571",
+      "name": "Snow White with the Red Hair",
+      "volumeCount": 27,
+      "ongoing": true
     },
     {
       "id": "anilist-86549",
@@ -2145,12 +2115,6 @@
       "ongoing": false
     },
     {
-      "id": "anilist-109728",
-      "name": "The Ice Guy and the Cool Girl",
-      "volumeCount": 12,
-      "ongoing": true
-    },
-    {
       "id": "anilist-101860",
       "name": "EDENS ZERO",
       "volumeCount": 33,
@@ -2169,6 +2133,12 @@
       "ongoing": true
     },
     {
+      "id": "anilist-141479",
+      "name": "The Legendary Spearman Returns",
+      "volumeCount": 20,
+      "ongoing": true
+    },
+    {
       "id": "anilist-58533",
       "name": "No Matter How I Look at It, It's You Guys' Fault I'm Not Popular!",
       "volumeCount": 29,
@@ -2179,12 +2149,6 @@
       "name": "Sensei wa Koi wo Oshierarenai",
       "volumeCount": 7,
       "ongoing": false
-    },
-    {
-      "id": "anilist-141479",
-      "name": "The Legendary Spearman Returns",
-      "volumeCount": 20,
-      "ongoing": true
     },
     {
       "id": "anilist-107918",
@@ -2205,15 +2169,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30050",
-      "name": "Shaman King",
-      "volumeCount": 32,
-      "ongoing": false
-    },
-    {
       "id": "anilist-107518",
       "name": "Heavenly Demon Reborn!",
       "volumeCount": 10,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-30050",
+      "name": "Shaman King",
+      "volumeCount": 32,
       "ongoing": false
     },
     {
@@ -2341,12 +2305,6 @@
       "name": "2.5 Dimensional Seduction",
       "volumeCount": 25,
       "ongoing": false
-    },
-    {
-      "id": "anilist-118695",
-      "name": "I’m in Love with the Villainess",
-      "volumeCount": 5,
-      "ongoing": true
     },
     {
       "id": "anilist-98466",
