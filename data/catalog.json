@@ -2,7 +2,7 @@
   "version": 2,
   "currency": "EUR",
   "_attribution": "LEGO data: Rebrickable (rebrickable.com) + Brickset (brickset.com). Not affiliated with or endorsed by The LEGO Group.",
-  "_generated": "2026-12-16T14:12:30Z",
+  "_generated": "2026-12-17T09:37:21Z",
   "items": [
     {
       "id": "001",
@@ -5712,8 +5712,8 @@
         "USD": 159.99,
         "GBP": 139.99
       },
-      "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-29",
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -6203,7 +6203,7 @@
       "themeOrSeries": "Duplo",
       "retailPrice": null,
       "prices": {},
-      "lifecycleStatus": "AVAILABLE",
+      "lifecycleStatus": "RETIRING_SOON",
       "retirementDate": null,
       "marketPrice": null,
       "year": 2024,
@@ -29761,6 +29761,21 @@
       "ongoing": null
     },
     {
+      "id": "2000482",
+      "category": "LEGO",
+      "name": "FLL Discover Trophy",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/2000482-1/185641.jpg",
+      "themeOrSeries": "FIRST LEGO League",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2023,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
       "id": "2000483",
       "category": "LEGO",
       "name": "LE Coral Science Marketing Kit",
@@ -37708,7 +37723,7 @@
         "GBP": 12.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-08",
+      "retirementDate": "2026-12-11",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -83997,7 +84012,7 @@
       "category": "LEGO",
       "name": "Winter Holiday Train",
       "imageURL": "https://cdn.rebrickable.com/media/sets/40700-1/148134.jpg",
-      "themeOrSeries": "Seasonal",
+      "themeOrSeries": "Creator",
       "retailPrice": null,
       "prices": {},
       "lifecycleStatus": "AVAILABLE",
@@ -102322,7 +102337,7 @@
         "GBP": 89.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-09",
+      "retirementDate": "2026-11-23",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -104233,7 +104248,7 @@
         "GBP": 24.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-09",
+      "retirementDate": "2026-12-01",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -104381,7 +104396,7 @@
         "GBP": 79.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-14",
+      "retirementDate": "2026-12-08",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -104605,7 +104620,7 @@
         "GBP": 54.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-27",
+      "retirementDate": "2026-12-16",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -147888,7 +147903,7 @@
         "GBP": 54.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-05",
+      "retirementDate": "2026-12-16",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -147979,7 +147994,7 @@
         "GBP": 99.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-26",
+      "retirementDate": "2026-12-12",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -183441,7 +183456,7 @@
         "GBP": 8.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-11",
+      "retirementDate": "2026-12-14",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -185633,8 +185648,8 @@
         "USD": 129.99,
         "GBP": 109.99
       },
-      "lifecycleStatus": "AVAILABLE",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2026-12-16",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -194443,7 +194458,7 @@
         "GBP": 139.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-15",
+      "retirementDate": "2026-10-06",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -203358,7 +203373,7 @@
         "GBP": 54.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-22",
+      "retirementDate": "2026-12-16",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -203706,8 +203721,8 @@
         "USD": 24.99,
         "GBP": 19.99
       },
-      "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-04",
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -206987,7 +207002,7 @@
       "themeOrSeries": "Speed Champions",
       "retailPrice": null,
       "prices": {},
-      "lifecycleStatus": "AVAILABLE",
+      "lifecycleStatus": "RETIRING_SOON",
       "retirementDate": null,
       "marketPrice": null,
       "year": 2024,
@@ -207887,7 +207902,7 @@
         "GBP": 24.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-20",
+      "retirementDate": "2026-12-16",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -209114,7 +209129,7 @@
         "GBP": 22.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-27",
+      "retirementDate": "2026-10-03",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
