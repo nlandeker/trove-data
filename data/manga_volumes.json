@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_generated": "2026-12-16T15:01:23Z",
+  "_generated": "2026-12-17T10:45:13Z",
   "items": [
     {
       "id": "anilist-105778",
@@ -519,6 +519,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-86551",
+      "name": "Made in Abyss",
+      "volumeCount": 15,
+      "ongoing": true
+    },
+    {
       "id": "anilist-33031",
       "name": "Pandora Hearts",
       "volumeCount": 24,
@@ -573,16 +579,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-85849",
-      "name": "ReLIFE",
-      "volumeCount": 15,
-      "ongoing": false
-    },
-    {
       "id": "anilist-149544",
       "name": "The Guy She Was Interested In Wasn't a Guy at All",
       "volumeCount": 4,
       "ongoing": true
+    },
+    {
+      "id": "anilist-85849",
+      "name": "ReLIFE",
+      "volumeCount": 15,
+      "ongoing": false
     },
     {
       "id": "anilist-74485",
@@ -641,8 +647,14 @@
     {
       "id": "anilist-126693",
       "name": "Choujin X",
-      "volumeCount": 17,
+      "volumeCount": 18,
       "ongoing": true
+    },
+    {
+      "id": "anilist-105393",
+      "name": "A Returner's Magic Should Be Special",
+      "volumeCount": 6,
+      "ongoing": false
     },
     {
       "id": "anilist-30657",
@@ -941,7 +953,7 @@
     {
       "id": "anilist-114416",
       "name": "The 100 Girlfriends Who Really, Really, Really, Really, Really Love You",
-      "volumeCount": 27,
+      "volumeCount": 28,
       "ongoing": true
     },
     {
@@ -1039,6 +1051,12 @@
       "name": "Yokohama Kaidashi Kikou",
       "volumeCount": 14,
       "ongoing": false
+    },
+    {
+      "id": "anilist-111189",
+      "name": "A Sign of Affection",
+      "volumeCount": 15,
+      "ongoing": true
     },
     {
       "id": "anilist-101557",
@@ -1383,6 +1401,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-107559",
+      "name": "Please Put Them On, Takamine-san",
+      "volumeCount": 11,
+      "ongoing": true
+    },
+    {
       "id": "anilist-136331",
       "name": "The Return of the 8th Class Mage",
       "volumeCount": 5,
@@ -1491,6 +1515,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-134369",
+      "name": "Medaka Kuroiwa is Impervious to My Charms",
+      "volumeCount": 26,
+      "ongoing": true
+    },
+    {
       "id": "anilist-115000",
       "name": "Unholy Blood",
       "volumeCount": 8,
@@ -1573,6 +1603,12 @@
       "name": "House of the Sun",
       "volumeCount": 13,
       "ongoing": false
+    },
+    {
+      "id": "anilist-101724",
+      "name": "Uzaki-chan Wants to Hang Out!",
+      "volumeCount": 15,
+      "ongoing": true
     },
     {
       "id": "anilist-198372",
@@ -1659,16 +1695,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-104063",
-      "name": "Shadows House",
-      "volumeCount": 22,
-      "ongoing": true
-    },
-    {
       "id": "anilist-104503",
       "name": "Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs",
       "volumeCount": 13,
       "ongoing": false
+    },
+    {
+      "id": "anilist-104063",
+      "name": "Shadows House",
+      "volumeCount": 22,
+      "ongoing": true
     },
     {
       "id": "anilist-201773",
@@ -1779,15 +1815,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-67707",
-      "name": "Your Lie in April",
-      "volumeCount": 11,
-      "ongoing": false
-    },
-    {
       "id": "anilist-159142",
       "name": "Firefly Wedding",
       "volumeCount": 13,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-67707",
+      "name": "Your Lie in April",
+      "volumeCount": 11,
       "ongoing": false
     },
     {
@@ -2007,21 +2043,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-70171",
-      "name": "My Youth Romantic Comedy Is Wrong, As I Expected",
-      "volumeCount": 18,
-      "ongoing": false
-    },
-    {
       "id": "anilist-171729",
       "name": "Love Bullet",
       "volumeCount": 2,
       "ongoing": true
     },
     {
-      "id": "anilist-40552",
-      "name": "Lucifer and the Biscuit Hammer",
-      "volumeCount": 10,
+      "id": "anilist-70171",
+      "name": "My Youth Romantic Comedy Is Wrong, As I Expected",
+      "volumeCount": 18,
       "ongoing": false
     },
     {
@@ -2029,6 +2059,12 @@
       "name": "Sasaki and Miyano",
       "volumeCount": 11,
       "ongoing": true
+    },
+    {
+      "id": "anilist-40552",
+      "name": "Lucifer and the Biscuit Hammer",
+      "volumeCount": 10,
+      "ongoing": false
     },
     {
       "id": "anilist-30933",
@@ -2115,6 +2151,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-109728",
+      "name": "The Ice Guy and the Cool Girl",
+      "volumeCount": 12,
+      "ongoing": true
+    },
+    {
       "id": "anilist-101860",
       "name": "EDENS ZERO",
       "volumeCount": 33,
@@ -2133,6 +2175,12 @@
       "ongoing": true
     },
     {
+      "id": "anilist-106454",
+      "name": "Sensei wa Koi wo Oshierarenai",
+      "volumeCount": 7,
+      "ongoing": false
+    },
+    {
       "id": "anilist-141479",
       "name": "The Legendary Spearman Returns",
       "volumeCount": 20,
@@ -2143,12 +2191,6 @@
       "name": "No Matter How I Look at It, It's You Guys' Fault I'm Not Popular!",
       "volumeCount": 29,
       "ongoing": true
-    },
-    {
-      "id": "anilist-106454",
-      "name": "Sensei wa Koi wo Oshierarenai",
-      "volumeCount": 7,
-      "ongoing": false
     },
     {
       "id": "anilist-107918",
@@ -2247,16 +2289,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-87234",
-      "name": "The Elder Sister-Like One",
-      "volumeCount": 6,
-      "ongoing": true
-    },
-    {
       "id": "anilist-31131",
       "name": "Freesia",
       "volumeCount": 12,
       "ongoing": false
+    },
+    {
+      "id": "anilist-87234",
+      "name": "The Elder Sister-Like One",
+      "volumeCount": 6,
+      "ongoing": true
     },
     {
       "id": "anilist-30671",
@@ -2277,9 +2319,9 @@
       "ongoing": false
     },
     {
-      "id": "anilist-85139",
-      "name": "My Monster Secret: Actually, I Am…",
-      "volumeCount": 22,
+      "id": "anilist-130300",
+      "name": "Father, I Don't Want this Marriage",
+      "volumeCount": 8,
       "ongoing": false
     },
     {
@@ -2289,9 +2331,9 @@
       "ongoing": false
     },
     {
-      "id": "anilist-130300",
-      "name": "Father, I Don't Want this Marriage",
-      "volumeCount": 8,
+      "id": "anilist-85139",
+      "name": "My Monster Secret: Actually, I Am…",
+      "volumeCount": 22,
       "ongoing": false
     },
     {
@@ -2305,6 +2347,12 @@
       "name": "2.5 Dimensional Seduction",
       "volumeCount": 25,
       "ongoing": false
+    },
+    {
+      "id": "anilist-118695",
+      "name": "I’m in Love with the Villainess",
+      "volumeCount": 5,
+      "ongoing": true
     },
     {
       "id": "anilist-98466",
