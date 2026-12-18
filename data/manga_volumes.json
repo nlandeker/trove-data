@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_generated": "2026-12-17T10:45:13Z",
+  "_generated": "2026-12-18T10:16:05Z",
   "items": [
     {
       "id": "anilist-105778",
@@ -471,12 +471,6 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30104",
-      "name": "Yotsuba&!",
-      "volumeCount": 16,
-      "ongoing": true
-    },
-    {
       "id": "anilist-55515",
       "name": "JoJo’s Bizarre Adventure: Part 8—JoJolion",
       "volumeCount": 27,
@@ -639,16 +633,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-85412",
-      "name": "Girls' Last Tour",
-      "volumeCount": 6,
-      "ongoing": false
-    },
-    {
       "id": "anilist-126693",
       "name": "Choujin X",
       "volumeCount": 18,
       "ongoing": true
+    },
+    {
+      "id": "anilist-85412",
+      "name": "Girls' Last Tour",
+      "volumeCount": 6,
+      "ongoing": false
     },
     {
       "id": "anilist-105393",
@@ -765,16 +759,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-86300",
-      "name": "Tomo-chan is a Girl!",
-      "volumeCount": 8,
-      "ongoing": false
-    },
-    {
       "id": "anilist-144957",
       "name": "The World After the Fall",
       "volumeCount": 9,
       "ongoing": true
+    },
+    {
+      "id": "anilist-86300",
+      "name": "Tomo-chan is a Girl!",
+      "volumeCount": 8,
+      "ongoing": false
     },
     {
       "id": "anilist-147149",
@@ -945,16 +939,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-33008",
-      "name": "JoJo's Bizarre Adventure Part 5: Golden Wind",
-      "volumeCount": 17,
-      "ongoing": false
-    },
-    {
       "id": "anilist-114416",
       "name": "The 100 Girlfriends Who Really, Really, Really, Really, Really Love You",
       "volumeCount": 28,
       "ongoing": true
+    },
+    {
+      "id": "anilist-33008",
+      "name": "JoJo's Bizarre Adventure Part 5: Golden Wind",
+      "volumeCount": 17,
+      "ongoing": false
     },
     {
       "id": "anilist-109501",
@@ -1605,16 +1599,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-101724",
-      "name": "Uzaki-chan Wants to Hang Out!",
-      "volumeCount": 15,
-      "ongoing": true
-    },
-    {
       "id": "anilist-198372",
       "name": "Jujutsu Kaisen Modulo",
       "volumeCount": 3,
       "ongoing": false
+    },
+    {
+      "id": "anilist-101724",
+      "name": "Uzaki-chan Wants to Hang Out!",
+      "volumeCount": 15,
+      "ongoing": true
     },
     {
       "id": "anilist-43949",
@@ -1671,21 +1665,27 @@
       "ongoing": false
     },
     {
-      "id": "anilist-40010",
-      "name": "Beelzebub",
-      "volumeCount": 28,
-      "ongoing": false
-    },
-    {
       "id": "anilist-114383",
       "name": "A Couple of Cuckoos",
       "volumeCount": 35,
       "ongoing": true
     },
     {
+      "id": "anilist-40010",
+      "name": "Beelzebub",
+      "volumeCount": 28,
+      "ongoing": false
+    },
+    {
       "id": "anilist-122063",
       "name": "Shangri-La Frontier",
       "volumeCount": 28,
+      "ongoing": true
+    },
+    {
+      "id": "anilist-201773",
+      "name": "Haimiya Is Scary Cute",
+      "volumeCount": 4,
       "ongoing": true
     },
     {
@@ -1704,12 +1704,6 @@
       "id": "anilist-104063",
       "name": "Shadows House",
       "volumeCount": 22,
-      "ongoing": true
-    },
-    {
-      "id": "anilist-201773",
-      "name": "Haimiya Is Scary Cute",
-      "volumeCount": 4,
       "ongoing": true
     },
     {
@@ -1737,16 +1731,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-43245",
-      "name": "Chihayafuru",
-      "volumeCount": 50,
-      "ongoing": false
-    },
-    {
       "id": "anilist-176740",
       "name": "Centuria",
       "volumeCount": 10,
       "ongoing": true
+    },
+    {
+      "id": "anilist-43245",
+      "name": "Chihayafuru",
+      "volumeCount": 50,
+      "ongoing": false
     },
     {
       "id": "anilist-30894",
@@ -1809,15 +1803,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-52651",
-      "name": "THE BREAKER - NEW WAVES",
-      "volumeCount": 20,
-      "ongoing": false
-    },
-    {
       "id": "anilist-159142",
       "name": "Firefly Wedding",
       "volumeCount": 13,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-52651",
+      "name": "THE BREAKER - NEW WAVES",
+      "volumeCount": 20,
       "ongoing": false
     },
     {
@@ -1851,16 +1845,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-98544",
-      "name": "Moriarty the Patriot",
-      "volumeCount": 23,
-      "ongoing": true
-    },
-    {
       "id": "anilist-116266",
       "name": "Girlfriend, Girlfriend",
       "volumeCount": 16,
       "ongoing": false
+    },
+    {
+      "id": "anilist-98544",
+      "name": "Moriarty the Patriot",
+      "volumeCount": 23,
+      "ongoing": true
     },
     {
       "id": "anilist-113488",
@@ -2157,16 +2151,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-101860",
-      "name": "EDENS ZERO",
-      "volumeCount": 33,
-      "ongoing": false
-    },
-    {
       "id": "anilist-169272",
       "name": "Tune In to the Midnight Heart",
       "volumeCount": 15,
       "ongoing": true
+    },
+    {
+      "id": "anilist-101860",
+      "name": "EDENS ZERO",
+      "volumeCount": 33,
+      "ongoing": false
     },
     {
       "id": "anilist-103255",
@@ -2175,16 +2169,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-106454",
-      "name": "Sensei wa Koi wo Oshierarenai",
-      "volumeCount": 7,
-      "ongoing": false
-    },
-    {
       "id": "anilist-141479",
       "name": "The Legendary Spearman Returns",
       "volumeCount": 20,
       "ongoing": true
+    },
+    {
+      "id": "anilist-106454",
+      "name": "Sensei wa Koi wo Oshierarenai",
+      "volumeCount": 7,
+      "ongoing": false
     },
     {
       "id": "anilist-58533",
@@ -2313,15 +2307,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30092",
-      "name": "Sailor Moon",
-      "volumeCount": 18,
-      "ongoing": false
-    },
-    {
       "id": "anilist-130300",
       "name": "Father, I Don't Want this Marriage",
       "volumeCount": 8,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-30092",
+      "name": "Sailor Moon",
+      "volumeCount": 18,
       "ongoing": false
     },
     {
