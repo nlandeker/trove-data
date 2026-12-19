@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_generated": "2026-12-18T10:16:05Z",
+  "_generated": "2026-12-19T09:49:13Z",
   "items": [
     {
       "id": "anilist-105778",
@@ -471,6 +471,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-30104",
+      "name": "Yotsuba&!",
+      "volumeCount": 16,
+      "ongoing": true
+    },
+    {
       "id": "anilist-55515",
       "name": "JoJo’s Bizarre Adventure: Part 8—JoJolion",
       "volumeCount": 27,
@@ -513,12 +519,6 @@
       "ongoing": false
     },
     {
-      "id": "anilist-86551",
-      "name": "Made in Abyss",
-      "volumeCount": 15,
-      "ongoing": true
-    },
-    {
       "id": "anilist-33031",
       "name": "Pandora Hearts",
       "volumeCount": 24,
@@ -531,15 +531,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-61499",
-      "name": "Nisekoi: False Love",
-      "volumeCount": 25,
-      "ongoing": false
-    },
-    {
       "id": "anilist-86082",
       "name": "Delicious in Dungeon",
       "volumeCount": 14,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-61499",
+      "name": "Nisekoi: False Love",
+      "volumeCount": 25,
       "ongoing": false
     },
     {
@@ -693,15 +693,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-55132",
-      "name": "Akame ga KILL!",
-      "volumeCount": 15,
-      "ongoing": false
-    },
-    {
       "id": "anilist-31517",
       "name": "JoJo's Bizarre Adventure Part 1: Phantom Blood",
       "volumeCount": 5,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-55132",
+      "name": "Akame ga KILL!",
+      "volumeCount": 15,
       "ongoing": false
     },
     {
@@ -939,16 +939,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-114416",
-      "name": "The 100 Girlfriends Who Really, Really, Really, Really, Really Love You",
-      "volumeCount": 28,
-      "ongoing": true
-    },
-    {
       "id": "anilist-33008",
       "name": "JoJo's Bizarre Adventure Part 5: Golden Wind",
       "volumeCount": 17,
       "ongoing": false
+    },
+    {
+      "id": "anilist-114416",
+      "name": "The 100 Girlfriends Who Really, Really, Really, Really, Really Love You",
+      "volumeCount": 28,
+      "ongoing": true
     },
     {
       "id": "anilist-109501",
@@ -1317,16 +1317,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-100805",
-      "name": "Here U Are",
-      "volumeCount": 8,
-      "ongoing": false
-    },
-    {
       "id": "anilist-86952",
       "name": "So I'm a Spider, So What?",
       "volumeCount": 16,
       "ongoing": true
+    },
+    {
+      "id": "anilist-100805",
+      "name": "Here U Are",
+      "volumeCount": 8,
+      "ongoing": false
     },
     {
       "id": "anilist-101315",
@@ -1665,16 +1665,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-114383",
-      "name": "A Couple of Cuckoos",
-      "volumeCount": 35,
-      "ongoing": true
-    },
-    {
       "id": "anilist-40010",
       "name": "Beelzebub",
       "volumeCount": 28,
       "ongoing": false
+    },
+    {
+      "id": "anilist-114383",
+      "name": "A Couple of Cuckoos",
+      "volumeCount": 35,
+      "ongoing": true
     },
     {
       "id": "anilist-122063",
@@ -1845,16 +1845,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-116266",
-      "name": "Girlfriend, Girlfriend",
-      "volumeCount": 16,
-      "ongoing": false
-    },
-    {
       "id": "anilist-98544",
       "name": "Moriarty the Patriot",
       "volumeCount": 23,
       "ongoing": true
+    },
+    {
+      "id": "anilist-116266",
+      "name": "Girlfriend, Girlfriend",
+      "volumeCount": 16,
+      "ongoing": false
     },
     {
       "id": "anilist-113488",
@@ -2295,15 +2295,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-30671",
-      "name": "To Love Ru",
-      "volumeCount": 18,
-      "ongoing": false
-    },
-    {
       "id": "anilist-31149",
       "name": "Fist of the North Star",
       "volumeCount": 27,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-30671",
+      "name": "To Love Ru",
+      "volumeCount": 18,
       "ongoing": false
     },
     {
