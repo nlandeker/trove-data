@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_generated": "2026-12-19T09:49:13Z",
+  "_generated": "2026-12-20T09:53:43Z",
   "items": [
     {
       "id": "anilist-105778",
@@ -519,6 +519,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-86551",
+      "name": "Made in Abyss",
+      "volumeCount": 15,
+      "ongoing": true
+    },
+    {
       "id": "anilist-33031",
       "name": "Pandora Hearts",
       "volumeCount": 24,
@@ -939,16 +945,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-33008",
-      "name": "JoJo's Bizarre Adventure Part 5: Golden Wind",
-      "volumeCount": 17,
-      "ongoing": false
-    },
-    {
       "id": "anilist-114416",
       "name": "The 100 Girlfriends Who Really, Really, Really, Really, Really Love You",
       "volumeCount": 28,
       "ongoing": true
+    },
+    {
+      "id": "anilist-33008",
+      "name": "JoJo's Bizarre Adventure Part 5: Golden Wind",
+      "volumeCount": 17,
+      "ongoing": false
     },
     {
       "id": "anilist-109501",
@@ -1563,15 +1569,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-80217",
-      "name": "the gods lie.",
-      "volumeCount": 1,
-      "ongoing": false
-    },
-    {
       "id": "anilist-75143",
       "name": "Kono Oto Tomare!",
       "volumeCount": 35,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-80217",
+      "name": "the gods lie.",
+      "volumeCount": 1,
       "ongoing": false
     },
     {
@@ -1665,27 +1671,27 @@
       "ongoing": false
     },
     {
-      "id": "anilist-40010",
-      "name": "Beelzebub",
-      "volumeCount": 28,
-      "ongoing": false
-    },
-    {
       "id": "anilist-114383",
       "name": "A Couple of Cuckoos",
       "volumeCount": 35,
       "ongoing": true
     },
     {
-      "id": "anilist-122063",
-      "name": "Shangri-La Frontier",
+      "id": "anilist-40010",
+      "name": "Beelzebub",
       "volumeCount": 28,
-      "ongoing": true
+      "ongoing": false
     },
     {
       "id": "anilist-201773",
       "name": "Haimiya Is Scary Cute",
       "volumeCount": 4,
+      "ongoing": true
+    },
+    {
+      "id": "anilist-122063",
+      "name": "Shangri-La Frontier",
+      "volumeCount": 28,
       "ongoing": true
     },
     {
@@ -1791,6 +1797,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-159142",
+      "name": "Firefly Wedding",
+      "volumeCount": 13,
+      "ongoing": false
+    },
+    {
       "id": "anilist-30029",
       "name": "Paradise Kiss",
       "volumeCount": 5,
@@ -1800,12 +1812,6 @@
       "id": "anilist-120502",
       "name": "In the Clear Moonlit Dusk",
       "volumeCount": 12,
-      "ongoing": false
-    },
-    {
-      "id": "anilist-159142",
-      "name": "Firefly Wedding",
-      "volumeCount": 13,
       "ongoing": false
     },
     {
@@ -2031,15 +2037,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-111258",
-      "name": "Bocchi the Rock!",
-      "volumeCount": 8,
-      "ongoing": true
-    },
-    {
       "id": "anilist-171729",
       "name": "Love Bullet",
       "volumeCount": 2,
+      "ongoing": true
+    },
+    {
+      "id": "anilist-111258",
+      "name": "Bocchi the Rock!",
+      "volumeCount": 8,
       "ongoing": true
     },
     {
@@ -2091,16 +2097,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-34571",
-      "name": "Snow White with the Red Hair",
-      "volumeCount": 27,
-      "ongoing": true
-    },
-    {
       "id": "anilist-86549",
       "name": "Go For It, Nakamura!",
       "volumeCount": 1,
       "ongoing": false
+    },
+    {
+      "id": "anilist-34571",
+      "name": "Snow White with the Red Hair",
+      "volumeCount": 27,
+      "ongoing": true
     },
     {
       "id": "anilist-85616",
@@ -2175,16 +2181,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-106454",
-      "name": "Sensei wa Koi wo Oshierarenai",
-      "volumeCount": 7,
-      "ongoing": false
-    },
-    {
       "id": "anilist-58533",
       "name": "No Matter How I Look at It, It's You Guys' Fault I'm Not Popular!",
       "volumeCount": 29,
       "ongoing": true
+    },
+    {
+      "id": "anilist-106454",
+      "name": "Sensei wa Koi wo Oshierarenai",
+      "volumeCount": 7,
+      "ongoing": false
     },
     {
       "id": "anilist-107918",
@@ -2271,9 +2277,9 @@
       "ongoing": false
     },
     {
-      "id": "anilist-99549",
-      "name": "Karakai Jouzu no (Moto) Takagi-san",
-      "volumeCount": 23,
+      "id": "anilist-31131",
+      "name": "Freesia",
+      "volumeCount": 12,
       "ongoing": false
     },
     {
@@ -2283,9 +2289,9 @@
       "ongoing": true
     },
     {
-      "id": "anilist-31131",
-      "name": "Freesia",
-      "volumeCount": 12,
+      "id": "anilist-99549",
+      "name": "Karakai Jouzu no (Moto) Takagi-san",
+      "volumeCount": 23,
       "ongoing": false
     },
     {
@@ -2295,15 +2301,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-31149",
-      "name": "Fist of the North Star",
-      "volumeCount": 27,
-      "ongoing": false
-    },
-    {
       "id": "anilist-30671",
       "name": "To Love Ru",
       "volumeCount": 18,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-31149",
+      "name": "Fist of the North Star",
+      "volumeCount": 27,
       "ongoing": false
     },
     {
@@ -2361,16 +2367,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-35255",
-      "name": "Dengeki Daisy",
-      "volumeCount": 16,
-      "ongoing": false
-    },
-    {
       "id": "anilist-39115",
       "name": "Spice & Wolf",
       "volumeCount": 24,
       "ongoing": true
+    },
+    {
+      "id": "anilist-35255",
+      "name": "Dengeki Daisy",
+      "volumeCount": 16,
+      "ongoing": false
     }
   ]
 }
