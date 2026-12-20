@@ -2,7 +2,7 @@
   "version": 2,
   "currency": "EUR",
   "_attribution": "LEGO data: Rebrickable (rebrickable.com) + Brickset (brickset.com). Not affiliated with or endorsed by The LEGO Group.",
-  "_generated": "2026-12-19T09:09:03Z",
+  "_generated": "2026-12-20T09:19:18Z",
   "items": [
     {
       "id": "001",
@@ -5712,8 +5712,8 @@
         "USD": 159.99,
         "GBP": 139.99
       },
-      "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-17",
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -61275,8 +61275,8 @@
         "USD": 59.99,
         "GBP": 54.99
       },
-      "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-09",
+      "lifecycleStatus": "RETIRING_SOON",
+      "retirementDate": null,
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -127445,6 +127445,7 @@
       "retailPrice": 9.99,
       "prices": {
         "EUR": 9.99,
+        "USD": 9.99,
         "GBP": 8.99
       },
       "lifecycleStatus": "RETIRED",
@@ -127486,7 +127487,7 @@
         "GBP": 8.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-11",
+      "retirementDate": "2026-10-21",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -177373,6 +177374,21 @@
       "ongoing": null
     },
     {
+      "id": "71054",
+      "category": "LEGO",
+      "name": "Spring Elf",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/71054-1/185401.jpg",
+      "themeOrSeries": "Collectible Minifigures",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
       "id": "7106",
       "category": "LEGO",
       "name": "Droid Escape",
@@ -181026,7 +181042,7 @@
         "GBP": 89.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-04",
+      "retirementDate": "2026-12-19",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -185648,8 +185664,8 @@
         "USD": 129.99,
         "GBP": 109.99
       },
-      "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-16",
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -194112,7 +194128,7 @@
       "themeOrSeries": "Star Wars",
       "retailPrice": null,
       "prices": {},
-      "lifecycleStatus": "RETIRING_SOON",
+      "lifecycleStatus": "AVAILABLE",
       "retirementDate": null,
       "marketPrice": null,
       "year": 2024,
@@ -194458,7 +194474,7 @@
         "GBP": 139.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-10-06",
+      "retirementDate": "2026-12-19",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -250584,7 +250600,7 @@
       "id": "9781837252770",
       "category": "LEGO",
       "name": "Minecraft: Mob House Mission: Search & Find Sticker Activity",
-      "imageURL": "https://cdn.rebrickable.com/media/sets/9781837252770-1/185713.jpg",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/9781837252770-1/185588.jpg",
       "themeOrSeries": "Books",
       "retailPrice": null,
       "prices": {},
