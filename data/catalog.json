@@ -2,7 +2,7 @@
   "version": 2,
   "currency": "EUR",
   "_attribution": "LEGO data: Rebrickable (rebrickable.com) + Brickset (brickset.com). Not affiliated with or endorsed by The LEGO Group.",
-  "_generated": "2026-12-20T09:19:18Z",
+  "_generated": "2026-12-21T10:26:47Z",
   "items": [
     {
       "id": "001",
@@ -5827,7 +5827,7 @@
         "GBP": 54.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-11-26",
+      "retirementDate": "2026-12-20",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -101894,7 +101894,7 @@
       "themeOrSeries": "Technic",
       "retailPrice": null,
       "prices": {},
-      "lifecycleStatus": "RETIRING_SOON",
+      "lifecycleStatus": "AVAILABLE",
       "retirementDate": null,
       "marketPrice": null,
       "year": 2024,
@@ -107816,7 +107816,7 @@
         "GBP": 17.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-04",
+      "retirementDate": "2026-12-20",
       "marketPrice": null,
       "year": 2025,
       "volumeCount": null,
@@ -164146,7 +164146,7 @@
     {
       "id": "6669168",
       "category": "LEGO",
-      "name": "Sports Car",
+      "name": "Race Car",
       "imageURL": "https://cdn.rebrickable.com/media/sets/6669168-1/178009.jpg",
       "themeOrSeries": "LEGO Brand Store",
       "retailPrice": null,
@@ -194128,7 +194128,7 @@
       "themeOrSeries": "Star Wars",
       "retailPrice": null,
       "prices": {},
-      "lifecycleStatus": "AVAILABLE",
+      "lifecycleStatus": "RETIRING_SOON",
       "retirementDate": null,
       "marketPrice": null,
       "year": 2024,
@@ -205661,6 +205661,21 @@
         "USD": 29.99,
         "GBP": 29.99
       },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2026,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "76469-1",
+      "category": "LEGO",
+      "name": "Dobby\u2019s Wicked Trainer",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/76469-1-s1/185836.jpg",
+      "themeOrSeries": "Harry Potter",
+      "retailPrice": null,
+      "prices": {},
       "lifecycleStatus": "AVAILABLE",
       "retirementDate": null,
       "marketPrice": null,
