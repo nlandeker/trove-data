@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_generated": "2026-12-21T11:26:22Z",
+  "_generated": "2026-12-22T10:58:18Z",
   "items": [
     {
       "id": "anilist-105778",
@@ -61,12 +61,6 @@
       "name": "My Hero Academia",
       "volumeCount": 42,
       "ongoing": false
-    },
-    {
-      "id": "anilist-74347",
-      "name": "One-Punch Man",
-      "volumeCount": 38,
-      "ongoing": true
     },
     {
       "id": "anilist-30656",
@@ -311,7 +305,7 @@
     {
       "id": "anilist-107237",
       "name": "Blue Period",
-      "volumeCount": 19,
+      "volumeCount": 20,
       "ongoing": true
     },
     {
@@ -517,6 +511,12 @@
       "name": "Boy's Abyss",
       "volumeCount": 18,
       "ongoing": false
+    },
+    {
+      "id": "anilist-86551",
+      "name": "Made in Abyss",
+      "volumeCount": 15,
+      "ongoing": true
     },
     {
       "id": "anilist-33031",
@@ -761,7 +761,7 @@
     {
       "id": "anilist-144957",
       "name": "The World After the Fall",
-      "volumeCount": 9,
+      "volumeCount": 3,
       "ongoing": true
     },
     {
@@ -933,16 +933,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-38586",
-      "name": "THE BREAKER",
-      "volumeCount": 10,
-      "ongoing": false
-    },
-    {
       "id": "anilist-114416",
       "name": "The 100 Girlfriends Who Really, Really, Really, Really, Really Love You",
       "volumeCount": 28,
       "ongoing": true
+    },
+    {
+      "id": "anilist-38586",
+      "name": "THE BREAKER",
+      "volumeCount": 10,
+      "ongoing": false
     },
     {
       "id": "anilist-33008",
@@ -1097,7 +1097,7 @@
     {
       "id": "anilist-86508",
       "name": "Dragon Ball Super",
-      "volumeCount": 42,
+      "volumeCount": 24,
       "ongoing": true
     },
     {
@@ -1113,16 +1113,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-30102",
-      "name": "Fruits Basket",
-      "volumeCount": 23,
-      "ongoing": false
-    },
-    {
       "id": "anilist-179445",
       "name": "Solo Leveling: Ragnarok",
       "volumeCount": 15,
       "ongoing": true
+    },
+    {
+      "id": "anilist-30102",
+      "name": "Fruits Basket",
+      "volumeCount": 23,
+      "ongoing": false
     },
     {
       "id": "anilist-98361",
@@ -1179,16 +1179,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30145",
-      "name": "BECK",
-      "volumeCount": 34,
-      "ongoing": false
-    },
-    {
       "id": "anilist-109285",
       "name": "Skip and Loafer",
       "volumeCount": 14,
       "ongoing": true
+    },
+    {
+      "id": "anilist-30145",
+      "name": "BECK",
+      "volumeCount": 34,
+      "ongoing": false
     },
     {
       "id": "anilist-76716",
@@ -1629,27 +1629,27 @@
       "ongoing": false
     },
     {
-      "id": "anilist-85388",
-      "name": "High-Rise Invasion",
-      "volumeCount": 21,
-      "ongoing": false
-    },
-    {
       "id": "anilist-30010",
       "name": "xxxHOLiC",
       "volumeCount": 19,
       "ongoing": false
     },
     {
-      "id": "anilist-85247",
-      "name": "Twin Star Exorcists",
-      "volumeCount": 35,
+      "id": "anilist-85388",
+      "name": "High-Rise Invasion",
+      "volumeCount": 21,
       "ongoing": false
     },
     {
       "id": "anilist-38157",
       "name": "Kamisama Kiss",
       "volumeCount": 25,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-85247",
+      "name": "Twin Star Exorcists",
+      "volumeCount": 35,
       "ongoing": false
     },
     {
@@ -1785,15 +1785,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-114027",
-      "name": "Boy Meets Maria",
-      "volumeCount": 1,
-      "ongoing": false
-    },
-    {
       "id": "anilist-159142",
       "name": "Firefly Wedding",
       "volumeCount": 13,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-114027",
+      "name": "Boy Meets Maria",
+      "volumeCount": 1,
       "ongoing": false
     },
     {
@@ -2211,15 +2211,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30050",
-      "name": "Shaman King",
-      "volumeCount": 32,
-      "ongoing": false
-    },
-    {
       "id": "anilist-30106",
       "name": "Cardcaptor Sakura",
       "volumeCount": 12,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-30050",
+      "name": "Shaman King",
+      "volumeCount": 32,
       "ongoing": false
     },
     {
@@ -2253,15 +2253,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-35293",
-      "name": "Doubt",
-      "volumeCount": 4,
-      "ongoing": false
-    },
-    {
       "id": "anilist-30142",
       "name": "Battle Royale",
       "volumeCount": 15,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-35293",
+      "name": "Doubt",
+      "volumeCount": 4,
       "ongoing": false
     },
     {
@@ -2295,15 +2295,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30671",
-      "name": "To Love Ru",
-      "volumeCount": 18,
-      "ongoing": false
-    },
-    {
       "id": "anilist-31149",
       "name": "Fist of the North Star",
       "volumeCount": 27,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-30671",
+      "name": "To Love Ru",
+      "volumeCount": 18,
       "ongoing": false
     },
     {
