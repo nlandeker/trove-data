@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_generated": "2026-12-23T11:06:35Z",
+  "_generated": "2026-12-24T11:07:25Z",
   "items": [
     {
       "id": "anilist-105778",
@@ -975,15 +975,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-33866",
-      "name": "Black Butler",
-      "volumeCount": 36,
-      "ongoing": true
-    },
-    {
       "id": "anilist-99324",
       "name": "Welcome to Demon School! Iruma-kun",
       "volumeCount": 51,
+      "ongoing": true
+    },
+    {
+      "id": "anilist-33866",
+      "name": "Black Butler",
+      "volumeCount": 36,
       "ongoing": true
     },
     {
@@ -1179,16 +1179,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-109285",
-      "name": "Skip and Loafer",
-      "volumeCount": 14,
-      "ongoing": true
-    },
-    {
       "id": "anilist-30145",
       "name": "BECK",
       "volumeCount": 34,
       "ongoing": false
+    },
+    {
+      "id": "anilist-109285",
+      "name": "Skip and Loafer",
+      "volumeCount": 14,
+      "ongoing": true
     },
     {
       "id": "anilist-76716",
@@ -1653,6 +1653,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-201773",
+      "name": "Haimiya Is Scary Cute",
+      "volumeCount": 4,
+      "ongoing": true
+    },
+    {
       "id": "anilist-30731",
       "name": "Eden: It's an Endless World!",
       "volumeCount": 18,
@@ -1675,12 +1681,6 @@
       "name": "Beelzebub",
       "volumeCount": 28,
       "ongoing": false
-    },
-    {
-      "id": "anilist-201773",
-      "name": "Haimiya Is Scary Cute",
-      "volumeCount": 4,
-      "ongoing": true
     },
     {
       "id": "anilist-122063",
@@ -1737,6 +1737,12 @@
       "ongoing": true
     },
     {
+      "id": "anilist-153432",
+      "name": "The Reaper",
+      "volumeCount": 4,
+      "ongoing": true
+    },
+    {
       "id": "anilist-43245",
       "name": "Chihayafuru",
       "volumeCount": 50,
@@ -1747,12 +1753,6 @@
       "name": "Rosario+Vampire",
       "volumeCount": 10,
       "ongoing": false
-    },
-    {
-      "id": "anilist-153432",
-      "name": "The Reaper",
-      "volumeCount": 4,
-      "ongoing": true
     },
     {
       "id": "anilist-30584",
@@ -1773,15 +1773,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-141261",
-      "name": "Ayashimon",
-      "volumeCount": 3,
-      "ongoing": false
-    },
-    {
       "id": "anilist-99609",
       "name": "I Want to Eat Your Pancreas",
       "volumeCount": 2,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-141261",
+      "name": "Ayashimon",
+      "volumeCount": 3,
       "ongoing": false
     },
     {
@@ -1809,15 +1809,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-52651",
-      "name": "THE BREAKER - NEW WAVES",
-      "volumeCount": 20,
-      "ongoing": false
-    },
-    {
       "id": "anilist-110605",
       "name": "Leviathan",
       "volumeCount": 9,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-52651",
+      "name": "THE BREAKER - NEW WAVES",
+      "volumeCount": 20,
       "ongoing": false
     },
     {
@@ -2073,16 +2073,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-101625",
-      "name": "Berserk of Gluttony",
-      "volumeCount": 8,
-      "ongoing": true
-    },
-    {
       "id": "anilist-68071",
       "name": "Spirit Circle",
       "volumeCount": 6,
       "ongoing": false
+    },
+    {
+      "id": "anilist-101625",
+      "name": "Berserk of Gluttony",
+      "volumeCount": 8,
+      "ongoing": true
     },
     {
       "id": "anilist-112621",
@@ -2277,27 +2277,27 @@
       "ongoing": false
     },
     {
-      "id": "anilist-87234",
-      "name": "The Elder Sister-Like One",
-      "volumeCount": 6,
-      "ongoing": true
-    },
-    {
       "id": "anilist-54903",
       "name": "GANGSTA.",
       "volumeCount": 9,
       "ongoing": true
     },
     {
-      "id": "anilist-99549",
-      "name": "Karakai Jouzu no (Moto) Takagi-san",
-      "volumeCount": 23,
-      "ongoing": false
+      "id": "anilist-87234",
+      "name": "The Elder Sister-Like One",
+      "volumeCount": 6,
+      "ongoing": true
     },
     {
       "id": "anilist-31149",
       "name": "Fist of the North Star",
       "volumeCount": 27,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-99549",
+      "name": "Karakai Jouzu no (Moto) Takagi-san",
+      "volumeCount": 23,
       "ongoing": false
     },
     {
@@ -2361,16 +2361,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-39115",
-      "name": "Spice & Wolf",
-      "volumeCount": 24,
-      "ongoing": true
-    },
-    {
       "id": "anilist-35255",
       "name": "Dengeki Daisy",
       "volumeCount": 16,
       "ongoing": false
+    },
+    {
+      "id": "anilist-39115",
+      "name": "Spice & Wolf",
+      "volumeCount": 24,
+      "ongoing": true
     }
   ]
 }
