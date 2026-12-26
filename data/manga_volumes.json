@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_generated": "2026-12-25T11:17:55Z",
+  "_generated": "2026-12-26T10:48:08Z",
   "items": [
     {
       "id": "anilist-105778",
@@ -237,15 +237,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-98416",
-      "name": "Dr. STONE",
-      "volumeCount": 27,
-      "ongoing": false
-    },
-    {
       "id": "anilist-31133",
       "name": "Dorohedoro",
       "volumeCount": 23,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-98416",
+      "name": "Dr. STONE",
+      "volumeCount": 27,
       "ongoing": false
     },
     {
@@ -711,6 +711,12 @@
       "ongoing": true
     },
     {
+      "id": "anilist-99022",
+      "name": "The Apothecary Diaries",
+      "volumeCount": 16,
+      "ongoing": true
+    },
+    {
       "id": "anilist-85564",
       "name": "Mushoku Tensei: Jobless Reincarnation",
       "volumeCount": 25,
@@ -849,15 +855,21 @@
       "ongoing": true
     },
     {
+      "id": "anilist-112981",
+      "name": "Kubo Won't Let Me Be Invisible",
+      "volumeCount": 12,
+      "ongoing": false
+    },
+    {
       "id": "anilist-38848",
       "name": "Sun-Ken Rock",
       "volumeCount": 25,
       "ongoing": false
     },
     {
-      "id": "anilist-112981",
-      "name": "Kubo Won't Let Me Be Invisible",
-      "volumeCount": 12,
+      "id": "anilist-86099",
+      "name": "Wind Breaker",
+      "volumeCount": 28,
       "ongoing": false
     },
     {
@@ -965,7 +977,7 @@
     {
       "id": "anilist-99324",
       "name": "Welcome to Demon School! Iruma-kun",
-      "volumeCount": 51,
+      "volumeCount": 9,
       "ongoing": true
     },
     {
@@ -1171,6 +1183,12 @@
       "name": "BECK",
       "volumeCount": 34,
       "ongoing": false
+    },
+    {
+      "id": "anilist-109285",
+      "name": "Skip and Loafer",
+      "volumeCount": 14,
+      "ongoing": true
     },
     {
       "id": "anilist-76716",
@@ -1425,16 +1443,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-86265",
-      "name": "Kengan Ashura",
-      "volumeCount": 27,
-      "ongoing": false
-    },
-    {
       "id": "anilist-101942",
       "name": "Heavenly Delusion",
       "volumeCount": 14,
       "ongoing": true
+    },
+    {
+      "id": "anilist-86265",
+      "name": "Kengan Ashura",
+      "volumeCount": 27,
+      "ongoing": false
     },
     {
       "id": "anilist-100991",
@@ -1479,15 +1497,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30481",
-      "name": "Planetes",
-      "volumeCount": 4,
-      "ongoing": false
-    },
-    {
       "id": "anilist-117620",
       "name": "The Summer You Were There",
       "volumeCount": 6,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-30481",
+      "name": "Planetes",
+      "volumeCount": 4,
       "ongoing": false
     },
     {
@@ -1575,15 +1593,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-56736",
-      "name": "House of the Sun",
-      "volumeCount": 13,
-      "ongoing": false
-    },
-    {
       "id": "anilist-198372",
       "name": "Jujutsu Kaisen Modulo",
       "volumeCount": 3,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-56736",
+      "name": "House of the Sun",
+      "volumeCount": 13,
       "ongoing": false
     },
     {
@@ -1629,6 +1647,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-201773",
+      "name": "Haimiya Is Scary Cute",
+      "volumeCount": 4,
+      "ongoing": true
+    },
+    {
       "id": "anilist-85247",
       "name": "Twin Star Exorcists",
       "volumeCount": 35,
@@ -1653,16 +1677,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-40010",
-      "name": "Beelzebub",
-      "volumeCount": 28,
-      "ongoing": false
-    },
-    {
       "id": "anilist-122063",
       "name": "Shangri-La Frontier",
       "volumeCount": 28,
       "ongoing": true
+    },
+    {
+      "id": "anilist-40010",
+      "name": "Beelzebub",
+      "volumeCount": 28,
+      "ongoing": false
     },
     {
       "id": "anilist-104503",
@@ -1671,16 +1695,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-66413",
-      "name": "Hinamatsuri",
-      "volumeCount": 19,
-      "ongoing": false
-    },
-    {
       "id": "anilist-104063",
       "name": "Shadows House",
       "volumeCount": 22,
       "ongoing": true
+    },
+    {
+      "id": "anilist-66413",
+      "name": "Hinamatsuri",
+      "volumeCount": 19,
+      "ongoing": false
     },
     {
       "id": "anilist-126135",
@@ -1749,6 +1773,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-159142",
+      "name": "Firefly Wedding",
+      "volumeCount": 13,
+      "ongoing": false
+    },
+    {
       "id": "anilist-99609",
       "name": "I Want to Eat Your Pancreas",
       "volumeCount": 2,
@@ -1758,12 +1788,6 @@
       "id": "anilist-141261",
       "name": "Ayashimon",
       "volumeCount": 3,
-      "ongoing": false
-    },
-    {
-      "id": "anilist-159142",
-      "name": "Firefly Wedding",
-      "volumeCount": 13,
       "ongoing": false
     },
     {
@@ -1845,15 +1869,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-101311",
-      "name": "Bakemonogatari",
-      "volumeCount": 22,
-      "ongoing": false
-    },
-    {
       "id": "anilist-86607",
       "name": "Gleipnir",
       "volumeCount": 14,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-101311",
+      "name": "Bakemonogatari",
+      "volumeCount": 22,
       "ongoing": false
     },
     {
@@ -2031,15 +2055,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-40552",
-      "name": "Lucifer and the Biscuit Hammer",
-      "volumeCount": 10,
-      "ongoing": false
-    },
-    {
       "id": "anilist-30933",
       "name": "Elfen Lied",
       "volumeCount": 12,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-40552",
+      "name": "Lucifer and the Biscuit Hammer",
+      "volumeCount": 10,
       "ongoing": false
     },
     {
@@ -2163,15 +2187,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-107918",
-      "name": "Doctor Elise: The Royal Lady with the Lamp",
-      "volumeCount": 10,
-      "ongoing": false
-    },
-    {
       "id": "anilist-96518",
       "name": "Bokutachi ga Yarimashita",
       "volumeCount": 9,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-107918",
+      "name": "Doctor Elise: The Royal Lady with the Lamp",
+      "volumeCount": 10,
       "ongoing": false
     },
     {
@@ -2341,12 +2365,6 @@
       "name": "Dengeki Daisy",
       "volumeCount": 16,
       "ongoing": false
-    },
-    {
-      "id": "anilist-39115",
-      "name": "Spice & Wolf",
-      "volumeCount": 24,
-      "ongoing": true
     }
   ]
 }
