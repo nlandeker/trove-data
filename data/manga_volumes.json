@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_generated": "2026-12-27T10:54:03Z",
+  "_generated": "2026-12-28T12:44:55Z",
   "items": [
     {
       "id": "anilist-105778",
@@ -519,12 +519,6 @@
       "ongoing": false
     },
     {
-      "id": "anilist-86551",
-      "name": "Made in Abyss",
-      "volumeCount": 15,
-      "ongoing": true
-    },
-    {
       "id": "anilist-33031",
       "name": "Pandora Hearts",
       "volumeCount": 24,
@@ -767,7 +761,7 @@
     {
       "id": "anilist-144957",
       "name": "The World After the Fall",
-      "volumeCount": 3,
+      "volumeCount": 9,
       "ongoing": true
     },
     {
