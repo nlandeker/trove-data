@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_generated": "2026-12-30T11:30:31Z",
+  "_generated": "2026-12-31T11:48:57Z",
   "items": [
     {
       "id": "anilist-105778",
@@ -315,15 +315,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-100664",
-      "name": "Don't Toy With Me, Miss Nagatoro",
-      "volumeCount": 20,
-      "ongoing": false
-    },
-    {
       "id": "anilist-37375",
       "name": "The Climber",
       "volumeCount": 17,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-100664",
+      "name": "Don't Toy With Me, Miss Nagatoro",
+      "volumeCount": 20,
       "ongoing": false
     },
     {
@@ -519,6 +519,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-86551",
+      "name": "Made in Abyss",
+      "volumeCount": 15,
+      "ongoing": true
+    },
+    {
       "id": "anilist-33031",
       "name": "Pandora Hearts",
       "volumeCount": 24,
@@ -603,15 +609,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-51525",
-      "name": "Yona of the Dawn",
-      "volumeCount": 48,
-      "ongoing": false
-    },
-    {
       "id": "anilist-30042",
       "name": "Dragon Ball",
       "volumeCount": 42,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-51525",
+      "name": "Yona of the Dawn",
+      "volumeCount": 48,
       "ongoing": false
     },
     {
@@ -1095,15 +1101,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-85442",
-      "name": "The Rising of the Shield Hero",
-      "volumeCount": 22,
-      "ongoing": true
-    },
-    {
       "id": "anilist-86508",
       "name": "Dragon Ball Super",
       "volumeCount": 42,
+      "ongoing": true
+    },
+    {
+      "id": "anilist-85442",
+      "name": "The Rising of the Shield Hero",
+      "volumeCount": 22,
       "ongoing": true
     },
     {
@@ -1485,15 +1491,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-105641",
-      "name": "The Girl I Like Forgot Her Glasses",
-      "volumeCount": 12,
-      "ongoing": false
-    },
-    {
       "id": "anilist-85226",
       "name": "Inuyashiki",
       "volumeCount": 10,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-105641",
+      "name": "The Girl I Like Forgot Her Glasses",
+      "volumeCount": 12,
       "ongoing": false
     },
     {
@@ -1587,15 +1593,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-60315",
-      "name": "Last Game",
-      "volumeCount": 11,
-      "ongoing": false
-    },
-    {
       "id": "anilist-198372",
       "name": "Jujutsu Kaisen Modulo",
       "volumeCount": 3,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-60315",
+      "name": "Last Game",
+      "volumeCount": 11,
       "ongoing": false
     },
     {
@@ -1623,16 +1629,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-105791",
-      "name": "Higehiro: After Being Rejected, I Shaved and Took In a High School Runaway",
-      "volumeCount": 13,
-      "ongoing": false
-    },
-    {
       "id": "anilist-201773",
       "name": "Haimiya Is Scary Cute",
       "volumeCount": 4,
       "ongoing": true
+    },
+    {
+      "id": "anilist-105791",
+      "name": "Higehiro: After Being Rejected, I Shaved and Took In a High School Runaway",
+      "volumeCount": 13,
+      "ongoing": false
     },
     {
       "id": "anilist-30010",
@@ -1659,16 +1665,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30731",
-      "name": "Eden: It's an Endless World!",
-      "volumeCount": 18,
-      "ongoing": false
-    },
-    {
       "id": "anilist-122063",
       "name": "Shangri-La Frontier",
       "volumeCount": 28,
       "ongoing": true
+    },
+    {
+      "id": "anilist-30731",
+      "name": "Eden: It's an Endless World!",
+      "volumeCount": 18,
+      "ongoing": false
     },
     {
       "id": "anilist-102989",
@@ -1725,16 +1731,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-33438",
-      "name": "PSYЯEN",
-      "volumeCount": 16,
-      "ongoing": false
-    },
-    {
       "id": "anilist-176740",
       "name": "Centuria",
       "volumeCount": 10,
       "ongoing": true
+    },
+    {
+      "id": "anilist-33438",
+      "name": "PSYЯEN",
+      "volumeCount": 16,
+      "ongoing": false
     },
     {
       "id": "anilist-103082",
@@ -1755,16 +1761,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30584",
-      "name": "Future Diary",
-      "volumeCount": 12,
-      "ongoing": false
-    },
-    {
       "id": "anilist-87225",
       "name": "Tsukimichi: Moonlit Fantasy",
       "volumeCount": 20,
       "ongoing": true
+    },
+    {
+      "id": "anilist-30584",
+      "name": "Future Diary",
+      "volumeCount": 12,
+      "ongoing": false
     },
     {
       "id": "anilist-159142",
@@ -1797,15 +1803,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30029",
-      "name": "Paradise Kiss",
-      "volumeCount": 5,
-      "ongoing": false
-    },
-    {
       "id": "anilist-120502",
       "name": "In the Clear Moonlit Dusk",
       "volumeCount": 12,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-30029",
+      "name": "Paradise Kiss",
+      "volumeCount": 5,
       "ongoing": false
     },
     {
@@ -1947,15 +1953,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-85235",
-      "name": "School-Live!",
-      "volumeCount": 12,
-      "ongoing": false
-    },
-    {
       "id": "anilist-30651",
       "name": "Nausicaä of the Valley of the Wind",
       "volumeCount": 7,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-85235",
+      "name": "School-Live!",
+      "volumeCount": 12,
       "ongoing": false
     },
     {
@@ -2043,9 +2049,9 @@
       "ongoing": true
     },
     {
-      "id": "anilist-70171",
-      "name": "My Youth Romantic Comedy Is Wrong, As I Expected",
-      "volumeCount": 18,
+      "id": "anilist-68071",
+      "name": "Spirit Circle",
+      "volumeCount": 6,
       "ongoing": false
     },
     {
@@ -2055,15 +2061,9 @@
       "ongoing": true
     },
     {
-      "id": "anilist-68071",
-      "name": "Spirit Circle",
-      "volumeCount": 6,
-      "ongoing": false
-    },
-    {
-      "id": "anilist-40552",
-      "name": "Lucifer and the Biscuit Hammer",
-      "volumeCount": 10,
+      "id": "anilist-70171",
+      "name": "My Youth Romantic Comedy Is Wrong, As I Expected",
+      "volumeCount": 18,
       "ongoing": false
     },
     {
@@ -2073,15 +2073,15 @@
       "ongoing": false
     },
     {
+      "id": "anilist-40552",
+      "name": "Lucifer and the Biscuit Hammer",
+      "volumeCount": 10,
+      "ongoing": false
+    },
+    {
       "id": "anilist-78151",
       "name": "World Trigger",
       "volumeCount": 30,
-      "ongoing": true
-    },
-    {
-      "id": "anilist-101625",
-      "name": "Berserk of Gluttony",
-      "volumeCount": 8,
       "ongoing": true
     },
     {
@@ -2089,6 +2089,12 @@
       "name": "I Can't Say No to the Lonely Girl",
       "volumeCount": 6,
       "ongoing": false
+    },
+    {
+      "id": "anilist-101625",
+      "name": "Berserk of Gluttony",
+      "volumeCount": 8,
+      "ongoing": true
     },
     {
       "id": "anilist-86549",
@@ -2169,16 +2175,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-141479",
-      "name": "The Legendary Spearman Returns",
-      "volumeCount": 20,
-      "ongoing": true
-    },
-    {
       "id": "anilist-96518",
       "name": "Bokutachi ga Yarimashita",
       "volumeCount": 9,
       "ongoing": false
+    },
+    {
+      "id": "anilist-141479",
+      "name": "The Legendary Spearman Returns",
+      "volumeCount": 20,
+      "ongoing": true
     },
     {
       "id": "anilist-106454",
@@ -2193,15 +2199,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-107918",
-      "name": "Doctor Elise: The Royal Lady with the Lamp",
-      "volumeCount": 10,
-      "ongoing": false
-    },
-    {
       "id": "anilist-120440",
       "name": "Positively Yours",
       "volumeCount": 8,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-107918",
+      "name": "Doctor Elise: The Royal Lady with the Lamp",
+      "volumeCount": 10,
       "ongoing": false
     },
     {
@@ -2253,15 +2259,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-30142",
-      "name": "Battle Royale",
-      "volumeCount": 15,
-      "ongoing": false
-    },
-    {
       "id": "anilist-31131",
       "name": "Freesia",
       "volumeCount": 12,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-30142",
+      "name": "Battle Royale",
+      "volumeCount": 15,
       "ongoing": false
     },
     {
@@ -2331,16 +2337,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-86720",
-      "name": "Helck",
-      "volumeCount": 12,
-      "ongoing": false
-    },
-    {
       "id": "anilist-118695",
       "name": "I’m in Love with the Villainess",
       "volumeCount": 5,
       "ongoing": true
+    },
+    {
+      "id": "anilist-86720",
+      "name": "Helck",
+      "volumeCount": 12,
+      "ongoing": false
     },
     {
       "id": "anilist-110785",
