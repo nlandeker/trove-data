@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_generated": "2026-12-31T11:48:57Z",
+  "_generated": "2027-01-01T12:02:46Z",
   "items": [
     {
       "id": "anilist-105778",
@@ -519,12 +519,6 @@
       "ongoing": false
     },
     {
-      "id": "anilist-86551",
-      "name": "Made in Abyss",
-      "volumeCount": 15,
-      "ongoing": true
-    },
-    {
       "id": "anilist-33031",
       "name": "Pandora Hearts",
       "volumeCount": 24,
@@ -543,15 +537,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-61499",
-      "name": "Nisekoi: False Love",
-      "volumeCount": 25,
-      "ongoing": false
-    },
-    {
       "id": "anilist-132182",
       "name": "Blue Box",
       "volumeCount": 28,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-61499",
+      "name": "Nisekoi: False Love",
+      "volumeCount": 25,
       "ongoing": false
     },
     {
@@ -609,15 +603,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30042",
-      "name": "Dragon Ball",
-      "volumeCount": 42,
-      "ongoing": false
-    },
-    {
       "id": "anilist-51525",
       "name": "Yona of the Dawn",
       "volumeCount": 48,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-30042",
+      "name": "Dragon Ball",
+      "volumeCount": 42,
       "ongoing": false
     },
     {
@@ -761,7 +755,7 @@
     {
       "id": "anilist-144957",
       "name": "The World After the Fall",
-      "volumeCount": 9,
+      "volumeCount": 3,
       "ongoing": true
     },
     {
@@ -1491,15 +1485,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-85226",
-      "name": "Inuyashiki",
-      "volumeCount": 10,
-      "ongoing": false
-    },
-    {
       "id": "anilist-105641",
       "name": "The Girl I Like Forgot Her Glasses",
       "volumeCount": 12,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-85226",
+      "name": "Inuyashiki",
+      "volumeCount": 10,
       "ongoing": false
     },
     {
@@ -1761,6 +1755,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-159142",
+      "name": "Firefly Wedding",
+      "volumeCount": 13,
+      "ongoing": false
+    },
+    {
       "id": "anilist-87225",
       "name": "Tsukimichi: Moonlit Fantasy",
       "volumeCount": 20,
@@ -1770,12 +1770,6 @@
       "id": "anilist-30584",
       "name": "Future Diary",
       "volumeCount": 12,
-      "ongoing": false
-    },
-    {
-      "id": "anilist-159142",
-      "name": "Firefly Wedding",
-      "volumeCount": 13,
       "ongoing": false
     },
     {
@@ -1821,16 +1815,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-52651",
-      "name": "THE BREAKER - NEW WAVES",
-      "volumeCount": 20,
-      "ongoing": false
-    },
-    {
       "id": "anilist-135083",
       "name": "WIND BREAKER",
       "volumeCount": 28,
       "ongoing": true
+    },
+    {
+      "id": "anilist-52651",
+      "name": "THE BREAKER - NEW WAVES",
+      "volumeCount": 20,
+      "ongoing": false
     },
     {
       "id": "anilist-67707",
@@ -1869,15 +1863,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-31101",
-      "name": "Akumetsu",
-      "volumeCount": 18,
-      "ongoing": false
-    },
-    {
       "id": "anilist-147997",
       "name": "You and I Are Polar Opposites",
       "volumeCount": 8,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-31101",
+      "name": "Akumetsu",
+      "volumeCount": 18,
       "ongoing": false
     },
     {
@@ -1953,15 +1947,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-30651",
-      "name": "Nausicaä of the Valley of the Wind",
-      "volumeCount": 7,
-      "ongoing": false
-    },
-    {
       "id": "anilist-85235",
       "name": "School-Live!",
       "volumeCount": 12,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-30651",
+      "name": "Nausicaä of the Valley of the Wind",
+      "volumeCount": 7,
       "ongoing": false
     },
     {
@@ -2013,16 +2007,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-108105",
-      "name": "When Will Ayumu Make His Move?",
-      "volumeCount": 17,
-      "ongoing": false
-    },
-    {
       "id": "anilist-143031",
       "name": "I Want to End This Love Game",
       "volumeCount": 9,
       "ongoing": true
+    },
+    {
+      "id": "anilist-108105",
+      "name": "When Will Ayumu Make His Move?",
+      "volumeCount": 17,
+      "ongoing": false
     },
     {
       "id": "anilist-171729",
@@ -2067,15 +2061,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30933",
-      "name": "Elfen Lied",
-      "volumeCount": 12,
-      "ongoing": false
-    },
-    {
       "id": "anilist-40552",
       "name": "Lucifer and the Biscuit Hammer",
       "volumeCount": 10,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-30933",
+      "name": "Elfen Lied",
+      "volumeCount": 12,
       "ongoing": false
     },
     {
@@ -2145,16 +2139,16 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30074",
-      "name": "Air Gear",
-      "volumeCount": 37,
-      "ongoing": false
-    },
-    {
       "id": "anilist-169272",
       "name": "Tune In to the Midnight Heart",
       "volumeCount": 15,
       "ongoing": true
+    },
+    {
+      "id": "anilist-30074",
+      "name": "Air Gear",
+      "volumeCount": 37,
+      "ongoing": false
     },
     {
       "id": "anilist-109728",
@@ -2364,12 +2358,6 @@
       "id": "anilist-30904",
       "name": "Lone Wolf and Cub",
       "volumeCount": 28,
-      "ongoing": false
-    },
-    {
-      "id": "anilist-35255",
-      "name": "Dengeki Daisy",
-      "volumeCount": 16,
       "ongoing": false
     }
   ]
