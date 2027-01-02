@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_generated": "2027-01-01T12:02:46Z",
+  "_generated": "2027-01-02T11:02:07Z",
   "items": [
     {
       "id": "anilist-105778",
@@ -339,16 +339,16 @@
       "ongoing": false
     },
     {
+      "id": "anilist-169355",
+      "name": "Kagurabachi",
+      "volumeCount": 13,
+      "ongoing": true
+    },
+    {
       "id": "anilist-30936",
       "name": "Homunculus",
       "volumeCount": 15,
       "ongoing": false
-    },
-    {
-      "id": "anilist-169355",
-      "name": "Kagurabachi",
-      "volumeCount": 12,
-      "ongoing": true
     },
     {
       "id": "anilist-33009",
@@ -519,6 +519,12 @@
       "ongoing": false
     },
     {
+      "id": "anilist-86551",
+      "name": "Made in Abyss",
+      "volumeCount": 15,
+      "ongoing": true
+    },
+    {
       "id": "anilist-33031",
       "name": "Pandora Hearts",
       "volumeCount": 24,
@@ -597,9 +603,9 @@
       "ongoing": false
     },
     {
-      "id": "anilist-69883",
-      "name": "Assassination Classroom",
-      "volumeCount": 21,
+      "id": "anilist-30042",
+      "name": "Dragon Ball",
+      "volumeCount": 42,
       "ongoing": false
     },
     {
@@ -609,9 +615,9 @@
       "ongoing": false
     },
     {
-      "id": "anilist-30042",
-      "name": "Dragon Ball",
-      "volumeCount": 42,
+      "id": "anilist-69883",
+      "name": "Assassination Classroom",
+      "volumeCount": 21,
       "ongoing": false
     },
     {
@@ -755,7 +761,7 @@
     {
       "id": "anilist-144957",
       "name": "The World After the Fall",
-      "volumeCount": 3,
+      "volumeCount": 9,
       "ongoing": true
     },
     {
@@ -939,15 +945,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-38586",
-      "name": "THE BREAKER",
-      "volumeCount": 10,
-      "ongoing": false
-    },
-    {
       "id": "anilist-33008",
       "name": "JoJo's Bizarre Adventure Part 5: Golden Wind",
       "volumeCount": 17,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-38586",
+      "name": "THE BREAKER",
+      "volumeCount": 10,
       "ongoing": false
     },
     {
@@ -1371,15 +1377,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-31303",
-      "name": "Ashita no Joe: Fighting for Tomorrow",
-      "volumeCount": 20,
-      "ongoing": false
-    },
-    {
       "id": "anilist-121991",
       "name": "Viral Hit",
       "volumeCount": 10,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-31303",
+      "name": "Ashita no Joe: Fighting for Tomorrow",
+      "volumeCount": 20,
       "ongoing": false
     },
     {
@@ -1827,15 +1833,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-67707",
-      "name": "Your Lie in April",
-      "volumeCount": 11,
-      "ongoing": false
-    },
-    {
       "id": "anilist-104241",
       "name": "How Do We Relationship?",
       "volumeCount": 14,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-67707",
+      "name": "Your Lie in April",
+      "volumeCount": 11,
       "ongoing": false
     },
     {
@@ -1947,15 +1953,15 @@
       "ongoing": true
     },
     {
-      "id": "anilist-85235",
-      "name": "School-Live!",
-      "volumeCount": 12,
-      "ongoing": false
-    },
-    {
       "id": "anilist-30651",
       "name": "Nausicaä of the Valley of the Wind",
       "volumeCount": 7,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-85235",
+      "name": "School-Live!",
+      "volumeCount": 12,
       "ongoing": false
     },
     {
@@ -1989,15 +1995,15 @@
       "ongoing": false
     },
     {
-      "id": "anilist-58361",
-      "name": "HIDEOUT",
-      "volumeCount": 1,
-      "ongoing": false
-    },
-    {
       "id": "anilist-121565",
       "name": "Seasons of Blossom",
       "volumeCount": 12,
+      "ongoing": false
+    },
+    {
+      "id": "anilist-58361",
+      "name": "HIDEOUT",
+      "volumeCount": 1,
       "ongoing": false
     },
     {
@@ -2013,27 +2019,27 @@
       "ongoing": true
     },
     {
-      "id": "anilist-108105",
-      "name": "When Will Ayumu Make His Move?",
-      "volumeCount": 17,
-      "ongoing": false
-    },
-    {
       "id": "anilist-171729",
       "name": "Love Bullet",
       "volumeCount": 2,
       "ongoing": true
     },
     {
-      "id": "anilist-85495",
-      "name": "Re:Monster",
-      "volumeCount": 9,
-      "ongoing": true
+      "id": "anilist-108105",
+      "name": "When Will Ayumu Make His Move?",
+      "volumeCount": 17,
+      "ongoing": false
     },
     {
       "id": "anilist-30735",
       "name": "Black Lagoon",
       "volumeCount": 14,
+      "ongoing": true
+    },
+    {
+      "id": "anilist-85495",
+      "name": "Re:Monster",
+      "volumeCount": 9,
       "ongoing": true
     },
     {
@@ -2265,14 +2271,14 @@
       "ongoing": false
     },
     {
-      "id": "anilist-35293",
-      "name": "Doubt",
+      "id": "anilist-30085",
+      "name": "Azumanga Daioh",
       "volumeCount": 4,
       "ongoing": false
     },
     {
-      "id": "anilist-30085",
-      "name": "Azumanga Daioh",
+      "id": "anilist-35293",
+      "name": "Doubt",
       "volumeCount": 4,
       "ongoing": false
     },
@@ -2283,16 +2289,16 @@
       "ongoing": true
     },
     {
-      "id": "anilist-54903",
-      "name": "GANGSTA.",
-      "volumeCount": 9,
-      "ongoing": true
-    },
-    {
       "id": "anilist-31149",
       "name": "Fist of the North Star",
       "volumeCount": 27,
       "ongoing": false
+    },
+    {
+      "id": "anilist-54903",
+      "name": "GANGSTA.",
+      "volumeCount": 9,
+      "ongoing": true
     },
     {
       "id": "anilist-30671",
