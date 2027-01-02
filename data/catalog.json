@@ -2,7 +2,7 @@
   "version": 2,
   "currency": "EUR",
   "_attribution": "LEGO data: Rebrickable (rebrickable.com) + Brickset (brickset.com). Not affiliated with or endorsed by The LEGO Group.",
-  "_generated": "2027-01-01T11:00:40Z",
+  "_generated": "2027-01-02T10:13:33Z",
   "items": [
     {
       "id": "001",
@@ -14598,6 +14598,25 @@
       "ongoing": null
     },
     {
+      "id": "11088",
+      "category": "LEGO",
+      "name": "Princess Belle in the Enchanted Castle",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/11088-1/184981.jpg",
+      "themeOrSeries": "Duplo",
+      "retailPrice": 29.99,
+      "prices": {
+        "EUR": 29.99,
+        "USD": 29.99,
+        "GBP": 26.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
       "id": "1109",
       "category": "LEGO",
       "name": "Magnetic Couplings for Railway Car",
@@ -14609,6 +14628,120 @@
       "retirementDate": null,
       "marketPrice": null,
       "year": 1977,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "11091",
+      "category": "LEGO",
+      "name": "Baby Farm Animal Nursery",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/11091-1/184990.jpg",
+      "themeOrSeries": "Duplo",
+      "retailPrice": 9.99,
+      "prices": {
+        "EUR": 9.99,
+        "USD": 9.99,
+        "GBP": 8.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "11092",
+      "category": "LEGO",
+      "name": "Fire Station and Fire Truck with Ladder",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/11092-1/185001.jpg",
+      "themeOrSeries": "Duplo",
+      "retailPrice": 59.99,
+      "prices": {
+        "EUR": 59.99,
+        "USD": 59.99,
+        "GBP": 54.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "11093",
+      "category": "LEGO",
+      "name": "F1 & LEGO Racing F1 ACADEMY Race Cars",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/11093-1/185014.jpg",
+      "themeOrSeries": "Duplo",
+      "retailPrice": 19.99,
+      "prices": {
+        "EUR": 19.99,
+        "USD": 19.99,
+        "GBP": 17.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "11094",
+      "category": "LEGO",
+      "name": "Farm Animals at the Barn with Tractor",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/11094-1/185024.jpg",
+      "themeOrSeries": "Duplo",
+      "retailPrice": 39.99,
+      "prices": {
+        "EUR": 39.99,
+        "USD": 39.99,
+        "GBP": 34.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "11096",
+      "category": "LEGO",
+      "name": "3 in 1 Wild Animals with Babies",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/11096-1/185036.jpg",
+      "themeOrSeries": "Duplo",
+      "retailPrice": 69.99,
+      "prices": {
+        "EUR": 69.99,
+        "USD": 69.99,
+        "GBP": 59.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "11098",
+      "category": "LEGO",
+      "name": "Hopsy Stacking & Counting Tower",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/11098-1/185049.jpg",
+      "themeOrSeries": "Duplo",
+      "retailPrice": 9.99,
+      "prices": {
+        "EUR": 9.99,
+        "USD": 9.99,
+        "GBP": 8.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
       "volumeCount": null,
       "ongoing": null
     },
@@ -14628,6 +14761,25 @@
       "ongoing": null
     },
     {
+      "id": "11100",
+      "category": "LEGO",
+      "name": "Bath Time Fun: Animals in Floating Rings",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/11100-1/185063.jpg",
+      "themeOrSeries": "Duplo",
+      "retailPrice": 19.99,
+      "prices": {
+        "EUR": 19.99,
+        "USD": 19.99,
+        "GBP": 17.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
       "id": "1110",
       "category": "LEGO",
       "name": "Train Wheels",
@@ -14639,6 +14791,25 @@
       "retirementDate": null,
       "marketPrice": null,
       "year": 1977,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "11102",
+      "category": "LEGO",
+      "name": "Airport: First Time Flying on an Airplane",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/11102-1/185074.jpg",
+      "themeOrSeries": "Duplo",
+      "retailPrice": 19.99,
+      "prices": {
+        "EUR": 19.99,
+        "USD": 19.99,
+        "GBP": 17.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
       "volumeCount": null,
       "ongoing": null
     },
@@ -15392,6 +15563,25 @@
       "ongoing": null
     },
     {
+      "id": "11222",
+      "category": "LEGO",
+      "name": "Spidey Monster Truck vs. Green Goblin",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/11222-1/184497.jpg",
+      "themeOrSeries": "Super Heroes Marvel",
+      "retailPrice": 14.99,
+      "prices": {
+        "EUR": 14.99,
+        "USD": 14.99,
+        "GBP": 12.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
       "id": "112221",
       "category": "LEGO",
       "name": "Lloyd vs. Cobra Mechanic",
@@ -15403,6 +15593,44 @@
       "retirementDate": null,
       "marketPrice": null,
       "year": 2022,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "11223",
+      "category": "LEGO",
+      "name": "Spidey Helicopter, Hulk & Electro's Car",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/11223-1/184487.jpg",
+      "themeOrSeries": "Super Heroes Marvel",
+      "retailPrice": 19.99,
+      "prices": {
+        "EUR": 19.99,
+        "USD": 19.99,
+        "GBP": 17.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "11227",
+      "category": "LEGO",
+      "name": "Gabby's Dollhouse and Doozie's Doghouse",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/11227-1/182753.jpg",
+      "themeOrSeries": "Gabby's Dollhouse",
+      "retailPrice": 19.99,
+      "prices": {
+        "EUR": 19.99,
+        "USD": 19.99,
+        "GBP": 17.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
       "volumeCount": null,
       "ongoing": null
     },
@@ -37916,6 +38144,44 @@
       "ongoing": null
     },
     {
+      "id": "21599",
+      "category": "LEGO",
+      "name": "The Forest Attack",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/21599-1/184148.jpg",
+      "themeOrSeries": "Minecraft",
+      "retailPrice": 9.99,
+      "prices": {
+        "EUR": 9.99,
+        "USD": 9.99,
+        "GBP": 8.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "21600",
+      "category": "LEGO",
+      "name": "The Jungle Fort Skeleton Attack",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/21600-1/184149.jpg",
+      "themeOrSeries": "Minecraft",
+      "retailPrice": 14.99,
+      "prices": {
+        "EUR": 14.99,
+        "USD": 14.99,
+        "GBP": 12.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
       "id": "2160",
       "category": "LEGO",
       "name": "Crystal Scavenger",
@@ -37927,6 +38193,120 @@
       "retirementDate": null,
       "marketPrice": null,
       "year": 1997,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "21601",
+      "category": "LEGO",
+      "name": "The Baby Wolf House",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/21601-1/184150.jpg",
+      "themeOrSeries": "Minecraft",
+      "retailPrice": 19.99,
+      "prices": {
+        "EUR": 19.99,
+        "USD": 19.99,
+        "GBP": 17.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "21602",
+      "category": "LEGO",
+      "name": "The Blaze Battle Arena",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/21602-1/184151.jpg",
+      "themeOrSeries": "Minecraft",
+      "retailPrice": 19.99,
+      "prices": {
+        "EUR": 19.99,
+        "USD": 19.99,
+        "GBP": 17.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "21603",
+      "category": "LEGO",
+      "name": "The Mineshaft Cave Expedition",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/21603-1/184152.jpg",
+      "themeOrSeries": "Minecraft",
+      "retailPrice": 29.99,
+      "prices": {
+        "EUR": 29.99,
+        "USD": 29.99,
+        "GBP": 26.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "21604",
+      "category": "LEGO",
+      "name": "The Pig",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/21604-1/184153.jpg",
+      "themeOrSeries": "Minecraft",
+      "retailPrice": 39.99,
+      "prices": {
+        "EUR": 39.99,
+        "USD": 39.99,
+        "GBP": 34.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "21605",
+      "category": "LEGO",
+      "name": "The Nether Fortress",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/21605-1/184154.jpg",
+      "themeOrSeries": "Minecraft",
+      "retailPrice": 49.99,
+      "prices": {
+        "EUR": 49.99,
+        "USD": 49.99,
+        "GBP": 44.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "21606",
+      "category": "LEGO",
+      "name": "The Castle Joust",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/21606-1/184155.jpg",
+      "themeOrSeries": "Minecraft",
+      "retailPrice": 59.99,
+      "prices": {
+        "EUR": 59.99,
+        "USD": 69.99,
+        "GBP": 54.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
       "volumeCount": null,
       "ongoing": null
     },
@@ -57971,6 +58351,51 @@
       "ongoing": null
     },
     {
+      "id": "30737",
+      "category": "LEGO",
+      "name": "My Cute Yellow Duck",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/30737-1/184213.jpg",
+      "themeOrSeries": "Duplo",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "30739",
+      "category": "LEGO",
+      "name": "Cute Orange Fox",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/30739-1/184212.jpg",
+      "themeOrSeries": "Creator",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "30740",
+      "category": "LEGO",
+      "name": "Birthday Party Crab",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/30740-1/184211.jpg",
+      "themeOrSeries": "Creator",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
       "id": "3074",
       "category": "LEGO",
       "name": "Red Ninja's Dragon Glider",
@@ -57986,6 +58411,111 @@
       "ongoing": null
     },
     {
+      "id": "30741",
+      "category": "LEGO",
+      "name": "Chicken in Egg Race Car",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/30741-1/184210.jpg",
+      "themeOrSeries": "Creator",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "30742",
+      "category": "LEGO",
+      "name": "Heart with Flower",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/30742-1/184209.jpg",
+      "themeOrSeries": "Creator",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "30744",
+      "category": "LEGO",
+      "name": "Firefighting ATV",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/30744-1/184208.jpg",
+      "themeOrSeries": "City",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "30745",
+      "category": "LEGO",
+      "name": "Anna's Sandwich Stand Visit",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/30745-1/184207.jpg",
+      "themeOrSeries": "Disney",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "30747",
+      "category": "LEGO",
+      "name": "Liann's Car & Puppy",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/30747-1/184206.jpg",
+      "themeOrSeries": "Friends",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "30748",
+      "category": "LEGO",
+      "name": "Ras' Tiger Speedor",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/30748-1/184205.jpg",
+      "themeOrSeries": "Ninjago",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "30749",
+      "category": "LEGO",
+      "name": "Boba Fett's Starship",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/30749-1/184204.jpg",
+      "themeOrSeries": "Star Wars",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
       "id": "3075",
       "category": "LEGO",
       "name": "Ninja Master's Boat",
@@ -57997,6 +58527,81 @@
       "retirementDate": null,
       "marketPrice": null,
       "year": 1999,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "30751",
+      "category": "LEGO",
+      "name": "Neville's Herbology Lesson",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/30751-1/184203.jpg",
+      "themeOrSeries": "Harry Potter",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "30752",
+      "category": "LEGO",
+      "name": "Batman 1989 Batmobile",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/30752-1/184202.jpg",
+      "themeOrSeries": "Super Heroes DC",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "30753",
+      "category": "LEGO",
+      "name": "Thor's Goat Boat",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/30753-1/184201.jpg",
+      "themeOrSeries": "Super Heroes Marvel",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "30757",
+      "category": "LEGO",
+      "name": "The Desert Attack",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/30757-1/184200.jpg",
+      "themeOrSeries": "Minecraft",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "30758",
+      "category": "LEGO",
+      "name": "Toad's Pizza Kitchen",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/30758-1/183959.jpg",
+      "themeOrSeries": "Super Mario",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
       "volumeCount": null,
       "ongoing": null
     },
@@ -87499,6 +88104,82 @@
       "ongoing": null
     },
     {
+      "id": "40992",
+      "category": "LEGO",
+      "name": "Harry, Draco & Hagrid Figures",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/40992-1/183650.jpg",
+      "themeOrSeries": "Brickheadz",
+      "retailPrice": 24.99,
+      "prices": {
+        "EUR": 24.99,
+        "USD": 24.99,
+        "GBP": 22.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "40993",
+      "category": "LEGO",
+      "name": "Hula Stitch & Experiment 626",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/40993-1/184451.jpg",
+      "themeOrSeries": "Brickheadz",
+      "retailPrice": 24.99,
+      "prices": {
+        "EUR": 24.99,
+        "USD": 24.99,
+        "GBP": 22.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "40994",
+      "category": "LEGO",
+      "name": "Batman Figures 10th Anniversary",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/40994-1/184177.jpg",
+      "themeOrSeries": "Brickheadz",
+      "retailPrice": 39.99,
+      "prices": {
+        "EUR": 39.99,
+        "USD": 39.99,
+        "GBP": 34.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "40995",
+      "category": "LEGO",
+      "name": "The Lord of the Rings: Heroes & Villains Figures",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/40995-1/184124.jpg",
+      "themeOrSeries": "Brickheadz",
+      "retailPrice": 39.99,
+      "prices": {
+        "EUR": 39.99,
+        "USD": 39.99,
+        "GBP": 34.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
       "id": "41000",
       "category": "LEGO",
       "name": "Water Scooter Fun",
@@ -102962,6 +103643,21 @@
       "ongoing": null
     },
     {
+      "id": "42243",
+      "category": "LEGO",
+      "name": "Bulldozer",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/42243-1/185961.jpg",
+      "themeOrSeries": "Technic",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
       "id": "42244",
       "category": "LEGO",
       "name": "Dune Buggy",
@@ -108057,7 +108753,7 @@
       "themeOrSeries": "Disney",
       "retailPrice": null,
       "prices": {},
-      "lifecycleStatus": "RETIRING_SOON",
+      "lifecycleStatus": "AVAILABLE",
       "retirementDate": null,
       "marketPrice": null,
       "year": 2025,
@@ -108837,6 +109533,44 @@
       "ongoing": null
     },
     {
+      "id": "43308",
+      "category": "LEGO",
+      "name": "Twirling Elsa & Snowgies",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/43308-1/184310.jpg",
+      "themeOrSeries": "Disney",
+      "retailPrice": 9.99,
+      "prices": {
+        "EUR": 9.99,
+        "USD": 9.99,
+        "GBP": 8.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "43309",
+      "category": "LEGO",
+      "name": "Twirling Olaf & Bruni",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/43309-1/184299.jpg",
+      "themeOrSeries": "Disney",
+      "retailPrice": 9.99,
+      "prices": {
+        "EUR": 9.99,
+        "USD": 9.99,
+        "GBP": 8.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
       "id": "433",
       "category": "LEGO",
       "name": "6 Street Lamps with Curved Top (The Building Toy)",
@@ -108848,6 +109582,139 @@
       "retirementDate": null,
       "marketPrice": null,
       "year": 1966,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "43310",
+      "category": "LEGO",
+      "name": "Aurora's Mini Castle",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/43310-1/184284.jpg",
+      "themeOrSeries": "Disney",
+      "retailPrice": 19.99,
+      "prices": {
+        "EUR": 19.99,
+        "USD": 19.99,
+        "GBP": 17.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "43311",
+      "category": "LEGO",
+      "name": "Jasmine's Mini Palace",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/43311-1/184269.jpg",
+      "themeOrSeries": "Disney",
+      "retailPrice": 19.99,
+      "prices": {
+        "EUR": 19.99,
+        "USD": 19.99,
+        "GBP": 17.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "43313",
+      "category": "LEGO",
+      "name": "Ariel's Magical Underwater Palace",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/43313-1/184256.jpg",
+      "themeOrSeries": "Disney",
+      "retailPrice": 29.99,
+      "prices": {
+        "EUR": 29.99,
+        "USD": 29.99,
+        "GBP": 26.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "43314",
+      "category": "LEGO",
+      "name": "Cats and Dogs Magical Castle Fun",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/43314-1/184243.jpg",
+      "themeOrSeries": "Disney",
+      "retailPrice": 39.99,
+      "prices": {
+        "EUR": 39.99,
+        "USD": 39.99,
+        "GBP": 34.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "43315",
+      "category": "LEGO",
+      "name": "Elsa and The Nokk's Adventure",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/43315-1/184230.jpg",
+      "themeOrSeries": "Disney",
+      "retailPrice": 19.99,
+      "prices": {
+        "EUR": 19.99,
+        "USD": 19.99,
+        "GBP": 17.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "43324",
+      "category": "LEGO",
+      "name": "Lady and the Tramp",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/43324-1/184156.jpg",
+      "themeOrSeries": "Disney",
+      "retailPrice": 79.99,
+      "prices": {
+        "EUR": 79.99,
+        "USD": 79.99,
+        "GBP": 69.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "43340",
+      "category": "LEGO",
+      "name": "Sulley, Mike & Boo",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/43340-1/184158.jpg",
+      "themeOrSeries": "Disney",
+      "retailPrice": 99.99,
+      "prices": {
+        "EUR": 99.99,
+        "USD": 99.99,
+        "GBP": 89.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
       "volumeCount": null,
       "ongoing": null
     },
@@ -148827,6 +149694,158 @@
       "ongoing": null
     },
     {
+      "id": "60513",
+      "category": "LEGO",
+      "name": "Rides - The LEGO Van",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/60513-1/184868.jpg",
+      "themeOrSeries": "City",
+      "retailPrice": 9.99,
+      "prices": {
+        "EUR": 9.99,
+        "USD": 9.99,
+        "GBP": 7.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "60514",
+      "category": "LEGO",
+      "name": "Rides - Garbage Recycling Truck",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/60514-1/184881.jpg",
+      "themeOrSeries": "City",
+      "retailPrice": 9.99,
+      "prices": {
+        "EUR": 9.99,
+        "USD": 9.99,
+        "GBP": 7.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "60515",
+      "category": "LEGO",
+      "name": "Popcorn Tuk-Tuk",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/60515-1/184893.jpg",
+      "themeOrSeries": "City",
+      "retailPrice": 9.99,
+      "prices": {
+        "EUR": 9.99,
+        "USD": 9.99,
+        "GBP": 8.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "60516",
+      "category": "LEGO",
+      "name": "Green Stunt Plane",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/60516-1/184905.jpg",
+      "themeOrSeries": "City",
+      "retailPrice": 9.99,
+      "prices": {
+        "EUR": 9.99,
+        "USD": 9.99,
+        "GBP": 8.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "60517",
+      "category": "LEGO",
+      "name": "Dump Truck, Bulldozer & Cement Mixer",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/60517-1/184916.jpg",
+      "themeOrSeries": "City",
+      "retailPrice": 29.99,
+      "prices": {
+        "EUR": 29.99,
+        "USD": 29.99,
+        "GBP": 26.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "60518",
+      "category": "LEGO",
+      "name": "Off-Road Truck",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/60518-1/184930.jpg",
+      "themeOrSeries": "City",
+      "retailPrice": 17.99,
+      "prices": {
+        "EUR": 17.99,
+        "USD": 17.99,
+        "GBP": 14.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "60519",
+      "category": "LEGO",
+      "name": "Ice Cream Truck",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/60519-1/185112.jpg",
+      "themeOrSeries": "City",
+      "retailPrice": 19.99,
+      "prices": {
+        "EUR": 19.99,
+        "USD": 19.99,
+        "GBP": 17.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "60520",
+      "category": "LEGO",
+      "name": "Panda Tour Bus",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/60520-1/184942.jpg",
+      "themeOrSeries": "City",
+      "retailPrice": 34.99,
+      "prices": {
+        "EUR": 34.99,
+        "USD": 34.99,
+        "GBP": 29.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
       "id": "6052",
       "category": "LEGO",
       "name": "My First Vehicle Set",
@@ -148838,6 +149857,101 @@
       "retirementDate": null,
       "marketPrice": null,
       "year": 2011,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "60521",
+      "category": "LEGO",
+      "name": "Race Car vs. Speed Boat",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/60521-1/184955.jpg",
+      "themeOrSeries": "City",
+      "retailPrice": 34.99,
+      "prices": {
+        "EUR": 34.99,
+        "USD": 34.99,
+        "GBP": 29.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "60526",
+      "category": "LEGO",
+      "name": "F1 Alpine & Cadillac Race Cars",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/60526-1/183988.jpg",
+      "themeOrSeries": "City",
+      "retailPrice": 19.99,
+      "prices": {
+        "EUR": 19.99,
+        "USD": 19.99,
+        "GBP": 17.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "60527",
+      "category": "LEGO",
+      "name": "F1 Pit Wall & Williams & Aston Martin F1 Race Cars",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/60527-1/184000.jpg",
+      "themeOrSeries": "City",
+      "retailPrice": 59.99,
+      "prices": {
+        "EUR": 59.99,
+        "USD": 59.99,
+        "GBP": 54.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "60528",
+      "category": "LEGO",
+      "name": "F1 Truck with RB22, VCARB & Haas F1 Race Cars",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/60528-1/184014.jpg",
+      "themeOrSeries": "City",
+      "retailPrice": 119.99,
+      "prices": {
+        "EUR": 119.99,
+        "USD": 119.99,
+        "GBP": 109.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "60530",
+      "category": "LEGO",
+      "name": "F1 Driver with Mercedes-AMG Race Car",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/60530-1/184026.jpg",
+      "themeOrSeries": "City",
+      "retailPrice": 12.99,
+      "prices": {
+        "EUR": 12.99,
+        "USD": 12.99,
+        "GBP": 10.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
       "volumeCount": null,
       "ongoing": null
     },
@@ -148857,6 +149971,120 @@
       "ongoing": null
     },
     {
+      "id": "60532",
+      "category": "LEGO",
+      "name": "Police Car Chase",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/60532-1/184968.jpg",
+      "themeOrSeries": "City",
+      "retailPrice": 9.99,
+      "prices": {
+        "EUR": 9.99,
+        "USD": 9.99,
+        "GBP": 8.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "60533",
+      "category": "LEGO",
+      "name": "Police Helicopter Prison Break",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/60533-1/185098.jpg",
+      "themeOrSeries": "City",
+      "retailPrice": 19.99,
+      "prices": {
+        "EUR": 19.99,
+        "USD": 19.99,
+        "GBP": 17.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "60534",
+      "category": "LEGO",
+      "name": "Police Truck & Undercover Police Car",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/60534-1/184160.jpg",
+      "themeOrSeries": "City",
+      "retailPrice": 59.99,
+      "prices": {
+        "EUR": 59.99,
+        "USD": 59.99,
+        "GBP": 54.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "60535",
+      "category": "LEGO",
+      "name": "Modular Police Station with Police Car",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/60535-1/184161.jpg",
+      "themeOrSeries": "City",
+      "retailPrice": 99.99,
+      "prices": {
+        "EUR": 99.99,
+        "USD": 109.99,
+        "GBP": 89.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "60536",
+      "category": "LEGO",
+      "name": "High Speed Electric Passenger Train",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/60536-1/184162.jpg",
+      "themeOrSeries": "City",
+      "retailPrice": 179.99,
+      "prices": {
+        "EUR": 179.99,
+        "USD": 179.99,
+        "GBP": 159.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "60539",
+      "category": "LEGO",
+      "name": "Interstellar Space Shuttle",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/60539-1/184163.jpg",
+      "themeOrSeries": "City",
+      "retailPrice": 24.99,
+      "prices": {
+        "EUR": 24.99,
+        "USD": 24.99,
+        "GBP": 22.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
       "id": "6054",
       "category": "LEGO",
       "name": "Forestmen's Hideout",
@@ -148868,6 +150096,25 @@
       "retirementDate": null,
       "marketPrice": null,
       "year": 1988,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "60541",
+      "category": "LEGO",
+      "name": "Fire, Police & Construction Parade Truck",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/60541-1/184164.jpg",
+      "themeOrSeries": "City",
+      "retailPrice": 29.99,
+      "prices": {
+        "EUR": 29.99,
+        "USD": 29.99,
+        "GBP": 26.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
       "volumeCount": null,
       "ongoing": null
     },
@@ -164982,6 +166229,158 @@
       "ongoing": null
     },
     {
+      "id": "67001",
+      "category": "LEGO",
+      "name": "Spider-Man vs. Demogoblin",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/67001-1/184038.jpg",
+      "themeOrSeries": "Super Heroes Marvel",
+      "retailPrice": 9.99,
+      "prices": {
+        "EUR": 9.99,
+        "USD": 9.99,
+        "GBP": 8.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "67002",
+      "category": "LEGO",
+      "name": "Scarlet Spider Mech vs. Lasher",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/67002-1/184049.jpg",
+      "themeOrSeries": "Super Heroes Marvel",
+      "retailPrice": 14.99,
+      "prices": {
+        "EUR": 14.99,
+        "USD": 14.99,
+        "GBP": 12.99
+      },
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2027-01-01",
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "67003",
+      "category": "LEGO",
+      "name": "Mech Battle: Doctor Doom vs. Thor",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/67003-1/185856.jpg",
+      "themeOrSeries": "Super Heroes Marvel",
+      "retailPrice": 29.99,
+      "prices": {
+        "EUR": 29.99,
+        "USD": 29.99,
+        "GBP": 26.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "67004",
+      "category": "LEGO",
+      "name": "Epic Battle: Spider-Man vs Green Goblin",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/67004-1/184060.jpg",
+      "themeOrSeries": "Super Heroes Marvel",
+      "retailPrice": 29.99,
+      "prices": {
+        "EUR": 29.99,
+        "USD": 29.99,
+        "GBP": 26.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "67005",
+      "category": "LEGO",
+      "name": "Marvel What if...? Doctor Strange Supreme",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/67005-1/182640.jpg",
+      "themeOrSeries": "Super Heroes Marvel",
+      "retailPrice": 99.99,
+      "prices": {
+        "EUR": 99.99,
+        "USD": 99.99,
+        "GBP": 89.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "67006",
+      "category": "LEGO",
+      "name": "The Marvel Skyline",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/67006-1/182065.jpg",
+      "themeOrSeries": "Super Heroes Marvel",
+      "retailPrice": 99.99,
+      "prices": {
+        "EUR": 99.99,
+        "USD": 99.99,
+        "GBP": 89.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "67008",
+      "category": "LEGO",
+      "name": "Batman Returns Batmobile & Duck",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/67008-1/181970.jpg",
+      "themeOrSeries": "Super Heroes DC",
+      "retailPrice": 59.99,
+      "prices": {
+        "EUR": 59.99,
+        "USD": 59.99,
+        "GBP": 54.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "67009",
+      "category": "LEGO",
+      "name": "Arkham Batman Batmobile",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/67009-1/181959.jpg",
+      "themeOrSeries": "Super Heroes DC",
+      "retailPrice": 29.99,
+      "prices": {
+        "EUR": 29.99,
+        "USD": 29.99,
+        "GBP": 26.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
       "id": "670",
       "category": "LEGO",
       "name": "Mobile Crane",
@@ -165012,6 +166411,25 @@
       "ongoing": null
     },
     {
+      "id": "67012",
+      "category": "LEGO",
+      "name": "The Joker Wall Art Comic Cover",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/67012-1/181982.jpg",
+      "themeOrSeries": "Super Heroes DC",
+      "retailPrice": 169.99,
+      "prices": {
+        "EUR": 169.99,
+        "USD": 169.99,
+        "GBP": 149.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
       "id": "6702",
       "category": "LEGO",
       "name": "Minifig Pack",
@@ -165023,6 +166441,44 @@
       "retirementDate": null,
       "marketPrice": null,
       "year": 1986,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "67022",
+      "category": "LEGO",
+      "name": "Spider-Man 3 Logo: 2in1",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/67022-1/184075.jpg",
+      "themeOrSeries": "Super Heroes Marvel",
+      "retailPrice": 54.99,
+      "prices": {
+        "EUR": 54.99,
+        "USD": 54.99,
+        "GBP": 49.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "67023",
+      "category": "LEGO",
+      "name": "Marvel Rivals: Jeff the Land Shark",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/67023-1/183591.jpg",
+      "themeOrSeries": "Super Heroes Marvel",
+      "retailPrice": 49.99,
+      "prices": {
+        "EUR": 49.99,
+        "USD": 49.99,
+        "GBP": 44.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
       "volumeCount": null,
       "ongoing": null
     },
@@ -184946,6 +186402,139 @@
       "ongoing": null
     },
     {
+      "id": "72052",
+      "category": "LEGO",
+      "name": "Mario's Pipe Jump",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/72052-1/181777.jpg",
+      "themeOrSeries": "Super Mario",
+      "retailPrice": 9.99,
+      "prices": {
+        "EUR": 9.99,
+        "USD": 9.99,
+        "GBP": 8.99
+      },
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2027-01-01",
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "72054",
+      "category": "LEGO",
+      "name": "Mario Kart \u2013 Racing with Mario",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/72054-1/180177.jpg",
+      "themeOrSeries": "Super Mario",
+      "retailPrice": 14.99,
+      "prices": {
+        "EUR": 14.99,
+        "USD": 14.99,
+        "GBP": 12.99
+      },
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2027-01-01",
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "72055",
+      "category": "LEGO",
+      "name": "Mario's Beach Adventures",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/72055-1/180182.jpg",
+      "themeOrSeries": "Super Mario",
+      "retailPrice": 19.99,
+      "prices": {
+        "EUR": 19.99,
+        "USD": 19.99,
+        "GBP": 17.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "72056",
+      "category": "LEGO",
+      "name": "Mario Kart \u2013 Luigi & Bowser Jr.'s Race",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/72056-1/180183.jpg",
+      "themeOrSeries": "Super Mario",
+      "retailPrice": 29.99,
+      "prices": {
+        "EUR": 29.99,
+        "USD": 29.99,
+        "GBP": 26.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "72057",
+      "category": "LEGO",
+      "name": "Yoshi at Mario's House",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/72057-1/180184.jpg",
+      "themeOrSeries": "Super Mario",
+      "retailPrice": 39.99,
+      "prices": {
+        "EUR": 39.99,
+        "USD": 39.99,
+        "GBP": 34.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "72058",
+      "category": "LEGO",
+      "name": "Mario Kart \u2013 Bowser's Rumbling Race",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/72058-1/180185.jpg",
+      "themeOrSeries": "Super Mario",
+      "retailPrice": 59.99,
+      "prices": {
+        "EUR": 59.99,
+        "USD": 59.99,
+        "GBP": 54.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "72060",
+      "category": "LEGO",
+      "name": "Fire Mario & Bowser's Castle",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/72060-1/180186.jpg",
+      "themeOrSeries": "Super Mario",
+      "retailPrice": 99.99,
+      "prices": {
+        "EUR": 99.99,
+        "USD": 99.99,
+        "GBP": 89.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
       "id": "7206",
       "category": "LEGO",
       "name": "Fire Helicopter",
@@ -184957,6 +186546,25 @@
       "retirementDate": null,
       "marketPrice": null,
       "year": 2010,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "72061",
+      "category": "LEGO",
+      "name": "Fire Luigi vs. Koopa Troopa Battle",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/72061-1/180187.jpg",
+      "themeOrSeries": "Super Mario",
+      "retailPrice": 29.99,
+      "prices": {
+        "EUR": 29.99,
+        "USD": 29.99,
+        "GBP": 26.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
       "volumeCount": null,
       "ongoing": null
     },
@@ -203805,8 +205413,8 @@
         "USD": 24.99,
         "GBP": 19.99
       },
-      "lifecycleStatus": "AVAILABLE",
-      "retirementDate": null,
+      "lifecycleStatus": "RETIRED",
+      "retirementDate": "2027-01-01",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -205681,7 +207289,7 @@
         "GBP": 69.99
       },
       "lifecycleStatus": "RETIRED",
-      "retirementDate": "2026-12-31",
+      "retirementDate": "2027-01-01",
       "marketPrice": null,
       "year": 2026,
       "volumeCount": null,
@@ -205836,6 +207444,25 @@
       "ongoing": null
     },
     {
+      "id": "76479",
+      "category": "LEGO",
+      "name": "Harry Meets Dobby",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/76479-1/184186.jpg",
+      "themeOrSeries": "Harry Potter",
+      "retailPrice": 14.99,
+      "prices": {
+        "EUR": 14.99,
+        "USD": 14.99,
+        "GBP": 12.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
       "id": "7648",
       "category": "LEGO",
       "name": "MT-21 Mobile Mining Unit",
@@ -205847,6 +207474,82 @@
       "retirementDate": null,
       "marketPrice": null,
       "year": 2008,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "76481",
+      "category": "LEGO",
+      "name": "Privet Drive",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/76481-1/183676.jpg",
+      "themeOrSeries": "Harry Potter",
+      "retailPrice": 59.99,
+      "prices": {
+        "EUR": 59.99,
+        "USD": 59.99,
+        "GBP": 54.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "76482",
+      "category": "LEGO",
+      "name": "Gryffindor Common Room",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/76482-1/183686.jpg",
+      "themeOrSeries": "Harry Potter",
+      "retailPrice": 89.99,
+      "prices": {
+        "EUR": 89.99,
+        "USD": 89.99,
+        "GBP": 79.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "76483",
+      "category": "LEGO",
+      "name": "First Year at Hogwarts Castle",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/76483-1/184187.jpg",
+      "themeOrSeries": "Harry Potter",
+      "retailPrice": 99.99,
+      "prices": {
+        "EUR": 99.99,
+        "USD": 109.99,
+        "GBP": 89.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "76487",
+      "category": "LEGO",
+      "name": "Hogwarts Express & Platform 9\u00be",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/76487-1/183698.jpg",
+      "themeOrSeries": "Harry Potter",
+      "retailPrice": 99.99,
+      "prices": {
+        "EUR": 99.99,
+        "USD": 99.99,
+        "GBP": 89.99
+      },
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2027,
       "volumeCount": null,
       "ongoing": null
     },
@@ -209004,7 +210707,7 @@
       "themeOrSeries": "Speed Champions",
       "retailPrice": null,
       "prices": {},
-      "lifecycleStatus": "RETIRING_SOON",
+      "lifecycleStatus": "AVAILABLE",
       "retirementDate": null,
       "marketPrice": null,
       "year": 2025,
@@ -252439,6 +254142,21 @@
       "category": "LEGO",
       "name": "Star Wars: Read. Build. Create. (2026 Edition)",
       "imageURL": "https://cdn.rebrickable.com/media/sets/9798217311330-1/183482.jpg",
+      "themeOrSeries": "Books",
+      "retailPrice": null,
+      "prices": {},
+      "lifecycleStatus": "AVAILABLE",
+      "retirementDate": null,
+      "marketPrice": null,
+      "year": 2026,
+      "volumeCount": null,
+      "ongoing": null
+    },
+    {
+      "id": "9798217311354",
+      "category": "LEGO",
+      "name": "Ninjago: Read. Build. Create. (2026 Edition)",
+      "imageURL": "https://cdn.rebrickable.com/media/sets/9798217311354-1/183485.jpg",
       "themeOrSeries": "Books",
       "retailPrice": null,
       "prices": {},
